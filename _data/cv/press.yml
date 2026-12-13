@@ -10,6 +10,30 @@
   outlet: The Conversation
   url: https://theconversation.com/beyond-bandersnatch-the-future-of-interactive-tv-is-bright-111037
 - kind: news
+  number: 70
+  year: '2026'
+  title_or_citation: Schwartz presents at Disaster Gaming Conference
+  outlet: RIT News
+  url: https://www.rit.edu/news/schwartz-presents-disaster-gaming-conference
+- kind: news
+  number: 69
+  year: '2026'
+  title_or_citation: Schwartz presents at Military Operations Research Society’s Global Critical Infrastructure Workshop
+  outlet: RIT News
+  url: https://www.rit.edu/news/schwartz-presents-military-operations-research-societys-global-critical-infrastructure
+- kind: news
+  number: 68
+  year: '2026'
+  title_or_citation: Schwartz presents at the Space Command Academic Engagement Enterprise Symposium
+  outlet: RIT News
+  url: https://www.rit.edu/news/schwartz-presents-space-command-academic-engagement-enterprise-symposium
+- kind: news
+  number: 67
+  year: '2026'
+  title_or_citation: Schwartz edits issue of Urban Planning
+  outlet: RIT News
+  url: https://www.rit.edu/news/schwartz-edits-issue-urban-planning
+- kind: news
   number: 66
   year: '2026'
   title_or_citation: RIT game design and development programs ranked among top five worldwide
