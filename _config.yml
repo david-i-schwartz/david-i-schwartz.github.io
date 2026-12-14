@@ -8,6 +8,7 @@ description: Professor, School of Interactive Games and Media, Rochester Institu
 url: https://david-i-schwartz.github.io
 baseurl: ""
 timezone: America/New_York
+strict_front_matter: true   # a YAML error in a page's front matter fails the build instead of dropping the page
 
 plugins:
   - jekyll-sitemap   # builds /sitemap.xml for search engines
