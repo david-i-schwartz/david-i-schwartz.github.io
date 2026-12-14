@@ -177,7 +177,7 @@
   authors: Dagher, H. J.; Caccese, V.; Hebert, R.; Schwartz, D. I.
   venue: Forest Products Journal
 - type: game_or_simulation
-  number: 7
+  number: 8
   year: '2025'
   citation: Access Denied, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -185,7 +185,7 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 6
+  number: 7
   year: '2025'
   citation: Sector Down, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -193,7 +193,7 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 5
+  number: 6
   year: '2025'
   citation: Jack Voltaic 4.0, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -201,13 +201,20 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 4
+  number: 5
   year: '2025'
   citation: H4ckC0rps (Android edition), Schwartz, D. I. (with Chao Peng, Henry Orsagh, Alexa Amoriello, Justin Pelletier, Huadong Zhang). MAGIC Spell Studios (in collaboration with RIT ESL Global Cybersecurity Institute).
   link: https://play.google.com/store/apps/details?id=com.magicspellstudios.H4ckC0rps&pli=1
   title: H4ckC0rps (Android edition)
   authors: Schwartz, D. I.; Peng, C.; Orsagh, H.; Amoriello, A.; Pelletier, J.; Zhang, H.
   venue: MAGIC Spell Studios
+- type: game_or_simulation
+  number: 4
+  year: '2022'
+  citation: 'ATLAS: an open-source collection of game development examples with fully commented code, Schwartz, D. I. Code repository, Rochester Institute of Technology, Rochester, NY.'
+  title: 'ATLAS: An Open-Source Collection of Game Development Examples with Fully Commented Code'
+  authors: Schwartz, D. I.
+  venue: Open-source code repository, Rochester Institute of Technology, Rochester, NY
 - type: game_or_simulation
   number: 3
   year: '2017'
@@ -750,10 +757,11 @@
 - type: peer_reviewed_abstract_or_talk
   number: 10
   year: '2022'
-  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code. Open-source code repository, Rochester, NY.'
+  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code. Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee, online (May 13).'
+  link: https://education.siggraph.org/newcontent/first-soiree-may-13
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
-  venue: Open-source code repository, Rochester, NY
+  venue: Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee (online)
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
