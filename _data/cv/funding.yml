@@ -64,6 +64,9 @@ grants:
     role: Co-PI
     amount_k: "1125"
     notes: "Total since tenure ($K): 3589"
+    start: 2024-10
+    end: 2027-10
+    amount: '1125000'
   - period: RIT post-tenure
     years: "2023"
     title: "CAREER: Towards Reliable and Quantum-resistant Connected Vehicle Security"
@@ -71,6 +74,10 @@ grants:
     role: KP
     amount_k: "600"
     notes: "Total since tenure ($K): 2434"
+    award_number: '2239931'
+    start: 2023-03
+    end: 2028-02
+    amount: '599685'
   - period: RIT post-tenure
     years: "2023"
     title: A game to introduce cybersecurity careers to low-income community members
@@ -144,6 +151,16 @@ grants:
     role: Co-PI
     amount_k: "146"
     notes: "Total since tenure ($K): 603"
+    award_number: '1659735'
+    nsf_title: 'REU Site: Geographic Information Systems (GIS) for Disaster Resilience'
+    start: 2017-08
+    end: 2020-08
+    amount: '174360'
+    intellectual_merit: 'This work created the first research environment to explore the novel linkage between disaster resilience, spatial thinking, GIS, and serious games via three unanswered research questions: which spatial thinking components are relevant to disaster resilience; which GIS tools and visual representations best connect disaster resilience with spatial thinking; and what serious game design practices incorporating spatial thinking, GIS tools, and visual representations best achieve learning outcomes for disaster resilience.'
+    broader_impacts: The project supported 16 undergraduate and graduate students, including 11 women. This inquiry led to follow-on research funded by the United States Army.
+    products:
+    - 'REU game manuals and demos: https://www.rit.edu/gccis/geoinfosciencecenter/nsf-reu-outreach'
+    - 'Project LilyPad 2.0 code: https://github.com/alexamling/NavigateDisasters/releases'
   - period: RIT post-tenure
     years: "2015"
     title: ATLAS open-source development for game physics and graphics
@@ -172,6 +189,12 @@ grants:
     role: KP
     amount_k: "241"
     notes: "Total since tenure ($K): 341"
+    award_number: DUE-1400567
+    start: 2014-09
+    end: 2017-08
+    amount: '240875'
+    intellectual_merit: The multi-partner project enhanced digital forensics curricula, starting at entry level, for both 2-year and 4-year colleges by introducing digital forensics content through game-based learning. It developed a modular approach, introducing forensics concepts and technologies through games and visualizations, so the content could be covered at both basic and advanced levels.
+    broader_impacts: The project supported multiple community college faculty partners and was used in courses at Onondaga Community College and RIT. It led to nearly $2M in further funding and multiple publications, including the RIT Jack Voltaic project sponsored by the Army Cyber Institute.
   - period: RIT post-tenure
     years: 2011–2012
     title: >-

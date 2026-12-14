@@ -131,6 +131,7 @@
   doi: 10.3390/ijgi9060405
   openalex_id: W3036221483
   title: 'Supporting Disaster Resilience Spatial Thinking with Serious GeoGames: Project Lily Pad'
+  grant: '1659735'
   authors: Tomaszewski, B.; Walker, A.; Gawlik, E.; Lane, C.; Williams, S.; Orieta, D.; McDaniel, C.; Plummer, M.; Nair, A.; San Jose, N.; Terrell, N.; Pecsok, K.; Thomley, E.; Mahoney, E.; Haberlack, E.; Schwartz, D.
   venue: ISPRS International Journal of Geo-Information
 - type: journal
@@ -377,6 +378,7 @@
   doi: 10.1145/3017680.3017709
   openalex_id: W2605080781
   title: Gamifying Course Modules for Entry Level Students
+  grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education
 - type: conference_paper
@@ -387,6 +389,7 @@
   doi: 10.18260/1-2--27736
   openalex_id: W3081677249, W2790411031
   title: Gamifying Cybersecurity Course Content for Entry Level Students
+  grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ASEE Annual Conference & Exposition
 - type: conference_paper
@@ -406,6 +409,7 @@
   doi: 10.1109/isecon.2015.7119899
   openalex_id: W1585859653
   title: Gamified digital forensics course modules for undergraduates
+  grant: 'DUE-1400567'
   authors: Pan, Y.; Schwartz, D.; Mishra, S.
   venue: 2015 IEEE Integrated STEM Education Conference
 - type: conference_paper
@@ -426,6 +430,7 @@
   doi: 10.1145/2380552.2380558
   openalex_id: W2130185221
   title: Game-based forensics course for first year students
+  grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Yuan, B.; Stackpole, B.; Schwartz, D.
   venue: Proceedings of the 13th annual conference on Information technology education
 - type: conference_paper
@@ -721,6 +726,7 @@
   citation: 'Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C. Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology, presentation. In Cobb, J. (ed.), MORS 91st Symposium, West Point, NY.'
   link: https://info.mors.org/Events/Symposium/Past-Symposiums/2023-91st-Symposium
   title: 'Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology'
+  grant: '1659735'
   authors: Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C.
   venue: MORS 91st Symposium
 - type: peer_reviewed_abstract_or_talk
@@ -768,6 +774,7 @@
   citation: 'Schwartz, D. I.; Tomaszewski, B. (2021). When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games. In Singh, P.; Huang, J. (eds.), Middle Atlantic American Society for Engineering Education (ASEE) Spring 2021 Conference, hosted by Villanova University, Villanova, PA, held online (April 9-10).'
   link: https://peer.asee.org/collections/middle-atlantic-asee-section-spring-2021-conference
   title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
+  grant: '1659735'
   authors: Schwartz, D. I.; Tomaszewski, B.
   venue: Middle Atlantic ASEE Conference 2021
 - type: peer_reviewed_abstract_or_talk
@@ -775,6 +782,7 @@
   year: '2016'
   citation: Pan, Y.; McGlinn, R.; Mishra, S.; Schwartz, D. I. (2016). Gamifying Cybersecurity Modules for Entry Level Students, CISSE, 21st Colloquium.
   title: Gamifying Cybersecurity Modules for Entry Level Students
+  grant: 'DUE-1400567'
   authors: Pan, Y.; McGlinn, R.; Mishra, S.; Schwartz, D. I.
   venue: 21st CISSE Colloquium
 - type: peer_reviewed_abstract_or_talk
@@ -782,6 +790,7 @@
   year: '2015'
   citation: 'Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P. (2015). Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration, the 24th Annual Conference on Instruction & Technology (CIT 2015), SUNY Geneseo, NY (May 28).'
   title: 'Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration'
+  grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P.
   venue: 24th Annual Conference on Instruction & Technology (CIT 2015)
 - type: peer_reviewed_abstract_or_talk
