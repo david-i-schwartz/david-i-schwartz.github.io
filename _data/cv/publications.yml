@@ -1,7 +1,7 @@
 - type: book_or_chapter
   number: 7
   year: '2026'
-  citation: 'Schwartz, C., Pelletier, J., Schwartz, D.I., Wright, M., Hickerson, A. “Deepfakes in Narrative Warfare.” In Artificial Intelligence and International Security: Redefining arms races and contemporary warfare. Manchester University Press, ISBN: 978-1-5261-9616-3.'
+  citation: 'Schwartz, C., Pelletier, J., Schwartz, D.I., Wright, M., Hickerson, A. “Deepfakes in Narrative Warfare.” In Vieira, A.; Adib-Moghaddam, A.; Eslami, M. (eds.), Artificial Intelligence and International Security: Redefining arms races and contemporary warfare, Chapter 4, pp. 153–194. Manchester, UK: Manchester University Press, ISBN: 978-1-5261-9616-3.'
   link: https://manchesteruniversitypress.co.uk/9781526196163/
   doi: 10.7765/9781526196170.00011
   title: Deepfakes in narrative warfare
@@ -66,9 +66,9 @@
   authors: Schwartz, D. I.
   venue: Prentice Hall
 - type: journal
-  number: 10
+  number: 12
   year: '2026'
-  citation: 'Zhang, H.; Wang, X.; Dengxiong, X.; Robertson, J.; Zhang, Y.; Schwartz, D.; Gao, S. Z.; Yuan, X.; Peng, C. LLM-ResiGame: Multi-agent large language models for creating scenario-based resilience games in critical infrastructure decision-making practices. International Journal of Disaster Risk Reduction, Vol. 143, ISSN 2212-4209.'
+  citation: 'Zhang, H.; Wang, X.; Dengxiong, X.; Robertson, J.; Zhang, Y.; Schwartz, D.; Gao, S. Z.; Yuan, X.; Peng, C. LLM-ResiGame: Multi-agent large language models for creating scenario-based resilience games in critical infrastructure decision-making practices. International Journal of Disaster Risk Reduction, Vol. 143, Article 106269, ISSN 2212-4209.'
   link: https://doi.org/10.1016/j.ijdrr.2026.106269
   doi: 10.1016/j.ijdrr.2026.106269
   openalex_id: W7166685443
@@ -76,9 +76,9 @@
   authors: Zhang, H.; Wang, X.; Dengxiong, X.; Robertson, J.; Zhang, Y.; Schwartz, D.; Gao, S. Z.; Yuan, X.; Peng, C.
   venue: International Journal of Disaster Risk Reduction
 - type: journal
-  number: 9
+  number: 11
   year: '2026'
-  citation: Andrade, B.; Poplin, A.; Dodig, M. B.; Schwartz, D. How Can Games Transform Cities? Geogames as Tools for Research, Education, and Urban Praxis. Urban Planning, 11, Article 12351.
+  citation: Andrade, B.; Poplin, A.; Brković Dodig, M.; Schwartz, D. How Can Games Transform Cities? Geogames as Tools for Research, Education, and Urban Praxis. Urban Planning, 11, Article 12351.
   link: https://doi.org/10.17645/up.12351
   doi: 10.17645/up.12351
   openalex_id: W7140283829
@@ -86,7 +86,7 @@
   authors: Andrade, B.; Poplin, A.; Brković Dodig, M.; Schwartz, D.
   venue: Urban Planning
 - type: journal
-  number: 8
+  number: 10
   year: '2025'
   citation: 'Schwartz, C.; Bayliss, J. D.; Schwartz, D. I.; Abitbol, A. D.; Tomaszewski, B. Access Denied and Sector Down: Introducing Resilience Games for Critical Infrastructure, The Cyber Defense Review, VOL. 10, NO. 2, 159-180.'
   link: https://cyberdefensereview.army.mil/CDR-Content/Articles/Article-View/Article/4344302/access-denied-and-sector-down-introducing-resilience-games-for-critical-infrast/
@@ -94,7 +94,7 @@
   authors: Schwartz, C.; Bayliss, J. D.; Schwartz, D. I.; Abitbol, A. D.; Tomaszewski, B.
   venue: The Cyber Defense Review
 - type: journal
-  number: 7
+  number: 9
   year: '2025'
   citation: 'Yang, Z. “Aaron”; Raščan, E. O.; Poplin, A.; Schwartz, D. I. Bridging digital and physical threats: A systematic review of serious games and geogames in cybersecurity and disaster management. Environment and Planning B: Urban Analytics and City Science, 0(0).'
   link: https://journals.sagepub.com/doi/10.1177/23998083251405916
@@ -104,9 +104,29 @@
   authors: Yang, Z.; Raščan, E. O.; Poplin, A.; Schwartz, D. I.
   venue: 'Environment and Planning B: Urban Analytics and City Science'
 - type: journal
+  number: 8
+  year: '2024'
+  citation: 'Dunham, J.; Xu, J.; Papangelis, K.; LaLone, N.; Saker, M.; Schwartz, D. Pokémon GO as an Advertising Platform: The Case for Locative Advertising in Location-Based Games, ACM Games: Research and Practice, Volume 2, Issue 1, Article No.: 6, pp 1–25.'
+  link: https://dl.acm.org/doi/10.1145/3641509
+  doi: 10.1145/3641509
+  openalex_id: W4391485280
+  title: 'Pokémon GO as an Advertising Platform: The Case for Locative Advertising in Location-based Games'
+  authors: Dunham, J.; Xu, J.; Papangelis, K.; Lalone, N.; Saker, M.; Schwartz, D.
+  venue: 'Games: Research and Practice'
+- type: journal
+  number: 7
+  year: '2023'
+  citation: Zhang, H.; Cao, L.; Howell, G.; Schwartz, D.; Peng, C. An educational virtual reality game for learning historical events, Virtual Reality 27(4), 2895–2909.
+  link: https://doi.org/10.1007/s10055-023-00845-5
+  doi: 10.1007/s10055-023-00845-5
+  openalex_id: W4385792956
+  title: An educational virtual reality game for learning historical events
+  authors: Zhang, H.; Cao, L.; Howell, G.; Schwartz, D.; Peng, C.
+  venue: Virtual Reality
+- type: journal
   number: 6
   year: '2020'
-  citation: 'Tomaszewski, B.; Walker, A.; Gawlik, E.; Lane, C.; Williams, S.; Orieta, D.; McDaniel, C.; Plummer, M.; Nair, A.; San Jose, N.; Terell, N.; Pecok, K.; Thomley. E.; Mahoney, E.; Haberlack, E.; Schwartz, D. Supporting Disaster Resilience Spatial Thinking with Serious GeoGames: Project Lily Pad. DISPRS Int. J. Geo-Inf. 2020, 9(6), 405.'
+  citation: 'Tomaszewski, B.; Walker, A.; Gawlik, E.; Lane, C.; Williams, S.; Orieta, D.; McDaniel, C.; Plummer, M.; Nair, A.; San Jose, N.; Terrell, N.; Pecsok, K.; Thomley, E.; Mahoney, E.; Haberlack, E.; Schwartz, D. Supporting Disaster Resilience Spatial Thinking with Serious GeoGames: Project Lily Pad. ISPRS Int. J. Geo-Inf. 2020, 9(6), 405.'
   link: https://www.mdpi.com/2220-9964/9/6/405
   doi: 10.3390/ijgi9060405
   openalex_id: W3036221483
@@ -157,7 +177,7 @@
   authors: Dagher, H. J.; Caccese, V.; Hebert, R.; Schwartz, D. I.
   venue: Forest Products Journal
 - type: game_or_simulation
-  number: 7
+  number: 8
   year: '2025'
   citation: Access Denied, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -165,7 +185,7 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 6
+  number: 7
   year: '2025'
   citation: Sector Down, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -173,7 +193,7 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 5
+  number: 6
   year: '2025'
   citation: Jack Voltaic 4.0, Schwartz, D. I. (with A. David Abitbol, Jessica Bayliss, Chris Schwartz, Brian Tomaszewski). RIT ESL Global Cybersecurity Institute and the Army Cyber Institute, ACI hosting TBA.
   link: https://github.com/profjdbayliss/RIT-Resilience-Game
@@ -181,13 +201,20 @@
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
 - type: game_or_simulation
-  number: 4
+  number: 5
   year: '2025'
   citation: H4ckC0rps (Android edition), Schwartz, D. I. (with Chao Peng, Henry Orsagh, Alexa Amoriello, Justin Pelletier, Huadong Zhang). MAGIC Spell Studios (in collaboration with RIT ESL Global Cybersecurity Institute).
   link: https://play.google.com/store/apps/details?id=com.magicspellstudios.H4ckC0rps&pli=1
   title: H4ckC0rps (Android edition)
   authors: Schwartz, D. I.; Peng, C.; Orsagh, H.; Amoriello, A.; Pelletier, J.; Zhang, H.
   venue: MAGIC Spell Studios
+- type: game_or_simulation
+  number: 4
+  year: '2022'
+  citation: 'ATLAS: an open-source collection of game development examples with fully commented code, Schwartz, D. I. Code repository, Rochester Institute of Technology, Rochester, NY.'
+  title: 'ATLAS: An Open-Source Collection of Game Development Examples with Fully Commented Code'
+  authors: Schwartz, D. I.
+  venue: Open-source code repository, Rochester Institute of Technology, Rochester, NY
 - type: game_or_simulation
   number: 3
   year: '2017'
@@ -205,10 +232,11 @@
 - type: game_or_simulation
   number: 1
   year: '2011'
-  citation: BioDrill (David I. Schwartz with Jessica Bayliss and Jesse O’Brien). We released the game to the sponsor.
+  citation: BioDrill (David I. Schwartz with Jessica Bayliss and Jesse O’Brien), Rochester Institute of Technology. We released the game to the sponsor.
   link: https://www.youtube.com/watch?v=sBDB7uxVuSg
   title: BioDrill
   authors: Schwartz, D. I.; Bayliss, J.; O’Brien, J.
+  venue: Rochester Institute of Technology
 - type: creative_work
   number: 2
   year: '2026'
@@ -226,9 +254,9 @@
   authors: Schwartz, D. I.; Delmar, C.; Delmar, D.; Fox, R. D.; Katz, S.; Kurucz, P.; Schuh, D.; Karuz, D. P.
   venue: Performed drums and percussion
 - type: conference_paper
-  number: 36
+  number: 34
   year: '2026'
-  citation: 'Yang, Z.; Raščan, E.O.; Poplin, A.; Schwartz, D.I. Serious Play for a Safer World: An Analysis of Geogames at the Nexus of Cybersecurity, and Disaster Management. In: Gervasi, O., et al. Computational Science and Its Applications – ICCSA 2025 Workshops. ICCSA 2025. Lecture Notes in Computer Science, vol 15899. Springer, Cham.'
+  citation: 'Yang, Z.; Raščan, E.O.; Poplin, A.; Schwartz, D.I. Serious Play for a Safer World: An Analysis of Geogames at the Nexus of Cybersecurity, and Disaster Management. In: Gervasi, O., et al. Computational Science and Its Applications – ICCSA 2025 Workshops. ICCSA 2025. Istanbul, Türkiye, Lecture Notes in Computer Science, vol 15899, pp. 152-164. Springer, Cham.'
   link: https://doi.org/10.1007/978-3-031-97663-6_13
   doi: 10.1007/978-3-031-97663-6_13
   openalex_id: W4412013532
@@ -236,9 +264,9 @@
   authors: Yang, Z.; Raščan, E. O.; Poplin, A.; Schwartz, D. I.
   venue: Computational Science and Its Applications – ICCSA 2025 Workshops (Lecture Notes in Computer Science 15899)
 - type: conference_paper
-  number: 35
+  number: 33
   year: '2025'
-  citation: 'Yang, A.; Schwartz, D.; Raščan, E.; & Poplin, A. Serious Geogames for Cybersecurity and Disaster Management: Overview of Applications and Their Implementations, Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play, University College Dublin. School of Architecture, Planning and Environmental Policy.'
+  citation: 'Yang, A.; Schwartz, D.; Raščan, E.; & Poplin, A. Serious Geogames for Cybersecurity and Disaster Management: Overview of Applications and Their Implementations, In Poplin, A.; Sousa de Sena, Í.; Andrade, B. (eds.), Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play, Dublin, Ireland, June 9-10, 2025, University College Dublin. School of Architecture, Planning and Environmental Policy.'
   link: https://dr.lib.iastate.edu/handle/20.500.12876/aw4N8yyr
   doi: 10.31274/geogames.25918
   openalex_id: W7167703986
@@ -246,9 +274,9 @@
   authors: Yang, Z.; Schwartz, D.; Raščan, E. O.; Poplin, A.
   venue: 'Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play'
 - type: conference_paper
-  number: 34
+  number: 32
   year: '2025'
-  citation: 'Luna, S. M.; Xu, J.; Tigwell, G. W.; LaLone, N.; Saker, M.; Chamberlain, A.; Schwartz, D. I.; Papangelis, K. Exploring Deaf And Hard of Hearing Peoples’ Perspectives On Tasks In Augmented Reality: Interacting With 3D Objects And Instructional Comprehension. In Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI ''25). Association for Computing Machinery, New York, NY, USA, Article 1052, 1–14.'
+  citation: 'Luna, S. M.; Xu, J.; Tigwell, G. W.; LaLone, N.; Saker, M.; Chamberlain, A.; Schwartz, D. I.; Papangelis, K. Exploring Deaf And Hard of Hearing Peoples’ Perspectives On Tasks In Augmented Reality: Interacting With 3D Objects And Instructional Comprehension. In Yamashita, N.; Evers, V.; Yatani, K.; Ding, X.; Lee, B.; Chetty, M.; Toups Dugas, P. O. (eds.), Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI ''25), Yokohama, Japan. Association for Computing Machinery, New York, NY, USA, Article 1052, 1–14.'
   link: https://dl.acm.org/doi/10.1145/3706598.3713678
   doi: 10.1145/3706598.3713678
   openalex_id: W4409768146
@@ -256,69 +284,47 @@
   authors: Luna, S. M.; Xu, J.; Tigwell, G. W.; LaLone, N.; Saker, M.; Chamberlain, A.; Schwartz, D. I.; Papangelis, K.
   venue: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems
 - type: conference_paper
-  number: 33
-  year: '2025'
-  citation: 'Peng, C.; Cao, L.; Schwartz, D.; Zhang, H. SIGGRAPH ’24: ACM SIGGRAPH 2024 Educator’s Forum, Article No.: 10, Pages 1 – 2.'
-  link: https://dl.acm.org/doi/proceedings/10.1145/3641235
+  number: 31
+  year: '2024'
+  citation: 'Peng, C.; Cao, L.; Schwartz, D.; Zhang, H. Integrating Independent Contributions in a Game Programming Assignment. In Burbano, A. (ed.), SIGGRAPH ’24: ACM SIGGRAPH 2024 Educators Forum, Denver, CO, Article No.: 10, Pages 1 – 2.'
+  link: https://dl.acm.org/doi/10.1145/3641235.3664431
   doi: 10.1145/3641235.3664431
   title: Integrating Independent Contributions in a Game Programming Assignment
   authors: Peng, C.; Cao, L.; Schwartz, D.; Zhang, H.
   venue: Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator's Forum
 - type: conference_paper
-  number: 32
+  number: 30
   year: '2024'
-  citation: 'Xu, J.; Papangelis, K.; Tigwell, G.; Lalone, N.; Zhou, P.; Saker, M.; Chamberlain, A.; Dunham, J.; Luna, S. M.; Schwartz, D. Spatial Computing: Defining the Vision for the Future, CHI EA ’24, May 11–16.'
+  citation: 'Xu, J.; Papangelis, K.; Tigwell, G.; Lalone, N.; Zhou, P.; Saker, M.; Chamberlain, A.; Dunham, J.; Luna, S. M.; Schwartz, D. Spatial Computing: Defining the Vision for the Future. In Mueller, F.; Kyburz, P.; Williamson, J. R.; Sas, C. (eds.), Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA ’24), Honolulu, HI, May 11–16, 2024, pp. 1-4.'
   link: https://dl.acm.org/doi/10.1145/3613905.3643978
   doi: 10.1145/3613905.3643978
   title: 'Spatial Computing: Defining the Vision for the Future'
   authors: Xu, J.; Papangelis, K.; Tigwell, G. W.; Lalone, N.; Zhou, P.; Saker, M.; Chamberlain, A.; Dunham, J.; Luna, S. M.; Schwartz, D.
   venue: Extended Abstracts of the CHI Conference on Human Factors in Computing Systems
 - type: conference_paper
-  number: 31
-  year: '2024'
-  citation: 'Dunham, J.; Xu, J.; Papangelis, K.; LaLone, N.; Saker, M.; Schwartz, D. Pokémon GO as an Advertising Platform: The Case for Locative Advertising in Location-Based Games, ACM Games: Research and Practice, Volume 2, Issue 1, Article No.: 6, pp 1–25.'
-  link: https://dl.acm.org/doi/10.1145/3641509
-  doi: 10.1145/3641509
-  openalex_id: W4391485280
-  orcid_type: journal-article
-  title: 'Pokémon GO as an Advertising Platform: The Case for Locative Advertising in Location-based Games'
-  authors: Dunham, J.; Xu, J.; Papangelis, K.; Lalone, N.; Saker, M.; Schwartz, D.
-  venue: 'Games: Research and Practice'
-- type: conference_paper
-  number: 30
+  number: 29
   year: '2023'
-  citation: 'Dunham, J.; Papangelis, K.; Boulanger, C.; Lalone, N.; Nika, E. L.; Saker, M.; Schwartz, D. Building Positively Affective Location-Based Advertising: A Study of Pokémon GO Players. CHI ’23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, April 2023, Article No.: 570, Pages 1–19.'
+  citation: 'Dunham, J.; Papangelis, K.; Boulanger, C.; Lalone, N.; Nika, E. L.; Saker, M.; Schwartz, D. Building Positively Affective Location-Based Advertising: A Study of Pokémon GO Players. In Schmidt, A.; Väänänen, K.; et al. (eds.), CHI ’23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, Hamburg, Germany, April 2023, Article No.: 570, Pages 1–19.'
   link: https://dl.acm.org/doi/10.1145/3544548.3580939
   doi: 10.1145/3544548.3580939
   openalex_id: W4366549787
   title: 'Building Positively Affective Location-Based Advertising: A Study of Pokémon GO Players'
-  authors: Dunham, J.; Papangelis, K.; Boulanger, C.; Lalone, N.; Nika, E. [.; Saker, M.; Schwartz, D.
+  authors: Dunham, J.; Papangelis, K.; Boulanger, C.; Lalone, N.; Nika, E. L.; Saker, M.; Schwartz, D.
   venue: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems
-- type: conference_paper
-  number: 29
-  year: '2023'
-  citation: Zhang, H.; Cao, L.; Howell, G.; Schwartz, D.; Peng, C. An educational virtual reality game for learning historical events, Virtual Reality 27, 2895–2909.
-  link: https://link.springer.com/chapter/10.1007/978-3-031-35634-6_44
-  doi: 10.1007/s10055-023-00845-5
-  openalex_id: W4385792956
-  orcid_type: journal-article
-  title: An educational virtual reality game for learning historical events
-  authors: Zhang, H.; Cao, L.; Howell, G.; Schwartz, D.; Peng, C.
-  venue: Virtual Reality
 - type: conference_paper
   number: 28
   year: '2023'
-  citation: Cao, L.; Shuminski, J.; Zhang, H.; Solanki, P.; Long, D.; Schwartz, D.; Mardini, I.; Peng, C. Multi-User VR Experience for Creating and Trading Non-Fungible Tokens, International Conference on Human-Computer Interaction, pp. 604-618, Lecture Notes in Computer Science, vol 14027. Springer, Cham.
+  citation: 'Cao, L.; Shuminski, J.; Zhang, H.; Solanki, P.; Long, D.; Schwartz, D.; Mardini, I.; Peng, C. Multi-User VR Experience for Creating and Trading Non-Fungible Tokens, In Chen, J. Y. C.; Fragomeni, G. (eds.), Virtual, Augmented and Mixed Reality: 15th International Conference, VAMR 2023, Held as Part of HCI International 2023, Copenhagen, Denmark, pp. 604-618, Lecture Notes in Computer Science, vol 14027. Springer, Cham.'
   link: https://link.springer.com/chapter/10.1007/978-3-031-35634-6_44
   doi: 10.1007/978-3-031-35634-6_44
   openalex_id: W4383616648
   title: Multi-user VR Experience for Creating and Trading Non-fungible Tokens
   authors: Cao, L.; Shuminski, J.; Zhang, H.; Solanki, P.; Long, D.; Schwartz, D.; Mardini, I.; Peng, C.
-  venue: HCI International 2023 (Lecture Notes in Computer Science 14027)
+  venue: Virtual, Augmented and Mixed Reality (VAMR 2023), HCI International 2023 (Lecture Notes in Computer Science 14027)
 - type: conference_paper
   number: 27
   year: '2022'
-  citation: 'Xu, J.; Papangelis, K.; Dunham, J; Goncalves, J.; LaLone, N. J.; Chamberlain, A., Lykourentzou, I.; Vinhella, F. L.; Schwartz, D. I. Metaverse: The Vision for the Future, CHI EA ’22: Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems, April 2022, Article No.: 167, pp. 1-3.'
+  citation: 'Xu, J.; Papangelis, K.; Dunham, J; Goncalves, J.; LaLone, N. J.; Chamberlain, A., Lykourentzou, I.; Vinella, F. L.; Schwartz, D. I. Metaverse: The Vision for the Future. In Barbosa, S.; Lampe, C.; Appert, C.; Shamma, D. A. (eds.), CHI EA ’22: Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems, New Orleans, LA, April 2022, Article No.: 167, pp. 1-3.'
   link: https://dl.acm.org/doi/10.1145/3491101.3516399
   doi: 10.1145/3491101.3516399
   openalex_id: W4225101029
@@ -328,7 +334,7 @@
 - type: conference_paper
   number: 26
   year: '2022'
-  citation: 'Dunham, J.; Xu, J.; Papangelis, K; Schwartz, D. I. Advertising Location-Based Games: An Exploration in Pokémon GO, CHI EA ’22: Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems, April 2022, Article No.: 271, pp. 1-6.'
+  citation: 'Dunham, J.; Xu, J.; Papangelis, K; Schwartz, D. I. Advertising in Location-Based Games: An Exploration in Pokémon GO. In Barbosa, S.; Lampe, C.; Appert, C.; Shamma, D. A. (eds.), CHI EA ’22: Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems, New Orleans, LA, April 2022, Article No.: 271, pp. 1-6.'
   link: https://dl.acm.org/doi/10.1145/3491101.3519663
   doi: 10.1145/3491101.3519663
   openalex_id: W4225089668
@@ -366,7 +372,7 @@
 - type: conference_paper
   number: 22
   year: '2017'
-  citation: Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Course Modules for Entry Level Students, Proceedings of the 2017 ASEE Annual Conference & Exposition, pp. 435-440.
+  citation: Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Course Modules for Entry Level Students, Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education (SIGCSE ’17), Seattle, WA, pp. 435-440.
   link: https://dl.acm.org/doi/abs/10.1145/3017680.3017709
   doi: 10.1145/3017680.3017709
   openalex_id: W2605080781
@@ -376,7 +382,7 @@
 - type: conference_paper
   number: 21
   year: '2017'
-  citation: Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Cybersecurity Course Content for Entry Level Students, Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education.
+  citation: Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Cybersecurity Course Content for Entry Level Students (Board #133), Proceedings of the 2017 ASEE Annual Conference & Exposition, Columbus, OH.
   link: https://peer.asee.org/board-133-gamifying-cybersecurity-course-content-for-entry-level-students
   doi: 10.18260/1-2--27736
   openalex_id: W3081677249, W2790411031
@@ -435,7 +441,7 @@
 - type: conference_paper
   number: 15
   year: '2010'
-  citation: 'Seager, T. P.; Selinger, E.; Whiddon, D.; Schwartz, D. I. Debunking the Fallacy of the Individual Decision-maker: An Experiential Pedagogy for Sustainability Ethics, The International Symposium on Sustainable Systems and Technology.'
+  citation: 'Seager, T. P.; Selinger, E.; Whiddon, D.; Schwartz, D. I.; Spierre, S.; Berardy, A. Debunking the Fallacy of the Individual Decision-maker: An Experiential Pedagogy for Sustainability Ethics, The International Symposium on Sustainable Systems and Technology.'
   link: https://ieeexplore.ieee.org/document/5507679
   doi: 10.1109/issst.2010.5507679
   openalex_id: W2007426719
@@ -563,137 +569,137 @@
   authors: Dagher, H. J.; Caccese, V.; Herbert, R.; Schwartz, D. I.
   venue: Proceedings of the Second NSF Workshop on Bridge Engineering Research in Progress
 - type: peer_reviewed_abstract_or_talk
-  number: 34
+  number: 33
   year: '2026'
-  citation: 'Katz, S.; Schwartz, D. I. Gamifying Disaster Chaplaincy: an interactive introduction; An Interactive Workshop on Designing Crisis Spiritual Care Mechanics, Disaster Gaming Conference 2026 (October 8).'
+  citation: 'Katz, S.; Schwartz, D. I. Gamifying Disaster Chaplaincy: an interactive introduction; An Interactive Workshop on Designing Crisis Spiritual Care Mechanics, In Simental, A. (ed.), Disaster Gaming Conference 2026, Colorado Springs, CO (October 8).'
   link: https://emdisastergaming.com/pages/em-disaster-gaming-conference-2026
   title: 'Gamifying Disaster Chaplaincy: An Interactive Introduction; An Interactive Workshop on Designing Crisis Spiritual Care Mechanics'
   authors: Katz, S.; Schwartz, D. I.
   venue: Disaster Gaming Conference 2026
 - type: peer_reviewed_abstract_or_talk
-  number: 33
+  number: 32
   year: '2026'
-  citation: Schwartz, D. Jack Voltaic Card Game Demonstration, Disaster Gaming Conference 2026 (October 8).
+  citation: 'Schwartz, D. Jack Voltaic Card Game Demonstration, In Simental, A. (ed.), Disaster Gaming Conference 2026, Colorado Springs, CO (October 8).'
   link: https://emdisastergaming.com/pages/em-disaster-gaming-conference-2026
   title: Jack Voltaic Card Game Demonstration
   authors: Schwartz, D. I.
   venue: Disaster Gaming Conference 2026
 - type: peer_reviewed_abstract_or_talk
-  number: 32
+  number: 31
   year: '2026'
-  citation: 'Schwartz, D. Proposal for a Critical Infrastructure Resilience Game Engine, Global Critical Infrastructure Workshop: Building Resilience in the Age of AI, MORS (September 15).'
+  citation: 'Schwartz, D. Proposal for a Critical Infrastructure Resilience Game Engine. In Lyons, J.; Alderson, D. L.; Chambers, K.; Eisenberg, D.; Hanson, B.; Judson, N. (eds.), Global Critical Infrastructure Workshop: Building Resilience in the Age of AI, MORS, Groton, CT (September 15).'
   link: https://www.mors.org/events/workshops/gci-2026
   title: Proposal for a Critical Infrastructure Resilience Game Engine
   authors: Schwartz, D. I.
   venue: 'Global Critical Infrastructure Workshop: Building Resilience in the Age of AI (MORS)'
 - type: peer_reviewed_abstract_or_talk
-  number: 31
+  number: 30
   year: '2026'
-  citation: Schwartz, D. Sector Down Demonstration (Game Night), Connections 2026.
+  citation: 'Schwartz, D. Sector Down Demonstration (Game Night), Connections USA 2026, Naval Postgraduate School, Monterey, CA.'
   link: https://connections-wargaming.com/
   title: Sector Down Demonstration (Game Night)
   authors: Schwartz, D. I.
-  venue: Connections 2026
-- type: peer_reviewed_abstract_or_talk
-  number: 30
-  year: '2026'
-  citation: Schwartz, D. I.; Katz, S. Where Chaplaincy Meets Wargaming, Connections 2026.
-  link: https://docs.google.com/presentation/d/1D2dMI2nf2SobSMZcYlaN0Njr5X7spZld/edit
-  title: Where Chaplaincy Meets Wargaming
-  authors: Schwartz, D. I.; Katz, S.
-  venue: Connections 2026
+  venue: Connections USA 2026, Naval Postgraduate School
 - type: peer_reviewed_abstract_or_talk
   number: 29
   year: '2026'
-  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play, Natural Hazards Workshop 2026.'
+  citation: 'Schwartz, D. I.; Katz, S. Where Chaplaincy Meets Wargaming, Connections USA 2026, Naval Postgraduate School, Monterey, CA.'
+  link: https://docs.google.com/presentation/d/1D2dMI2nf2SobSMZcYlaN0Njr5X7spZld/edit
+  title: Where Chaplaincy Meets Wargaming
+  authors: Schwartz, D. I.; Katz, S.
+  venue: Connections USA 2026, Naval Postgraduate School
+- type: peer_reviewed_abstract_or_talk
+  number: 28
+  year: '2026'
+  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play. In Peek, L. (ed.), 51st Annual Natural Hazards Research and Applications Workshop, Natural Hazards Center, Boulder, CO; held in Broomfield, CO (June 14).'
   link: https://hazards.colorado.edu/workshop/2026/session/game-night-building-community-and-a-culture-of-disaster-resilience-through-play
   title: 'Game Night: Building Community and a Culture of Disaster Resilience Through Play'
   authors: Schwartz, D. I.
   venue: Natural Hazards Workshop 2026
 - type: peer_reviewed_abstract_or_talk
-  number: 28
+  number: 27
   year: '2026'
-  citation: Katz, S.; Schwartz, D. I. Chaplain Game Jam, F3-02, APC Association of Professional Chaplains 2026 Conference.
+  citation: 'Katz, S.; Schwartz, D. I. Chaplain Game Jam, F3-02, APC Association of Professional Chaplains 2026 Conference, New Orleans, LA.'
   link: https://docs.google.com/presentation/d/1gKuYNzf8wrsoXxEMVUtaMlIz8TpuWF2q/edit?rtpof=true
   title: Chaplain Game Jam
   authors: Katz, S.; Schwartz, D. I.
   venue: Association of Professional Chaplains (APC) 2026 Conference
 - type: peer_reviewed_abstract_or_talk
-  number: 27
+  number: 26
   year: '2026'
-  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J. Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design, The 94th MORS Symposium.'
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J. Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design. In Bane, K. (ed.), The 94th MORS Symposium, U.S. Air Force Academy, CO.'
   link: https://docs.google.com/presentation/d/1tmnkvJFW6MzfnJ4egbGMfX08OxUPvqkW/edit?usp=drive_link&ouid=106659693919235830847&rtpof=true&sd=true
   title: 'Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design'
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J.
   venue: 94th MORS Symposium
 - type: peer_reviewed_abstract_or_talk
-  number: 26
-  year: '2025'
-  citation: 'Schwartz, D. I.; Weeden, C.; Limikovskyi, Y.; Carrasco, F. Cybersecurity & Defense: Strategies for Critical Infrastructure, VDS+ 2025 (Valencia start-up conference,'
-  link: https://vds.tech/event/cybersecurity-defense-strategies-for-critical-infrastructure/
-  title: 'Cybersecurity & Defense: Strategies for Critical Infrastructure'
-  authors: Schwartz, D. I.; Weeden, C.; Limikovskyi, Y.; Carrasco, F.
-  venue: VDS+ 2025, Valencia
-- type: peer_reviewed_abstract_or_talk
   number: 25
   year: '2025'
-  citation: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. Critical Infrastructure in Your Home Town, Rochester Security Summit 2025.
+  citation: 'Schwartz, D. I.; Weeden, C.; Lomikovskyi, Y.; Carrasco, F. Cybersecurity & Defense: Strategies for Critical Infrastructure. In Ferragud, D., et al. (eds.), Aerospace & Defense Forum, VDS 2025, Valencia, Spain (October 22).'
+  link: https://vds.tech/event/cybersecurity-defense-strategies-for-critical-infrastructure/
+  title: 'Cybersecurity & Defense: Strategies for Critical Infrastructure'
+  authors: Schwartz, D. I.; Weeden, C.; Lomikovskyi, Y.; Carrasco, F.
+  venue: VDS 2025, Valencia
+- type: peer_reviewed_abstract_or_talk
+  number: 24
+  year: '2025'
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. Critical Infrastructure in Your Home Town, Rochester Security Summit 2025, Rochester, NY (October 8).'
   link: https://docs.google.com/presentation/d/1HnMJKU9sQvvwjc4lgctcaoA54zgzlqPL/edit?slide=id.p1
   title: Critical Infrastructure in Your Home Town
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Rochester Security Summit 2025
 - type: peer_reviewed_abstract_or_talk
-  number: 24
+  number: 23
   year: '2025'
-  citation: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. (2025, October 1). Educating Critical Infrastructure Stakeholders through Games, Usability Associates Consortium Meeting, www.usabilityassociates.com.
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. (2025, October 1). Educating Critical Infrastructure Stakeholders through Games. In Caplan, S.; Harper, C. (eds.), Usability Associates Consortium Meeting, Rochester, NY.'
   link: https://www.usabilityassociates.com/
   title: Educating Critical Infrastructure Stakeholders through Games
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Usability Associates Consortium Meeting
 - type: peer_reviewed_abstract_or_talk
-  number: 23
+  number: 22
   year: '2025'
-  citation: Schwartz, D. I. Leveraging Game Technology for Engineering Design, Serious Play 2025.
+  citation: 'Schwartz, D. I. Leveraging Game Technology for Engineering Design. In Darvasi, P. (ed.), Serious Play 2025, St. John Fisher University, Rochester, NY.'
   link: https://docs.google.com/presentation/d/1czQj8lWbKGcwx9BTaBfsClIjlUE68bPJ/edit?slide=id.p1
   title: Leveraging Game Technology for Engineering Design
   authors: Schwartz, D. I.
   venue: Serious Play 2025
 - type: peer_reviewed_abstract_or_talk
-  number: 22
+  number: 21
   year: '2025'
-  citation: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. Tabletop Exercises in DefCon-33’s Biohacking Village.
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. Tabletop Exercises in DefCon-33’s Biohacking Village. In Alli, N. (ed.), DEF CON 33, Las Vegas, NV.'
   link: https://www.villageb.io/def-con-33
   title: Tabletop Exercises
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: DEF CON 33 Biohacking Village
 - type: peer_reviewed_abstract_or_talk
-  number: 21
+  number: 20
   year: '2025'
-  citation: 'Poplin, A.; de Sena, Í; Schlieder, C.; Göbel, S.; Schwartz, D.; Sousa, M. Geogames in Action: Insights from Experts on Play, Planning, and Participation (panel), Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play, University College Dublin.'
+  citation: 'Poplin, A.; de Sena, Í; Schlieder, C.; Göbel, S.; Schwartz, D.; Sousa, M. Geogames in Action: Insights from Experts on Play, Planning, and Participation (panel). In Poplin, A.; Sousa de Sena, Í.; Andrade, B. (eds.), Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play, Dublin, Ireland (June 9).'
   link: https://geogameslab.net/wp-content/uploads/2025/06/2025_2ggs_program_final.pdf
   title: 'Geogames in Action: Insights from Experts on Play, Planning, and Participation (panel)'
   authors: Poplin, A.; de Sena, Í.; Schlieder, C.; Göbel, S.; Schwartz, D.; Sousa, M.
   venue: 'Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play'
 - type: peer_reviewed_abstract_or_talk
-  number: 20
+  number: 19
   year: '2025'
-  citation: Schwartz, D. I.; Katz, S. Chaplaincy Game Jam, NAJC Conference 2025.
+  citation: 'Schwartz, D. I.; Katz, S. Chaplaincy Game Jam, NAJC Conference 2025, Skokie, IL (May 12).'
   link: https://najc.member365.com/cmfiles/c43811a675b0f0c8/fileManager/public/files/NAJC_2025_Conference_Schedule_2025_05_08.pdf
   title: Chaplaincy Game Jam
   authors: Schwartz, D. I.; Katz, S.
   venue: NAJC Conference 2025
 - type: peer_reviewed_abstract_or_talk
-  number: 19
+  number: 18
   year: '2024'
-  citation: 'Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B. Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games, Global Critical Infrastructure Workshop, 2024 Global Critical Infrastructure Workshop Tracks: Resilience MORS, October 22-24.'
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B. Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games. In Desai, J. (ed.), Global Critical Infrastructure Workshop, 2024 Global Critical Infrastructure Workshop Tracks: Resilience MORS, Garmisch, Germany, October 22-24.'
   link: https://info.mors.org/Events/Workshops/Past-Workshops/Global-Critical-Infrastructure-Workshop
   title: Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games
   authors: Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B.
   venue: 2024 Global Critical Infrastructure Workshop (MORS)
 - type: peer_reviewed_abstract_or_talk
-  number: 18
+  number: 17
   year: '2024'
-  citation: Peng, C.; Cao, L.; Schwartz, D.; Zhang, H. Integrating Independent Contributions in a Game Programming Assignment. In Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator’s Forum (SIGGRAPH Educators Forum ’24), July 27 - August 01, 2024. ACM, New York, NY, USA, 2 pages.
+  citation: 'Peng, C.; Cao, L.; Schwartz, D.; Zhang, H. Integrating Independent Contributions in a Game Programming Assignment. In Burbano, A. (ed.), Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator’s Forum (SIGGRAPH Educators Forum ’24), Denver, CO, July 28 - August 1, 2024. ACM, New York, NY, USA, 2 pages.'
   link: https://dl.acm.org/doi/10.1145/3641235.3664431
   doi: 10.1145/3641235.3664431
   openalex_id: W4400143304
@@ -702,70 +708,64 @@
   authors: Peng, C.; Cao, L.; Schwartz, D.; Zhang, H.
   venue: Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator's Forum
 - type: peer_reviewed_abstract_or_talk
-  number: 17
+  number: 16
   year: '2024'
-  citation: 'Schwartz, D. I. (et al). Listening Session: Playing With Disaster—Games to Reduce Risk, 49th Annual Natural Hazards, Research and Applications Workshop.'
+  citation: 'Schwartz, D. I. (et al). Listening Session: Playing With Disaster—Games to Reduce Risk. In Peek, L. (ed.), 49th Annual Natural Hazards, Research and Applications Workshop, Broomfield, CO (July 14).'
   link: https://hazards.colorado.edu/workshop/2024/session/listening-session-playing-with-disaster%E2%80%94games-to-reduce-risk?row=7
   title: 'Listening Session: Playing With Disaster—Games to Reduce Risk'
   authors: Schwartz, D. I.; others
   venue: 49th Annual Natural Hazards Research and Applications Workshop
 - type: peer_reviewed_abstract_or_talk
-  number: 16
+  number: 15
   year: '2023'
-  citation: 'Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C. Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology, presentation, MORS 91st Symposium.'
+  citation: 'Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C. Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology, presentation. In Cobb, J. (ed.), MORS 91st Symposium, West Point, NY.'
   link: https://info.mors.org/Events/Symposium/Past-Symposiums/2023-91st-Symposium
   title: 'Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology'
   authors: Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C.
   venue: MORS 91st Symposium
 - type: peer_reviewed_abstract_or_talk
-  number: 15
+  number: 14
   year: '2023'
-  citation: 'Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D. Gaming that Saves Lives: Toward Resilience Games, poster, Great Lakes Security Day, RIT.'
+  citation: 'Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D. Gaming that Saves Lives: Toward Resilience Games, poster, Great Lakes Security Day, RIT, Rochester, NY (April 21).'
   orcid_type: conference-poster
   title: 'Gaming that Saves Lives: Toward Resilience Games'
   authors: Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D.
   venue: Great Lakes Security Day, RIT
 - type: peer_reviewed_abstract_or_talk
-  number: 14
+  number: 13
   year: '2023'
   citation: 'Schwartz, D. I. (Beyond) Serious Games, ACM Games: Research and Practice.'
   title: (Beyond) Serious Games
   authors: Schwartz, D. I.
   venue: 'ACM Games: Research and Practice'
 - type: peer_reviewed_abstract_or_talk
-  number: 13
+  number: 12
   year: '2023'
-  citation: DeBartolo, E. A. & Schwartz, D. I. Game Jam, 2023 KEEN National Conference.
+  citation: 'DeBartolo, E. A. & Schwartz, D. I. Game Jam, 2023 KEEN National Conference, Atlanta, GA.'
   link: https://na.eventscloud.com/website/45812/agenda/
   title: Game Jam
   authors: DeBartolo, E. A.; Schwartz, D. I.
   venue: 2023 KEEN National Conference
 - type: peer_reviewed_abstract_or_talk
-  number: 12
+  number: 11
   year: '2022'
-  citation: 'DeBartolo, E. A. & Schwartz, D. I. Capstone Design: The Role Playing Adventure Game, Capstone Design Conference 2022 | results.'
+  citation: 'DeBartolo, E. A. & Schwartz, D. I. Capstone Design: The Role Playing Adventure Game. In Sangelkar, S.; Stanfill, K. (eds.), Capstone Design Conference 2022, University of Texas at Dallas, Richardson, TX (June 6).'
   link: https://capstonedesigncommunity.org/sites/default/files/documents/Conference2022/Conference22%20Workshop%20Summary.pdf
   title: 'Capstone Design: The Role Playing Adventure Game'
   authors: DeBartolo, E. A.; Schwartz, D. I.
   venue: Capstone Design Conference 2022
 - type: peer_reviewed_abstract_or_talk
-  number: 11
+  number: 10
   year: '2022'
-  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code.'
+  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code. Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee, online (May 13).'
+  link: https://education.siggraph.org/newcontent/first-soiree-may-13
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
-- type: peer_reviewed_abstract_or_talk
-  number: 10
-  year: '2021'
-  citation: 'Schwartz, D. I.; Tomaszewski, B. (2021). When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games. Middle Atlantic American Society for Engineering Education (ASEE) Conference 2021, Villanova, PA.'
-  link: https://peer.asee.org/collections/middle-atlantic-asee-section-spring-2021-conference
-  title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
-  authors: Schwartz, D. I.; Tomaszewski, B.
-  venue: Middle Atlantic ASEE Conference 2021
+  venue: Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee (online)
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
-  citation: 'Schwartz, D. I.; Tomaszewski, B. (2021). When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games. Middle Atlantic American Society for Engineering Education (ASEE) Conference 2021, Villanova, PA.'
+  citation: 'Schwartz, D. I.; Tomaszewski, B. (2021). When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games. In Singh, P.; Huang, J. (eds.), Middle Atlantic American Society for Engineering Education (ASEE) Spring 2021 Conference, hosted by Villanova University, Villanova, PA, held online (April 9-10).'
   link: https://peer.asee.org/collections/middle-atlantic-asee-section-spring-2021-conference
   title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
   authors: Schwartz, D. I.; Tomaszewski, B.
@@ -780,14 +780,14 @@
 - type: peer_reviewed_abstract_or_talk
   number: 7
   year: '2015'
-  citation: 'Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P. (2015). Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration, the 24th Annual Conference on Instruction & Technology (CIT 2015), SUNY Geneseo, NY.'
+  citation: 'Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P. (2015). Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration, the 24th Annual Conference on Instruction & Technology (CIT 2015), SUNY Geneseo, NY (May 28).'
   title: 'Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration'
   authors: Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P.
   venue: 24th Annual Conference on Instruction & Technology (CIT 2015)
 - type: peer_reviewed_abstract_or_talk
   number: 6
   year: '2014'
-  citation: Tomaszewski, B.; Szarzynski, J.; Schwartz, D. I. (2014). Serious Games for Disaster Risk Reduction Spatial Thinking, GIScience 2014
+  citation: 'Tomaszewski, B.; Szarzynski, J.; Schwartz, D. I. (2014). Serious Games for Disaster Risk Reduction Spatial Thinking (extended abstract). In Stewart, K.; Pebesma, E.; Navratil, G.; Fogliaroni, P.; Duckham, M. (eds.), Extended Abstract Proceedings of GIScience 2014: Eighth International Conference on Geographic Information Science, Vienna, Austria.'
   title: Serious Games for Disaster Risk Reduction Spatial Thinking
   authors: Tomaszewski, B.; Szarzynski, J.; Schwartz, D. I.
   venue: GIScience 2014
@@ -827,19 +827,12 @@
   authors: Schwartz, D. I.
   venue: ASEE St. Lawrence Section Conference
 - type: invited_talk
-  number: 10
+  number: 9
   year: '2016'
-  citation: Schwartz, D. I.; Pan, Y. (2016). IPAR, NSF ATE Conference 2016, Washington, DC.
+  citation: 'Schwartz, D. I.; Pan, Y. (2016). IPAR, 23rd National ATE Principal Investigators Conference (NSF ATE), Washington, DC.'
   title: IPAR
   authors: Schwartz, D. I.; Pan, Y.
   venue: NSF ATE Conference 2016
-- type: invited_talk
-  number: 9
-  year: '2014'
-  citation: Tomaszewski, B.; Szarzynski; J. Schwartz, D. I. (2014). Serious Games for Disaster Risk Reduction Spatial Thinking, GIScience 2014 (extended abstract).
-  title: Serious Games for Disaster Risk Reduction Spatial Thinking (extended abstract)
-  authors: Tomaszewski, B.; Szarzynski, J.; Schwartz, D. I.
-  venue: GIScience 2014
 - type: invited_talk
   number: 8
   year: '2012'
