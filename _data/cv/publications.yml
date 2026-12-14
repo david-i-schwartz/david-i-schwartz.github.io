@@ -750,9 +750,10 @@
 - type: peer_reviewed_abstract_or_talk
   number: 10
   year: '2022'
-  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code.'
+  citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code. Open-source code repository, Rochester, NY.'
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
+  venue: Open-source code repository, Rochester, NY
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
