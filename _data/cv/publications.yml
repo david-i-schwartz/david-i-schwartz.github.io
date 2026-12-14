@@ -1,7 +1,7 @@
 - type: book_or_chapter
   number: 7
   year: '2026'
-  citation: 'Schwartz, C., Pelletier, J., Schwartz, D.I., Wright, M., Hickerson, A. “Deepfakes in Narrative Warfare.” In Vieira, A.; Adib-Moghaddam, A.; Eslami, M. (eds.), Artificial Intelligence and International Security: Redefining arms races and contemporary warfare. Manchester University Press, ISBN: 978-1-5261-9616-3.'
+  citation: 'Schwartz, C., Pelletier, J., Schwartz, D.I., Wright, M., Hickerson, A. “Deepfakes in Narrative Warfare.” In Vieira, A.; Adib-Moghaddam, A.; Eslami, M. (eds.), Artificial Intelligence and International Security: Redefining arms races and contemporary warfare, Chapter 4, pp. 153–194. Manchester, UK: Manchester University Press, ISBN: 978-1-5261-9616-3.'
   link: https://manchesteruniversitypress.co.uk/9781526196163/
   doi: 10.7765/9781526196170.00011
   title: Deepfakes in narrative warfare
@@ -225,10 +225,11 @@
 - type: game_or_simulation
   number: 1
   year: '2011'
-  citation: BioDrill (David I. Schwartz with Jessica Bayliss and Jesse O’Brien). We released the game to the sponsor.
+  citation: BioDrill (David I. Schwartz with Jessica Bayliss and Jesse O’Brien), Rochester Institute of Technology. We released the game to the sponsor.
   link: https://www.youtube.com/watch?v=sBDB7uxVuSg
   title: BioDrill
   authors: Schwartz, D. I.; Bayliss, J.; O’Brien, J.
+  venue: Rochester Institute of Technology
 - type: creative_work
   number: 2
   year: '2026'
@@ -603,7 +604,7 @@
 - type: peer_reviewed_abstract_or_talk
   number: 28
   year: '2026'
-  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play, 51st Annual Natural Hazards Research and Applications Workshop, Broomfield, CO (June 14).'
+  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play. In Peek, L. (ed.), 51st Annual Natural Hazards Research and Applications Workshop, Natural Hazards Center, Boulder, CO; held in Broomfield, CO (June 14).'
   link: https://hazards.colorado.edu/workshop/2026/session/game-night-building-community-and-a-culture-of-disaster-resilience-through-play
   title: 'Game Night: Building Community and a Culture of Disaster Resilience Through Play'
   authors: Schwartz, D. I.
