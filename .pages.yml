@@ -382,7 +382,7 @@ content:
       - { name: nsf_title, label: "Title as NSF lists it (optional, if different)", type: string }
       - { name: start, label: "Start month (YYYY-MM, optional)", type: string }
       - { name: end, label: "End month (YYYY-MM, optional)", type: string }
-      - { name: amount, label: "Exact amount in dollars (optional)", type: number }
+      - { name: amount, label: "Exact amount in dollars (optional, digits only)", type: string }
       - { name: intellectual_merit, label: "Results: Intellectual Merit (optional; for Results from Prior NSF Support)", type: text }
       - { name: broader_impacts, label: "Results: Broader Impacts (optional)", type: text }
       - { name: products, label: "Research products and where to get them (one per box, optional)", type: string, list: true }
@@ -483,7 +483,7 @@ content:
           - { name: nsf_title, label: "Title as NSF lists it (optional, if different)", type: string }
           - { name: start, label: "Start month (YYYY-MM, optional)", type: string }
           - { name: end, label: "End month (YYYY-MM, optional)", type: string }
-          - { name: amount, label: "Exact amount in dollars (optional)", type: number }
+          - { name: amount, label: "Exact amount in dollars (optional, digits only)", type: string }
           - { name: intellectual_merit, label: "Results: Intellectual Merit (optional; for Results from Prior NSF Support)", type: text }
           - { name: broader_impacts, label: "Results: Broader Impacts (optional)", type: text }
           - { name: products, label: "Research products and where to get them (one per box, optional)", type: string, list: true }

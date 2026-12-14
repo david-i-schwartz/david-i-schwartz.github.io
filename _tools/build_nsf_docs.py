@@ -51,7 +51,7 @@ people = load('people')
 private = yaml.safe_load(open(args.private, encoding='utf-8')) if args.private else []
 os.makedirs(args.out, exist_ok=True)
 grants_new = load('grants')
-funding = [g for g in funding if isinstance(g, dict) and 'title' in g]
+funding = [dict(g, title=g.get('title') or '') for g in funding if isinstance(g, dict) and ('title' in g or 'sponsor' in g)]
 
 def fold(s): return ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).lower()
 def key(name):
@@ -271,7 +271,8 @@ for g in nsf:
     para(doc, x.get('title_nsf') or g['title'], True, 12)
     p = para(doc, f"Award {x.get('award_number', '')}".strip() + ', ' if x.get('award_number') else '')
     if not x.get('award_number'): gaprun(p, 'award number not in CV')
-    amt = f"${x['amount']:,}" if x.get('amount') else f"${g['amount_k']}K (CV, rounded)"
+    amt_n = re.sub(r'[^0-9]', '', str(x.get('amount') or ''))
+    amt = f"${int(amt_n):,}" if amt_n else f"${g['amount_k']}K (CV, rounded)"
     per = f"{x['start']} to {x['end']}" if x.get('start') else f"start {g['years']}"
     p.add_run(f"{amt}, {per}. Role: {g['role']}.")
     if not x.get('start'): gaprun(p, 'exact dates not in CV')
