@@ -1,0 +1,237 @@
+# People you work with, for NSF's Collaborators and Other Affiliations (COA) form.
+# _tools/build_nsf_docs.py reads this with publications.yml, theses.yml, service.yml, and funding.yml.
+# Not shown on the site. Co-authors and their dates come from publications.yml automatically;
+# this file adds what publications don't hold.
+#   name: Last, F. M. (as NSF wants it)
+#   affiliation, department: current organization (department optional)
+#   aliases: other spellings used in publication author lists
+#   collaborator: true for project collaborators (grants, student research, and so on); COA Table 4 "C"
+#   collab_last_active: YYYY-MM of the last project collaboration; leave blank while ongoing
+#   editor_of: journal or collection, for editors-in-chief and co-editors you work with (COA Table 5)
+# Keep emails and personal or business conflicts (COA Table 2) out of this public repo.
+- name: Abitbol, A.
+  affiliation: US Army
+  department: Army Transformation and Training Command
+  aliases:
+  - Abitbol, D.
+  - Abitbol, A. D.
+  collaborator: true
+- name: Andrade, B.
+  affiliation: Portucalense University
+  editor_of: Urban Planning Vol 11, Geogames
+- name: Bayliss, J.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+  collaborator: true
+- name: Brown, C.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Cao, L.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Carrasco, F.
+  affiliation: Valencia, Spain government
+  department: Regional Secretary for Innovation
+- name: Chamberlain, A.
+  affiliation: University of Nottingham
+  department: Mixed Reality Lab
+- name: de Sena, I.
+  affiliation: University College Dublin
+  department: School of Architecture
+- name: DeBartolo, E.
+  affiliation: Rochester Institute of Technology
+  department: Mechanical Engineering
+- name: Dodig, M.
+  affiliation: Universität Berlin
+  aliases:
+  - Brković Dodig, M.
+  editor_of: Urban Planning Vol 11, Geogames
+- name: Dunham, J.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Genoese-Zerbi, V.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Gobel, S.
+  affiliation: Technical University of Darmstadt
+  department: Serious Games Research Group
+- name: Goncalves, J.
+  affiliation: University Of Melbourne
+  department: Computing and Information Systems
+- name: Guttieri, K.
+  affiliation: West Point Military Academy
+  department: Army Cyber Institute
+- name: Hickerson, A.
+  affiliation: University of Mississippi
+  department: School of Journalism and New Media
+- name: Howell, G.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Indovina, J.
+  affiliation: Rochester Institute of Technology
+  department: School of Design
+  collaborator: true
+- name: LaLone, N.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Lamkin-Kennar, K.
+  affiliation: Rochester Institute of Technology
+  department: Mechanical Engineering
+  collaborator: true
+- name: Limikovskyi, Y
+  affiliation: IRON Cluster
+  department: GR & Partnerships
+- name: Long, D.
+  affiliation: Rochester Institute of Technology
+  department: MAGIC
+  collaborator: true
+  collab_last_active: 2023-07
+- name: Luna, S.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Luna, S. M.
+  affiliation: Rochester Institute of Technology
+  department: HCI
+- name: Lykourentzou, I.
+  affiliation: Utrect University
+  department: Collaborative Technologies Lab
+- name: Lyu, D.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+- name: Mardini, I.
+  affiliation: Rochester Institute of Technology
+  department: 3D Digital Graphics
+  collaborator: true
+  collab_last_active: 2023-07
+- name: Meneely, A.
+  affiliation: Rochester Institute of Technology
+  department: Department of Software Engineering
+  collaborator: true
+- name: Nack, E.
+  affiliation: West Point Military Academy
+  department: Army Cyber Institute
+- name: Nakatsu, R.
+  affiliation: Kyoto University
+  editor_of: Entertainment Computing
+- name: Nika, E.
+  affiliation: University of Sutherland
+  department: Psychology
+- name: Papangelis, K.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Pelletier, J.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+  collaborator: true
+- name: Peng, C.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+  collaborator: true
+- name: Poplin, A.
+  affiliation: Iowa State University
+  department: Community & Regional Planning
+  collaborator: true
+  editor_of: Urban Planning Vol 11, Geogames
+- name: Raees, M.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Rahbari, H.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+  collaborator: true
+- name: Rantanen, E.
+  affiliation: Rochester Institute of Technology
+  department: Psychology
+  collaborator: true
+- name: Rascan, E.
+  affiliation: Ministry of Defence of the Republic of Slovenia
+  department: Advisor of the Civil Defence Division
+- name: Rashedi, E.
+  affiliation: Rochester Institute of Technology
+  department: Industrial Engineering
+  collaborator: true
+- name: Rauterberg, M.
+  affiliation: Eindhoven University of Technology
+  editor_of: Entertainment Computing
+- name: Rice, J.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+- name: Robertson, J.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Saker, M.
+  affiliation: City University London
+  department: Digital Sociology and Societal Change
+- name: Schlieder, C.
+  affiliation: University of Bamberg
+  department: Applied Computer Science
+- name: Schnieder, J.
+  affiliation: Rochester Institute of Technology
+  department: Civil Engineering
+  collaborator: true
+- name: Schwartz, C.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+  collaborator: true
+  collab_last_active: 2025-12
+- name: Shuminski, J.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Sohrawardi, S.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+- name: Solanki, P.
+  affiliation: Rochester Institute of Technology
+  department: MAGIC Spell Studios
+- name: Sumita, M.
+  affiliation: Rochester Institute of Technology
+  department: Cybersecurity
+  collaborator: true
+- name: Tigwell, G.
+  affiliation: Rochester Institute of Technology
+  department: iSchool
+- name: Tomaszewski, B.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+  collaborator: true
+- name: Traczykowski, L.
+  affiliation: Aston University
+  department: Aston Law School
+- name: Underwood, J.
+  affiliation: California State University Chico
+  department: Computer Animation and Game Development
+- name: Vinella, F.
+  affiliation: Utrect University
+  department: Human Centered Computing
+- name: Weeden, C.
+  affiliation: Rochester Institute of Technology
+  department: ESL GCI
+- name: Whitham, S.
+  affiliation: US Army
+  department: United States Cyber Command
+  collaborator: true
+  collab_last_active: 2023-06
+- name: Wilkinson, C.
+  affiliation: West Point Military Academy
+  department: Army Cyber Institute (retired)
+  collaborator: true
+  collab_last_active: 2023-06
+- name: Wright, M.
+  affiliation: Rochester Institute of Technology
+  department: Department of Cybersecurity
+  collaborator: true
+  collab_last_active: 2025-06
+- name: Xu, J.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Yang, A.
+  affiliation: Iowa State University
+  department: Graphic Design
+  aliases:
+  - Yang, Z.
+- name: Zhang, H.
+  affiliation: Rochester Institute of Technology
+  department: Interactive Games and Media
+- name: Zhou, P.
+  affiliation: Aarhus University
+  department: Department of Electrical and Computer Engineering

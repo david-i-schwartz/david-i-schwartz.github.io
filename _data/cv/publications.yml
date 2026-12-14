@@ -113,6 +113,7 @@
   title: 'Supporting Disaster Resilience Spatial Thinking with Serious GeoGames: Project Lily Pad'
   authors: Tomaszewski, B.; Walker, A.; Gawlik, E.; Lane, C.; Williams, S.; Orieta, D.; McDaniel, C.; Plummer, M.; Nair, A.; San Jose, N.; Terrell, N.; Pecsok, K.; Thomley, E.; Mahoney, E.; Haberlack, E.; Schwartz, D.
   venue: ISPRS International Journal of Geo-Information
+  grant: '1659735'
 - type: journal
   number: 5
   year: '2011'
@@ -373,6 +374,7 @@
   title: Gamifying Course Modules for Entry Level Students
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education
+  grant: DUE-1400567
 - type: conference_paper
   number: 21
   year: '2017'
@@ -383,6 +385,7 @@
   title: Gamifying Cybersecurity Course Content for Entry Level Students
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ASEE Annual Conference & Exposition
+  grant: DUE-1400567
 - type: conference_paper
   number: 20
   year: '2016'
@@ -402,6 +405,7 @@
   title: Gamified digital forensics course modules for undergraduates
   authors: Pan, Y.; Schwartz, D.; Mishra, S.
   venue: 2015 IEEE Integrated STEM Education Conference
+  grant: DUE-1400567
 - type: conference_paper
   number: 18
   year: '2012'
@@ -422,6 +426,7 @@
   title: Game-based forensics course for first year students
   authors: Pan, Y.; Mishra, S.; Yuan, B.; Stackpole, B.; Schwartz, D.
   venue: Proceedings of the 13th annual conference on Information technology education
+  grant: DUE-1400567
 - type: conference_paper
   number: 16
   year: '2010'
@@ -717,6 +722,7 @@
   title: 'Game Design for Critical Infrastructure Resilience: Game Engine Integration with Geospatial Technology'
   authors: Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C.
   venue: MORS 91st Symposium
+  grant: '1659735'
 - type: peer_reviewed_abstract_or_talk
   number: 15
   year: '2023'
@@ -762,6 +768,7 @@
   title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
   authors: Schwartz, D. I.; Tomaszewski, B.
   venue: Middle Atlantic ASEE Conference 2021
+  grant: '1659735'
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
@@ -770,6 +777,7 @@
   title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
   authors: Schwartz, D. I.; Tomaszewski, B.
   venue: Middle Atlantic ASEE Conference 2021
+  grant: '1659735'
 - type: peer_reviewed_abstract_or_talk
   number: 8
   year: '2016'
@@ -777,6 +785,7 @@
   title: Gamifying Cybersecurity Modules for Entry Level Students
   authors: Pan, Y.; McGlinn, R.; Mishra, S.; Schwartz, D. I.
   venue: 21st CISSE Colloquium
+  grant: DUE-1400567
 - type: peer_reviewed_abstract_or_talk
   number: 7
   year: '2015'
@@ -784,6 +793,7 @@
   title: 'Gamified Digital Forensics Course Modules for Entry-Level Students: Presentation and Demonstration'
   authors: Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P.
   venue: 24th Annual Conference on Instruction & Technology (CIT 2015)
+  grant: DUE-1400567
 - type: peer_reviewed_abstract_or_talk
   number: 6
   year: '2014'

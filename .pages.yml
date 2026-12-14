@@ -300,6 +300,7 @@ content:
       - { name: citation, label: Full citation, type: text, required: true }
       - { name: link, label: "Link (https://…, optional)", type: string }
       - { name: doi, label: "DOI (optional, like 10.1145/3544548.3580939; makes the Link if Link is blank)", type: string }
+      - { name: grant, label: "Grant this came from (optional; the NSF award number, like 1659735)", type: string }
 
   - name: add_press
     label: "Add · Press or news item"
@@ -377,6 +378,14 @@ content:
       - { name: role, label: Role (PI, Co-PI, KP), type: string }
       - { name: amount_k, label: "Amount ($K)", type: string }
       - { name: notes, label: Notes, type: string }
+      - { name: award_number, label: "NSF award number (optional; for NSF documents)", type: string }
+      - { name: nsf_title, label: "Title as NSF lists it (optional, if different)", type: string }
+      - { name: start, label: "Start month (YYYY-MM, optional)", type: string }
+      - { name: end, label: "End month (YYYY-MM, optional)", type: string }
+      - { name: amount, label: "Exact amount in dollars (optional)", type: number }
+      - { name: intellectual_merit, label: "Results: Intellectual Merit (optional; for Results from Prior NSF Support)", type: text }
+      - { name: broader_impacts, label: "Results: Broader Impacts (optional)", type: text }
+      - { name: products, label: "Research products and where to get them (one per box, optional)", type: string, list: true }
 
   - name: add_student
     label: "Add · Graduate student"
@@ -470,6 +479,14 @@ content:
           - { name: role, label: Role (PI, Co-PI, KP), type: string }
           - { name: amount_k, label: "Amount ($K)", type: string }
           - { name: notes, label: Notes, type: string }
+          - { name: award_number, label: "NSF award number (optional; for NSF documents)", type: string }
+          - { name: nsf_title, label: "Title as NSF lists it (optional, if different)", type: string }
+          - { name: start, label: "Start month (YYYY-MM, optional)", type: string }
+          - { name: end, label: "End month (YYYY-MM, optional)", type: string }
+          - { name: amount, label: "Exact amount in dollars (optional)", type: number }
+          - { name: intellectual_merit, label: "Results: Intellectual Merit (optional; for Results from Prior NSF Support)", type: text }
+          - { name: broader_impacts, label: "Results: Broader Impacts (optional)", type: text }
+          - { name: products, label: "Research products and where to get them (one per box, optional)", type: string, list: true }
 
   - name: cv_publications
     label: "CV · 5. Publications"
@@ -501,6 +518,7 @@ content:
       - { name: title, label: "Title (for the BibTeX/ORCID export; the site shows the citation above)", type: string }
       - { name: authors, label: "Authors (for the export, like Schwartz, D. I.; Bayliss, J. D.)", type: string }
       - { name: venue, label: "Venue: journal, conference or publisher (for the export)", type: string }
+      - { name: grant, label: "Grant this came from (optional; the NSF award number, like 1659735)", type: string }
       - name: orcid_type
         label: "ORCID work type (optional; blank uses the usual one for this type)"
         type: select
@@ -520,6 +538,22 @@ content:
             - { value: artistic-performance, label: "Artistic performance" }
             - { value: other, label: "Other" }
       - { name: openalex_id, label: "OpenAlex ID (optional; filled in automatically)", type: string }
+
+  - name: cv_people
+    label: "CV · People (for NSF collaborators list)"
+    description: "People you work with, for NSF's Collaborators and Other Affiliations form. Not shown on the site. Co-authors and their dates come from Publications on their own; add affiliations, project collaborators, and editors here. Keep emails and personal or business conflicts out: this repo is public."
+    type: file
+    path: _data/cv/people.yml
+    format: yaml
+    list: true
+    fields:
+      - { name: name, label: "Name (Last, F. M.)", type: string, required: true }
+      - { name: affiliation, label: Organization, type: string }
+      - { name: department, label: "Department (optional)", type: string }
+      - { name: aliases, label: "Other spellings in author lists (one per box)", type: string, list: true }
+      - { name: collaborator, label: "Project collaborator (grants, student research, and so on)", type: boolean }
+      - { name: collab_last_active, label: "Last active on a project (YYYY-MM; blank while ongoing)", type: string }
+      - { name: editor_of, label: "Editor you work with: journal or collection (optional)", type: string }
 
   - name: cv_press
     label: "CV · 5. Press & news"
