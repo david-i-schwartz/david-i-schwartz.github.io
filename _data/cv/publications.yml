@@ -211,18 +211,18 @@
   venue: MAGIC Spell Studios
 - type: game_or_simulation
   number: 4
-  year: '2022'
-  citation: 'ATLAS: an open-source collection of game development examples with fully commented code, Schwartz, D. I. Code repository, Rochester Institute of Technology, Rochester, NY.'
-  title: 'ATLAS: An Open-Source Collection of Game Development Examples with Fully Commented Code'
-  authors: Schwartz, D. I.
-  venue: Open-source code repository, Rochester Institute of Technology, Rochester, NY
-- type: game_or_simulation
-  number: 3
   year: '2017'
   citation: IPAR, Schwartz, D. I. (with Yin Pan and Sumita Mishra). IPAR, Rochester Institute of Technology, forensic-games.csec.rit.edu (now closed).
   title: IPAR
   authors: Schwartz, D. I.; Pan, Y.; Mishra, S.
   venue: Rochester Institute of Technology
+- type: game_or_simulation
+  number: 3
+  year: '2015'
+  citation: 'ATLAS: an open-source collection of game development examples with fully commented code, Schwartz, D. I. Code repository, Rochester Institute of Technology, Rochester, NY.'
+  title: 'ATLAS: An Open-Source Collection of Game Development Examples with Fully Commented Code'
+  authors: Schwartz, D. I.
+  venue: Open-source code repository, Rochester Institute of Technology, Rochester, NY
 - type: game_or_simulation
   number: 2
   year: '2012'
