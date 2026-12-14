@@ -44,6 +44,8 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     permissions:
       pages: write
       id-token: write
@@ -53,3 +55,19 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Checks the live site after each deploy, so a page that silently failed to
+  # build (like the Art page in Nov 2026) is caught. Pattern Library P-022.
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Every page is on the live site
+        env:
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: python3 _tools/check_live.py "$PAGE_URL"
