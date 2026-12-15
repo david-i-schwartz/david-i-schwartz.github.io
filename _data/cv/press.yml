@@ -1,14 +1,20 @@
 - kind: popular_press
-  number: 2
+  number: 3
   year: '2022'
   title_or_citation: Schwartz, D. I. (2022). Introduction for What’s Wrong with this Resume? by Mark Buchignani.
   url: https://books2read.com/u/bP7kxd
 - kind: popular_press
-  number: 1
+  number: 2
   year: '2019'
   title_or_citation: Schwartz, D. I. (2019). Beyond ‘Bandersnatch,’ the future of interactive TV is bright, The Conversation. See also www.fastcompany.com/90326433/what-history-teaches-us-about-the-future-of-interactive-tv.
   outlet: The Conversation
   url: https://theconversation.com/beyond-bandersnatch-the-future-of-interactive-tv-is-bright-111037
+- kind: popular_press
+  number: 1
+  year: '2005'
+  title_or_citation: Rajagopalan, M.; Schwartz, D. I. (2005). Game Design and Game-Development Education, Phi Kappa Phi Forum, Volume 85, Summer 2005.
+  outlet: Phi Kappa Phi Forum
+  url: https://go.gale.com/ps/i.do?p=AONE&u=nysl_oweb&id=GALE%7CA135022702&v=2.1&it=r&sid=googleScholar&asid=dc84704a
 - kind: news
   number: 70
   year: '2026'
