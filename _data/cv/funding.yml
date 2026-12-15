@@ -64,6 +64,7 @@ grants:
     role: Co-PI
     amount_k: "1125"
     notes: "Total since tenure ($K): 3589"
+    award_number: '2429835'
     start: 2024-10
     end: 2027-10
     amount: '1125000'
