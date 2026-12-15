@@ -434,6 +434,7 @@ content:
       - { name: degree, label: Degree, type: string }
       - { name: field, label: Field, type: string }
       - { name: focus, label: Focus / thesis type, type: string }
+      - { name: thesis, label: Thesis or dissertation title (also goes in publications.bib), type: string }
       - { name: institution, label: Institution, type: string }
       - { name: location, label: Location, type: string }
 
