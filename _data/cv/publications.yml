@@ -1029,7 +1029,7 @@
 - type: peer_reviewed_abstract_or_talk
   number: 28
   year: '2026'
-  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play. In Peek, L. (ed.), 51st Annual Natural Hazards Research and Applications Workshop, Natural Hazards Center, Boulder, CO; held in Broomfield, CO (June 14).'
+  citation: 'Schwartz, D. I. (organizer). Game Night: Building Community and a Culture of Disaster Resilience Through Play. In Peek, L. (ed.), 51st Annual Natural Hazards Research and Applications Workshop, Omni Interlocken Hotel, Broomfield, CO (June 14).'
   link: https://hazards.colorado.edu/workshop/2026/session/game-night-building-community-and-a-culture-of-disaster-resilience-through-play
   title: 'Game Night: Building Community and a Culture of Disaster Resilience Through Play'
   authors: Schwartz, D. I.
@@ -1050,7 +1050,7 @@
     rit_fs: entered 2026-12-14 (site id 271989)
     sources:
       - https://hazards.colorado.edu/workshop/2026/session/game-night-building-community-and-a-culture-of-disaster-resilience-through-play
-    notes: Dave gave Boulder, CO (the Natural Hazards Center); the hotel is in Broomfield.
+    notes: Location is the venue's address (Omni Interlocken Hotel, Broomfield, CO), per Dave on 2026-12-15; earlier it read Boulder, CO (the Natural Hazards Center).
 - type: peer_reviewed_abstract_or_talk
   number: 27
   year: '2026'
@@ -1172,9 +1172,9 @@
 - type: peer_reviewed_abstract_or_talk
   number: 23
   year: '2025'
-  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. (2025, October 1). Educating Critical Infrastructure Stakeholders through Games. In Caplan, S.; Harper, C. (eds.), Usability Associates Consortium Meeting, Rochester, NY.'
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. (2025, October 1). Cybersecurity Gamification. In Caplan, S.; Harper, C. (eds.), Usability Associates Consortium Meeting, Rochester, NY.'
   link: https://www.usabilityassociates.com/
-  title: Educating Critical Infrastructure Stakeholders through Games
+  title: Cybersecurity Gamification
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Usability Associates Consortium Meeting
   details:
@@ -1188,6 +1188,7 @@
       - Stan Caplan
       - Christy Harper
     listed_title: Cybersecurity Gamification (only Schwartz listed)
+    notes: Retitled to the meeting page's title per Dave on 2026-12-15; earlier title was Educating Critical Infrastructure Stakeholders through Games.
     rit_fs: entered 2026-12-14
     sources:
       - https://www.usabilityassociates.com/meetings/meeting-2025/
