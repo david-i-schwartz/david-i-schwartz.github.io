@@ -309,7 +309,9 @@
   details:
     city: Rochester, NY, USA
     publisher: Rochester Institute of Technology
-    rit_fs: entered 2026-12-14 as a 2022 software item (publisher 'Open-source code repository, Rochester, NY'); the CV now dates it 2015
+    host: RIT GCCIS (funding, 2015)
+    rit_fs: entered 2026-12-14 as a 2022 software item (publisher 'Open-source code repository, Rochester, NY'); the project started and was funded in 2015, so that entry's year should be 2015
+    notes: Dave, 2026-12-15, the project started and was funded in 2015 (funding.yml, ATLAS open-source development for game physics and graphics); the 2022 item is a separate talk, peer_reviewed_abstract_or_talk 10 (SOIREE 2022). Project page https://bit.ly/programgames.
 - type: game_or_simulation
   number: 2
   year: '2012'
@@ -1480,6 +1482,14 @@
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
   venue: Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee (online)
+  details:
+    event: Symposium On Innovation, Research & Experiences in Education (SOIREE), first edition
+    session_date: '2022-05-13'
+    place: online
+    host: ACM SIGGRAPH Education Committee
+    event_link: https://education.siggraph.org/newcontent/first-soiree-may-13
+    rit_fs: not found among the items entered so far; the 2022 ATLAS entry there was entered as software, not as this talk
+    notes: Dave, 2026-12-15, this 2022 talk about ATLAS is separate from the ATLAS project itself (game_or_simulation 3, 2015).
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
