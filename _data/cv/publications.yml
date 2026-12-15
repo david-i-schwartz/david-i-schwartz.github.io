@@ -7,6 +7,23 @@
   title: Deepfakes in narrative warfare
   authors: Schwartz, C.; Pelletier, J. M.; Schwartz, D. I.; Wright, M.; Hickerson, A.
   venue: Artificial Intelligence and international security
+  details:
+    editors:
+      - Alena Vieira
+      - Arshin Adib-Moghaddam
+      - Mohammad Eslami
+    publisher: Manchester University Press
+    publisher_city: Manchester, UK
+    chapter: '4'
+    pages: 153-194
+    isbn: 978-1-5261-9616-3
+    book_doi: 10.7765/9781526196170
+    published: '2026-06-09'
+    rit_fs: entered 2026-12-14 (site id 271986)
+    sources:
+      - https://api.crossref.org/works/10.7765/9781526196170.00011
+      - https://api.crossref.org/works/?filter=isbn:9781526196170
+    notes: Chapter number, pages and city from Dave; editors from Crossref's edited-book record.
 - type: book_or_chapter
   number: 6
   year: '2017'
@@ -75,6 +92,16 @@
   title: 'LLM-ResiGame: Multi-agent large language models for creating scenario-based resilience games in critical infrastructure decision-making practices'
   authors: Zhang, H.; Wang, X.; Dengxiong, X.; Robertson, J.; Zhang, Y.; Schwartz, D.; Gao, S. Z.; Yuan, X.; Peng, C.
   venue: International Journal of Disaster Risk Reduction
+  details:
+    publisher: Elsevier
+    volume: '143'
+    article_number: '106269'
+    published: 2026-09
+    rit_fs: entered 2026-12-14 (site id 271974)
+    sources:
+      - https://api.crossref.org/works/10.1016/j.ijdrr.2026.106269
+      - https://api.openalex.org/works/doi:10.1016/j.ijdrr.2026.106269
+    notes: No issue number (Crossref shows only special numbering C). Crossref dates it September 2026; OpenAlex gives 2026-06-30.
 - type: journal
   number: 11
   year: '2026'
@@ -85,6 +112,8 @@
   title: How Can Games Transform Cities? Geogames as Tools for Research, Education, and Urban Praxis
   authors: Andrade, B.; Poplin, A.; Brković Dodig, M.; Schwartz, D.
   venue: Urban Planning
+  details:
+    rit_fs: entered 2026-12-14 (site id 271944)
 - type: journal
   number: 10
   year: '2025'
@@ -93,6 +122,11 @@
   title: 'Access Denied and Sector Down: Introducing Resilience Games for Critical Infrastructure'
   authors: Schwartz, C.; Bayliss, J. D.; Schwartz, D. I.; Abitbol, A. D.; Tomaszewski, B.
   venue: The Cyber Defense Review
+  details:
+    volume: '10'
+    issue: '2'
+    pages: 159-180
+    rit_fs: entered 2026-12-14
 - type: journal
   number: 9
   year: '2025'
@@ -103,6 +137,14 @@
   title: 'Bridging digital and physical threats: A systematic review of serious games and geogames in cybersecurity and disaster management'
   authors: Yang, Z.; Raščan, E. O.; Poplin, A.; Schwartz, D. I.
   venue: 'Environment and Planning B: Urban Analytics and City Science'
+  details:
+    publisher: SAGE
+    published: '2025-12-14'
+    status: 'online first: no volume, issue or pages assigned yet'
+    rit_fs: entered 2026-12-15 (pages given as Online first)
+    sources:
+      - https://api.crossref.org/works/10.1177/23998083251405916
+    notes: Dave confirmed the citation on 2026-12-15; still 0(0).
 - type: journal
   number: 8
   year: '2024'
@@ -116,6 +158,16 @@
   more_links:
     - label: Volume 2
       url: https://dl.acm.org/toc/games/2024/2/1
+  details:
+    publisher: ACM
+    volume: '2'
+    issue: '1'
+    article_number: '6'
+    pages: 1-25
+    published: '2024-03-18'
+    rit_fs: entered 2026-12-14 (site id 271977)
+    sources:
+      - https://api.crossref.org/works/10.1145/3641509
 - type: journal
   number: 7
   year: '2023'
@@ -126,6 +178,15 @@
   title: An educational virtual reality game for learning historical events
   authors: Zhang, H.; Cao, L.; Howell, G.; Schwartz, D.; Peng, C.
   venue: Virtual Reality
+  details:
+    publisher: Springer
+    volume: '27'
+    issue: '4'
+    pages: 2895-2909
+    published: '2023-08-13'
+    rit_fs: entered 2026-12-14 (site id 271980)
+    sources:
+      - https://api.openalex.org/works/doi:10.1007/s10055-023-00845-5
 - type: journal
   number: 6
   year: '2020'
@@ -137,6 +198,8 @@
   grant: '1659735'
   authors: Tomaszewski, B.; Walker, A.; Gawlik, E.; Lane, C.; Williams, S.; Orieta, D.; McDaniel, C.; Plummer, M.; Nair, A.; San Jose, N.; Terrell, N.; Pecsok, K.; Thomley, E.; Mahoney, E.; Haberlack, E.; Schwartz, D.
   venue: ISPRS International Journal of Geo-Information
+  details:
+    rit_fs: entered 2026-12-14
 - type: journal
   number: 5
   year: '2011'
@@ -191,6 +254,8 @@
   more_links:
     - label: Army Cyber Institute
       url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
+  details:
+    rit_fs: entered 2026-12-14 (site id 271947)
 - type: game_or_simulation
   number: 7
   year: '2025'
@@ -202,6 +267,8 @@
   more_links:
     - label: Army Cyber Institute
       url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
+  details:
+    rit_fs: entered 2026-12-14 (site id 271950)
 - type: game_or_simulation
   number: 6
   year: '2025'
@@ -213,6 +280,8 @@
   more_links:
     - label: Army Cyber Institute
       url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
+  details:
+    rit_fs: entered 2026-12-14
 - type: game_or_simulation
   number: 5
   year: '2025'
@@ -221,6 +290,8 @@
   title: H4ckC0rps (Android edition)
   authors: Schwartz, D. I.; Peng, C.; Orsagh, H.; Amoriello, A.; Pelletier, J.; Zhang, H.
   venue: MAGIC Spell Studios
+  details:
+    rit_fs: entered 2026-12-14
 - type: game_or_simulation
   number: 4
   year: '2017'
@@ -235,6 +306,12 @@
   title: 'ATLAS: An Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
   venue: Open-source code repository, Rochester Institute of Technology, Rochester, NY
+  details:
+    city: Rochester, NY, USA
+    publisher: Rochester Institute of Technology
+    host: RIT GCCIS (funding, 2015)
+    rit_fs: entered 2026-12-14 as a 2022 software item (publisher 'Open-source code repository, Rochester, NY'); the project started and was funded in 2015, so that entry's year should be 2015
+    notes: Dave, 2026-12-15, the project started and was funded in 2015 (funding.yml, ATLAS open-source development for game physics and graphics); the 2022 item is a separate talk, peer_reviewed_abstract_or_talk 10 (SOIREE 2022). Project page https://bit.ly/programgames.
 - type: game_or_simulation
   number: 2
   year: '2012'
@@ -250,6 +327,10 @@
   title: BioDrill
   authors: Schwartz, D. I.; Bayliss, J.; O’Brien, J.
   venue: Rochester Institute of Technology
+  details:
+    publisher: Rochester Institute of Technology
+    rit_fs: entered 2026-12-14 (site id 272004)
+    notes: Publisher RIT from Dave.
 - type: creative_work
   number: 2
   year: '2026'
@@ -276,6 +357,29 @@
   title: 'Serious Play for a Safer World: An Analysis of Geogames at the Nexus of Cybersecurity, and Disaster Management'
   authors: Yang, Z.; Raščan, E. O.; Poplin, A.; Schwartz, D. I.
   venue: Computational Science and Its Applications – ICCSA 2025 Workshops (Lecture Notes in Computer Science 15899)
+  details:
+    event: ICCSA 2025 Workshops
+    event_start: '2025-06-30'
+    event_end: '2025-07-03'
+    city: Istanbul, Türkiye
+    editors:
+      - Osvaldo Gervasi
+      - Beniamino Murgante
+      - Chiara Garau
+      - Yeliz Karaca
+      - Maria Noelia Faginas Lago
+      - Francesco Scorza
+      - Ana Cristina Braga
+    publisher: Springer Nature Switzerland
+    publisher_city: Cham, Switzerland
+    series: Lecture Notes in Computer Science, vol. 15899 (Part XIV)
+    pages: 152-164
+    book_doi: 10.1007/978-3-031-97663-6
+    published: 2025-06-28 (online); print 2026
+    rit_fs: entered 2026-12-14 as 2026 (site id 271965)
+    sources:
+      - https://api.crossref.org/works/10.1007/978-3-031-97663-6_13
+      - https://api.crossref.org/works/10.1007/978-3-031-97663-6
 - type: conference_paper
   number: 32
   year: '2025'
@@ -286,6 +390,25 @@
   title: 'Serious Geogames for Cybersecurity and Disaster Management: Overview of Applications and Their Implementations'
   authors: Yang, Z.; Schwartz, D.; Raščan, E. O.; Poplin, A.
   venue: 'Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play'
+  details:
+    event: '2nd Geogames Symposium: Connecting Communities Through Games and Play (2GGS)'
+    event_start: '2025-06-09'
+    event_end: '2025-06-10'
+    place: Day 1 Museum of Literature Ireland (MoLI); day 2 UCD Sutherland School of Law
+    city: Dublin, Ireland
+    editors:
+      - Alenka Poplin
+      - Ítalo Sousa de Sena
+      - Bruno Andrade
+    publisher: University College Dublin, School of Architecture, Planning and Environmental Policy
+    isbn: 978-1-910963-87-6
+    published: '2025-06-10'
+    rit_fs: entered 2026-12-14 (site id 271968)
+    sources:
+      - https://api.crossref.org/works/10.31274/geogames.25918
+      - https://researchrepository.ucd.ie/entities/publication/8d6f0a4c-638c-4aa0-8790-6489893d30d7
+      - https://geogameslab.net/wp-content/uploads/2025/06/2025_2ggs_program_final.pdf
+    notes: Crossref lists the DOI publisher as Iowa State University Digital Press, which hosts the article page. The call for papers spells the third editor Bruno Amaral de Andrade.
 - type: conference_paper
   number: 31
   year: '2025'
@@ -296,6 +419,33 @@
   title: 'Exploring Deaf And Hard of Hearing Peoples'' Perspectives On Tasks In Augmented Reality: Interacting With 3D Objects And Instructional Comprehension'
   authors: Luna, S. M.; Xu, J.; Tigwell, G. W.; LaLone, N.; Saker, M.; Chamberlain, A.; Schwartz, D. I.; Papangelis, K.
   venue: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems
+  details:
+    event: CHI '25
+    event_start: '2025-04-26'
+    event_end: '2025-05-01'
+    city: Yokohama, Japan
+    organizers:
+      - Naomi Yamashita (general chair)
+      - Vanessa Evers (general chair)
+    editors:
+      - Naomi Yamashita
+      - Vanessa Evers
+      - Yatani, K.
+      - Ding, X.
+      - Lee, B.
+      - Chetty, M.
+      - Toups Dugas, P. O.
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '1052'
+    pages: 1-14
+    book_doi: 10.1145/3706598
+    published: '2025-04-25'
+    rit_fs: entered 2026-12-14 (site id 272007)
+    sources:
+      - https://api.crossref.org/works/10.1145/3706598.3713678
+      - https://chi2025.acm.org/
+    notes: Editors as used on RIT's site (from researchr); first names for the last five not confirmed.
 - type: conference_paper
   number: 30
   year: '2024'
@@ -308,6 +458,29 @@
   more_links:
     - label: Proceedings
       url: https://dl.acm.org/doi/proceedings/10.1145/3641235
+  details:
+    event: SIGGRAPH 2024 Educator's Forum
+    event_start: '2024-07-28'
+    event_end: '2024-08-01'
+    session_date: '2024-07-31'
+    session: '10:45 AM MDT, Educator''s Forum: Game Programming, Room 207'
+    place: Colorado Convention Center
+    city: Denver, CO, USA
+    organizers:
+      - Andrés Burbano (SIGGRAPH 2024 conference chair)
+    editors:
+      - Andrés Burbano
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '10'
+    pages: 1-2
+    book_doi: 10.1145/3641235
+    published: '2024-07-13'
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://api.crossref.org/works/10.1145/3641235.3664431
+      - https://education.siggraph.org/wp/siggraph/siggraph-2024-educators-schedule/
+    notes: Same paper as peer-reviewed talk 17.
 - type: conference_paper
   number: 29
   year: '2024'
@@ -317,6 +490,26 @@
   title: 'Spatial Computing: Defining the Vision for the Future'
   authors: Xu, J.; Papangelis, K.; Tigwell, G. W.; Lalone, N.; Zhou, P.; Saker, M.; Chamberlain, A.; Dunham, J.; Luna, S. M.; Schwartz, D.
   venue: Extended Abstracts of the CHI Conference on Human Factors in Computing Systems
+  details:
+    event: CHI '24
+    event_start: '2024-05-11'
+    event_end: '2024-05-16'
+    city: Honolulu, HI, USA
+    editors:
+      - Mueller, F.
+      - Kyburz, P.
+      - Williamson, J. R.
+      - Sas, C.
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '111'
+    pages: 1-4
+    book_doi: 10.1145/3613905
+    published: '2024-05-11'
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://api.crossref.org/works/10.1145/3613905.3643978
+      - https://chi2024.acm.org/
 - type: conference_paper
   number: 28
   year: '2023'
@@ -327,6 +520,27 @@
   title: 'Building Positively Affective Location-Based Advertising: A Study of Pokémon GO Players'
   authors: Dunham, J.; Papangelis, K.; Boulanger, C.; Lalone, N.; Nika, E. L.; Saker, M.; Schwartz, D.
   venue: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems
+  details:
+    event: CHI '23
+    event_start: '2023-04-23'
+    event_end: '2023-04-28'
+    city: Hamburg, Germany
+    organizers:
+      - Albrecht Schmidt (general chair)
+      - Kaisa Väänänen (general chair)
+    editors:
+      - Albrecht Schmidt
+      - Kaisa Väänänen
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '570'
+    pages: 1-19
+    book_doi: 10.1145/3544548
+    published: '2023-04-19'
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://api.crossref.org/works/10.1145/3544548.3580939
+      - https://chi2023.acm.org/
 - type: conference_paper
   number: 27
   year: '2023'
@@ -337,6 +551,24 @@
   title: Multi-user VR Experience for Creating and Trading Non-fungible Tokens
   authors: Cao, L.; Shuminski, J.; Zhang, H.; Solanki, P.; Long, D.; Schwartz, D.; Mardini, I.; Peng, C.
   venue: Virtual, Augmented and Mixed Reality (VAMR 2023), HCI International 2023 (Lecture Notes in Computer Science 14027)
+  details:
+    event: VAMR 2023, part of HCI International 2023
+    event_start: '2023-07-23'
+    event_end: '2023-07-28'
+    city: Copenhagen, Denmark
+    editors:
+      - Jessie Y. C. Chen
+      - Gino Fragomeni
+    publisher: Springer Nature Switzerland
+    publisher_city: Cham, Switzerland
+    series: Lecture Notes in Computer Science, vol. 14027
+    pages: 604-618
+    book_doi: 10.1007/978-3-031-35634-6
+    published: '2023-07-09'
+    rit_fs: entered 2026-12-14 (site id 271971)
+    sources:
+      - https://link.springer.com/chapter/10.1007/978-3-031-35634-6_44
+      - https://api.crossref.org/works/10.1007/978-3-031-35634-6_44
 - type: conference_paper
   number: 26
   year: '2022'
@@ -350,6 +582,26 @@
   more_links:
     - label: CHI EA ’22 proceedings
       url: https://dl.acm.org/doi/proceedings/10.1145/3491101
+  details:
+    event: CHI '22
+    event_start: '2022-04-30'
+    event_end: '2022-05-05'
+    city: New Orleans, LA, USA
+    editors:
+      - Barbosa, S.
+      - Lampe, C.
+      - Appert, C.
+      - Shamma, D. A.
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '167'
+    pages: 1-3
+    book_doi: 10.1145/3491101
+    published: '2022-04-27'
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://api.crossref.org/works/10.1145/3491101.3516399
+      - https://chi2022.acm.org/
 - type: conference_paper
   number: 25
   year: '2022'
@@ -363,6 +615,26 @@
   more_links:
     - label: CHI EA ’22 proceedings
       url: https://dl.acm.org/doi/proceedings/10.1145/3491101
+  details:
+    event: CHI '22
+    event_start: '2022-04-30'
+    event_end: '2022-05-05'
+    city: New Orleans, LA, USA
+    editors:
+      - Barbosa, S.
+      - Lampe, C.
+      - Appert, C.
+      - Shamma, D. A.
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    article_number: '271'
+    pages: 1-6
+    book_doi: 10.1145/3491101
+    published: '2022-04-27'
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://api.crossref.org/works/10.1145/3491101.3519663
+      - https://chi2022.acm.org/
 - type: conference_paper
   number: 24
   year: '2021'
@@ -402,10 +674,33 @@
   grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education
+  details:
+    event: SIGCSE '17
+    event_start: '2017-03-08'
+    event_end: '2017-03-11'
+    city: Seattle, WA, USA
+    organizers:
+      - Michael E. Caspersen (symposium co-chair)
+      - Stephen H. Edwards (symposium co-chair)
+      - Tiffany Barnes (program co-chair)
+      - Daniel D. Garcia (program co-chair)
+    editors:
+      - Michael E. Caspersen
+      - Stephen H. Edwards
+      - Tiffany Barnes
+      - Daniel D. Garcia
+    publisher: ACM
+    publisher_city: New York, NY, USA
+    pages: 435-440
+    rit_fs: already on the site before 2026-12-14, but under the ASEE paper's title (Gamifying Cybersecurity Course Content for Entry Level Students); the DOI's title is the one in this CV
+    sources:
+      - https://api.crossref.org/works/10.1145/3017680.3017709
+      - https://sigcse.org/events/symposia/2017.html
+    notes: Chairs from Dave (2026-12-15).
 - type: conference_paper
   number: 20
   year: '2017'
-  citation: Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Cybersecurity Course Content for Entry Level Students (Board #133), Proceedings of the 2017 ASEE Annual Conference & Exposition, Columbus, OH.
+  citation: 'Pan, Y.; Mishra, S.; Schwartz, D. I. Gamifying Cybersecurity Course Content for Entry Level Students (Board #133), Proceedings of the 2017 ASEE Annual Conference & Exposition, Columbus, OH.'
   link: https://peer.asee.org/board-133-gamifying-cybersecurity-course-content-for-entry-level-students
   doi: 10.18260/1-2--27736
   openalex_id: W3081677249, W2790411031
@@ -413,6 +708,10 @@
   grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D.
   venue: Proceedings of the 2017 ASEE Annual Conference & Exposition
+  details:
+    event: 2017 ASEE Annual Conference & Exposition
+    city: Columbus, OH, USA
+    article_number: 'Board #133'
 - type: conference_paper
   number: 19
   year: '2016'
@@ -596,6 +895,22 @@
   title: 'Gamifying Disaster Chaplaincy: An Interactive Introduction; An Interactive Workshop on Designing Crisis Spiritual Care Mechanics'
   authors: Katz, S.; Schwartz, D. I.
   venue: Disaster Gaming Conference 2026
+  details:
+    event: Disaster Gaming Con 2026 (EM Disaster GamingCon)
+    event_start: '2026-10-08'
+    event_end: '2026-10-10'
+    place: COS CityHub
+    city: Colorado Springs, CO, USA
+    host: EM Disaster Gaming
+    organizers:
+      - Arthur Simental (organizer)
+    editors:
+      - Arthur Simental
+    listed_title: 'Gamifying Disaster Chaplaincy: An Interactive Workshop on Designing Crisis Spiritual Care Mechanics (RIT News, Oct 14, 2026)'
+    rit_fs: entered 2026-12-14 (site id 271992)
+    sources:
+      - https://emdisastergaming.com/pages/em-disaster-gaming-conference-2026
+    notes: The event page lists no sessions; October 8 is the first day. Editor spelling confirmed by Dave.
 - type: peer_reviewed_abstract_or_talk
   number: 32
   year: '2026'
@@ -604,6 +919,21 @@
   title: Jack Voltaic Card Game Demonstration
   authors: Schwartz, D. I.
   venue: Disaster Gaming Conference 2026
+  details:
+    event: Disaster Gaming Con 2026 (EM Disaster GamingCon)
+    event_start: '2026-10-08'
+    event_end: '2026-10-10'
+    place: COS CityHub
+    city: Colorado Springs, CO, USA
+    host: EM Disaster Gaming
+    organizers:
+      - Arthur Simental (organizer)
+    editors:
+      - Arthur Simental
+    rit_fs: entered 2026-12-14 (site id 271995)
+    sources:
+      - https://emdisastergaming.com/pages/em-disaster-gaming-conference-2026
+    notes: The event page lists no sessions; October 8 is the first day. Editor spelling confirmed by Dave.
 - type: peer_reviewed_abstract_or_talk
   number: 31
   year: '2026'
@@ -615,6 +945,32 @@
   more_links:
     - label: Workshop page
       url: https://www.mors.org/Events/Workshops/Global-Critical-Infrastructure-Workshop
+  details:
+    event: 'MORS Global Critical Infrastructure Workshop 2026: Building Resilience in the Age of AI'
+    event_start: '2026-09-15'
+    event_end: '2026-09-17'
+    session_date: '2026-09-15'
+    session: 13:40-14:30, Lightning Presentations, Cybersecurity Track, Mystic Salon A/B/C
+    place: Mystic Marriott
+    city: Groton, CT, USA
+    host: Military Operations Research Society (MORS)
+    organizers:
+      - Dr. Jessica Lyons, USACE ERDC (chair)
+      - David L. Alderson (lead)
+      - Katherine Chambers (lead)
+      - Daniel Eisenberg (lead)
+      - Bob Hanson (lead)
+      - Nicholas Judson (lead)
+    editors:
+      - Jessica Lyons
+      - David L. Alderson
+      - Katherine Chambers
+      - Daniel Eisenberg
+      - Bob Hanson
+      - Nicholas Judson
+    rit_fs: entered 2026-12-14 (site id 271998)
+    sources:
+      - https://www.mors.org/events/workshops/gci-2026
 - type: peer_reviewed_abstract_or_talk
   number: 30
   year: '2026'
@@ -623,14 +979,53 @@
   title: Sector Down Demonstration (Game Night)
   authors: Schwartz, D. I.
   venue: Connections USA 2026, Naval Postgraduate School
+  details:
+    event: Connections US 2026 (Connections Wargaming Conference)
+    event_start: '2026-06-23'
+    event_end: '2026-06-25'
+    place: Glasgow, Reed and Hermann Halls, Naval Postgraduate School
+    city: Monterey, CA, USA
+    host: Naval Postgraduate School
+    organizers:
+      - Timothy (Tim) Wilkie (co-organizer)
+      - Matt Caffrey (founder and co-chair)
+    editors:
+      - Tim Wilkie
+    event_link: https://sites.google.com/view/connections-usa-proceedings
+    rit_fs: entered 2026-12-15 (editor Tim Wilkie)
+    sources:
+      - https://nps.edu/-/connections-usa
+      - https://sites.google.com/view/connections-usa-proceedings
+    notes: Organizer from Dave's answer for the Sector Down demo (2026-12-15), same conference. Not found in the proceedings index or any agenda; date not listed.
 - type: peer_reviewed_abstract_or_talk
   number: 29
   year: '2026'
   citation: 'Schwartz, D. I.; Katz, S. Where Chaplaincy Meets Wargaming, Connections USA 2026, Naval Postgraduate School, Monterey, CA.'
   link: https://docs.google.com/presentation/d/1D2dMI2nf2SobSMZcYlaN0Njr5X7spZld/edit
+  more_links:
+    - label: Connections US proceedings
+      url: https://sites.google.com/view/connections-usa-proceedings
   title: Where Chaplaincy Meets Wargaming
   authors: Schwartz, D. I.; Katz, S.
   venue: Connections USA 2026, Naval Postgraduate School
+  details:
+    event: Connections US 2026 (Connections Wargaming Conference)
+    event_start: '2026-06-23'
+    event_end: '2026-06-25'
+    place: Glasgow, Reed and Hermann Halls, Naval Postgraduate School
+    city: Monterey, CA, USA
+    host: Naval Postgraduate School
+    organizers:
+      - Timothy (Tim) Wilkie (co-organizer)
+      - Matt Caffrey (founder and co-chair)
+    editors:
+      - Tim Wilkie
+    event_link: https://sites.google.com/view/connections-usa-proceedings
+    rit_fs: entered 2026-12-15 (editor Tim Wilkie)
+    sources:
+      - https://nps.edu/-/connections-usa
+      - https://sites.google.com/view/connections-usa-proceedings
+    notes: Organizer from Dave's answer for the Sector Down demo (2026-12-15), same conference. Listed in the Connections US proceedings index (2026, Schwartz & Katz).
 - type: peer_reviewed_abstract_or_talk
   number: 28
   year: '2026'
@@ -639,6 +1034,23 @@
   title: 'Game Night: Building Community and a Culture of Disaster Resilience Through Play'
   authors: Schwartz, D. I.
   venue: Natural Hazards Workshop 2026
+  details:
+    event: 51st Annual Natural Hazards Research and Applications Workshop
+    event_start: '2026-06-14'
+    event_end: '2026-06-17'
+    session_date: '2026-06-14'
+    session: 7:00-8:30 pm MDT, Interlocken A; Dave listed as moderator
+    place: Omni Interlocken Hotel
+    city: Broomfield, CO, USA
+    host: Natural Hazards Center, University of Colorado Boulder
+    organizers:
+      - Lori Peek (Natural Hazards Center director)
+    editors:
+      - Lori Peek
+    rit_fs: entered 2026-12-14 (site id 271989)
+    sources:
+      - https://hazards.colorado.edu/workshop/2026/session/game-night-building-community-and-a-culture-of-disaster-resilience-through-play
+    notes: Dave gave Boulder, CO (the Natural Hazards Center); the hotel is in Broomfield.
 - type: peer_reviewed_abstract_or_talk
   number: 27
   year: '2026'
@@ -650,6 +1062,27 @@
   more_links:
     - label: APC 2026 session
       url: https://web.cvent.com/event/f7798de6-2a36-452a-97ce-6c1b73ea759c/websitePage:521a2e3c-3826-4c6b-88b4-2dfe5ca8fe87?session=edc02c7b-0b52-457b-bda4-49a11b0faffe
+  details:
+    event: 2026 APC Annual Conference (Association of Professional Chaplains)
+    event_start: '2026-06-11'
+    event_end: '2026-06-13'
+    session: F3-02
+    place: New Orleans Marriott, 555 Canal Street
+    city: New Orleans, LA, USA
+    host: Association of Professional Chaplains
+    organizers:
+      - Tanya Willis-Robinson (APC president)
+      - Larry Penix (board liaison to the Conference Planning Committee)
+      - Patricia F. Appelhans (APC CEO)
+    editors:
+      - Tanya Willis-Robinson
+      - Larry Penix
+      - Patricia F. Appelhans
+    rit_fs: entered 2026-12-15
+    sources:
+      - https://www.apchaplains.org/about/board-of-directors-2026-2027/
+      - https://www.apchaplains.org/?p=9031
+    notes: Names from the APC 2026-2027 board page Dave pointed to (2026-12-15).
 - type: peer_reviewed_abstract_or_talk
   number: 26
   year: '2026'
@@ -661,6 +1094,20 @@
   more_links:
     - label: 94th MORS Symposium
       url: https://www.mors.org/events/symposia/94th-symposium
+  details:
+    event: 94th MORS Symposium, "Sharpening Our Analytical Edge"
+    event_start: '2026-06-08'
+    event_end: '2026-06-11'
+    city: U.S. Air Force Academy, CO, USA
+    host: Military Operations Research Society (MORS)
+    organizers:
+      - Ms. Kindra Bane, Infinity Labs (chair)
+    editors:
+      - Kindra Bane
+    rit_fs: entered 2026-12-14 (site id 272001)
+    sources:
+      - https://www.mors.org/events/symposia/94th-symposium
+    notes: The talk's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 25
   year: '2025'
@@ -669,6 +1116,24 @@
   title: 'Cybersecurity & Defense: Strategies for Critical Infrastructure'
   authors: Schwartz, D. I.; Weeden, C.; Lomikovskyi, Y.; Carrasco, F.
   venue: VDS 2025, Valencia
+  details:
+    event: VDS 2025 (8th edition), Aerospace & Defense Forum
+    event_start: '2025-10-22'
+    event_end: '2025-10-23'
+    session_date: '2025-10-22'
+    session: 4:20-4:50 pm CEST, Future Stage
+    place: City of Arts and Sciences
+    city: Valencia, Spain
+    host: Startup Valencia; forum hosted by the Valencia Regional Government
+    organizers:
+      - Diego Ferragud (VDS program director)
+    editors:
+      - Diego Ferragud
+      - et al.
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://vds.tech/event/cybersecurity-defense-strategies-for-critical-infrastructure/
+      - https://vds.tech/organizer
 - type: peer_reviewed_abstract_or_talk
   number: 24
   year: '2025'
@@ -677,6 +1142,33 @@
   title: Critical Infrastructure in Your Home Town
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Rochester Security Summit 2025
+  details:
+    event: Rochester Security Summit 2025 (RSS:2025)
+    event_start: '2025-10-08'
+    event_end: '2025-10-09'
+    session_date: '2025-10-08'
+    session: 11:00-11:50 am, Track 1, Grand Lilac Ballroom
+    city: Rochester, NY, USA
+    host: ISSA Rochester Chapter
+    organizers:
+      - Deb Shamaylov (speaker committee chair)
+      - Dennis Allen (speaker committee)
+      - Paul Goyette (speaker committee)
+      - Barry Hofecker (speaker committee)
+      - Kim Ritze (speaker committee)
+      - Dave Warden (speaker committee)
+    editors:
+      - Deb Shamaylov
+      - Dennis Allen
+      - Paul Goyette
+      - Barry Hofecker
+      - Kim Ritze
+      - Dave Warden
+    listed_title: Critical Infrastructure Security in Your Home Town (only Schwartz listed as speaker)
+    rit_fs: entered 2026-12-15
+    sources:
+      - https://www.rochestersecurity.org/2025/schedule
+    notes: Speaker committee from Dave (2026-12-15).
 - type: peer_reviewed_abstract_or_talk
   number: 23
   year: '2025'
@@ -685,6 +1177,20 @@
   title: Educating Critical Infrastructure Stakeholders through Games
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Usability Associates Consortium Meeting
+  details:
+    event: UX/HF Leaders Forum (Usability Associates) Fall 2025 Meeting
+    event_start: '2025-09-29'
+    event_end: '2025-10-01'
+    session_date: '2025-10-01'
+    session: Morning at RIT
+    city: Rochester, NY, USA
+    editors:
+      - Stan Caplan
+      - Christy Harper
+    listed_title: Cybersecurity Gamification (only Schwartz listed)
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://www.usabilityassociates.com/meetings/meeting-2025/
 - type: peer_reviewed_abstract_or_talk
   number: 22
   year: '2025'
@@ -693,6 +1199,21 @@
   title: Leveraging Game Technology for Engineering Design
   authors: Schwartz, D. I.
   venue: Serious Play 2025
+  details:
+    event: Serious Play Conference 2025
+    event_start: '2025-08-13'
+    event_end: '2025-08-15'
+    place: St. John Fisher University
+    city: Rochester, NY, USA
+    organizers:
+      - Dr. Paul Darvasi (executive director)
+    editors:
+      - Paul Darvasi
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://seriousplayconf.com/wp-content/uploads/2025/10/SPC_PRESSKIT_NA.pdf
+      - https://www.sjf.edu/news-and-events/news-archive/summer-2025/-fisher-to-host-serious-play-conference
+    notes: The talk's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 21
   year: '2025'
@@ -701,6 +1222,21 @@
   title: Tabletop Exercises
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: DEF CON 33 Biohacking Village
+  details:
+    event: DEF CON 33, Biohacking Village
+    event_start: '2025-08-07'
+    event_end: '2025-08-10'
+    place: Las Vegas Convention Center (West Hall)
+    city: Las Vegas, NV, USA
+    organizers:
+      - Nina Alli (Biohacking Village executive director)
+    editors:
+      - Nina Alli
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://defcon.org/html/defcon-33/dc-33-venue.html
+      - https://defcon.org/html/defcon-33/dc-33-villages.html
+    notes: The talk's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 20
   year: '2025'
@@ -709,6 +1245,24 @@
   title: 'Geogames in Action: Insights from Experts on Play, Planning, and Participation (panel)'
   authors: Poplin, A.; de Sena, Í.; Schlieder, C.; Göbel, S.; Schwartz, D.; Sousa, M.
   venue: 'Proceedings of the 2nd Geogames Symposium: Connecting Communities Through Games and Play'
+  details:
+    event: 2nd Geogames Symposium (2GGS)
+    event_start: '2025-06-09'
+    event_end: '2025-06-10'
+    session_date: '2025-06-09'
+    session: 17:30-18:15
+    place: Museum of Literature Ireland (MoLI)
+    city: Dublin, Ireland
+    organizers:
+      - Alenka Poplin (panel lead)
+      - Ítalo de Sena (panel lead)
+    editors:
+      - Alenka Poplin
+      - Ítalo Sousa de Sena
+      - Bruno Andrade
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://geogameslab.net/wp-content/uploads/2025/06/2025_2ggs_program_final.pdf
 - type: peer_reviewed_abstract_or_talk
   number: 19
   year: '2025'
@@ -717,6 +1271,26 @@
   title: Chaplaincy Game Jam
   authors: Schwartz, D. I.; Katz, S.
   venue: NAJC Conference 2025
+  details:
+    event: 'The NAJC Conference 2025: One Spirit, Many Paths'
+    event_start: '2025-05-11'
+    event_end: '2025-05-14'
+    session_date: '2025-05-12'
+    session: 10:45, Workshop Session 1
+    place: DoubleTree Chicago North Shore
+    city: Skokie, IL, USA
+    host: 'Neshama: Association of Jewish Chaplains (NAJC)'
+    organizers:
+      - Cantor Rebecca Carl, BCC (conference committee chair)
+      - Chaplain Hagar Ben-Eliezer, BCC (committee, NAJC vice president)
+      - Rabbi Edward Bernstein, BCC (conference commission chair)
+      - Rabbi Arnie Samlan (NAJC executive director)
+    editors:
+      - Rebecca Carl
+    rit_fs: entered 2026-12-15 (editors Rebecca Carl, Hagar Ben-Eliezer)
+    sources:
+      - https://najc.member365.com/cmfiles/c43811a675b0f0c8/fileManager/public/files/NAJC_2025_Conference_Schedule_2025_05_08.pdf
+    notes: Organizers from Dave (2026-12-15).
 - type: peer_reviewed_abstract_or_talk
   number: 18
   year: '2024'
@@ -725,6 +1299,21 @@
   title: Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games
   authors: Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B.
   venue: 2024 Global Critical Infrastructure Workshop (MORS)
+  details:
+    event: 2024 Global Critical Infrastructure Workshop (MORS)
+    event_start: '2024-10-22'
+    event_end: '2024-10-24'
+    place: Edelweiss Lodge and Resort
+    city: Garmisch-Partenkirchen, Germany
+    host: Military Operations Research Society (MORS)
+    organizers:
+      - Jaison Desai (chair)
+    editors:
+      - Jaison Desai
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://info.mors.org/Events/Workshops/Past-Workshops/Global-Critical-Infrastructure-Workshop
+    notes: The talk's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 17
   year: '2024'
@@ -736,6 +1325,17 @@
   title: Integrating Independent Contributions in a Game Programming Assignment
   authors: Peng, C.; Cao, L.; Schwartz, D.; Zhang, H.
   venue: Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator's Forum
+  details:
+    event: SIGGRAPH 2024 Educator's Forum
+    event_start: '2024-07-28'
+    event_end: '2024-08-01'
+    session_date: '2024-07-31'
+    session: '10:45 AM MDT, Educator''s Forum: Game Programming, Room 207'
+    city: Denver, CO, USA
+    editors:
+      - Andrés Burbano
+    rit_fs: entered 2026-12-14 as the paper (conference paper 30)
+    notes: Same paper as conference paper 30.
 - type: peer_reviewed_abstract_or_talk
   number: 16
   year: '2024'
@@ -744,6 +1344,24 @@
   title: 'Listening Session: Playing With Disaster—Games to Reduce Risk'
   authors: Schwartz, D. I.; others
   venue: 49th Annual Natural Hazards Research and Applications Workshop
+  details:
+    event: 49th Annual Natural Hazards Research and Applications Workshop
+    event_start: '2024-07-14'
+    event_end: '2024-07-17'
+    session_date: '2024-07-14'
+    session: 3:45-5:00 pm MDT, Interlocken B; Dave listed as a presenter
+    place: Omni Interlocken Hotel
+    city: Broomfield, CO, USA
+    host: Natural Hazards Center, University of Colorado Boulder
+    organizers:
+      - Yolanda Lin (facilitator)
+      - Elizabeth Safran (facilitator)
+      - Anne Wein (facilitator)
+    editors:
+      - Lori Peek
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://hazards.colorado.edu/uploads/documents/2024-workshop-program-website.pdf
 - type: peer_reviewed_abstract_or_talk
   number: 15
   year: '2023'
@@ -753,6 +1371,21 @@
   grant: '1659735'
   authors: Schwartz, D. I.; Abitbol, D.; Nack, E. A.; Wilkinson, C. M.; Whitham, S. M.; Tomaszewski, B.; Bayliss, J. D.; Peng, C.
   venue: MORS 91st Symposium
+  details:
+    event: 91st MORS Symposium, "Analytics as a Force Multiplier"
+    event_start: '2023-06-12'
+    event_end: '2023-06-15'
+    place: U.S. Military Academy
+    city: West Point, NY, USA
+    host: Military Operations Research Society (MORS)
+    organizers:
+      - John Cobb (chair)
+    editors:
+      - John Cobb
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://info.mors.org/Events/Symposium/Past-Symposiums/2023-91st-Symposium
+    notes: The talk's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 14
   year: '2023'
@@ -761,13 +1394,40 @@
   title: 'Gaming that Saves Lives: Toward Resilience Games'
   authors: Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D.
   venue: Great Lakes Security Day, RIT
+  details:
+    event: Great Lakes Security Day 2023
+    event_start: '2023-04-21'
+    event_end: '2023-04-21'
+    session_date: '2023-04-21'
+    place: Cybersecurity Hall, RIT
+    city: Rochester, NY, USA
+    host: RIT ESL Global Cybersecurity Institute
+    organizers:
+      - RIT ESL Global Cybersecurity Institute
+    event_link: https://www.rit.edu/cybersecurity/glsd23
+    rit_fs: entered 2026-12-15
+    sources:
+      - https://www.rit.edu/cybersecurity/glsd23
+    notes: Organizer from Dave (2026-12-15).
 - type: peer_reviewed_abstract_or_talk
   number: 13
   year: '2023'
-  citation: 'Schwartz, D. I. (Beyond) Serious Games, ACM Games: Research and Practice.'
+  citation: 'Schwartz, D. I. (Beyond) Serious Games, an introduction to ACM Games: Research and Practice, Higher Education Video Game Alliance (HEVGA) event at the Game Developers Conference (GDC) 2023, San Francisco, CA (March).'
   title: (Beyond) Serious Games
   authors: Schwartz, D. I.
-  venue: 'ACM Games: Research and Practice'
+  venue: Game Developers Conference (GDC) 2023
+  details:
+    event: 'HEVGA event at the Game Developers Conference (GDC) 2023, introducing ACM Games: Research and Practice'
+    event_start: '2023-03-20'
+    event_end: '2023-03-24'
+    city: San Francisco, CA, USA
+    host: Higher Education Video Game Alliance (HEVGA)
+    organizers:
+      - Higher Education Video Game Alliance (HEVGA)
+    rit_fs: entered 2026-12-15
+    sources:
+      - https://www.acm.org/media-center/2023/march/games-launch
+    notes: 'From Dave (2026-12-15): HEVGA editors, GDC 2023, March 2023, an introduction to the ACM Games journal. ACM''s press release says the journal launched in San Francisco at GDC in March 2023.'
 - type: peer_reviewed_abstract_or_talk
   number: 12
   year: '2023'
@@ -776,6 +1436,19 @@
   title: Game Jam
   authors: DeBartolo, E. A.; Schwartz, D. I.
   venue: 2023 KEEN National Conference
+  details:
+    event: 2023 KEEN National Conference (#KNC2023)
+    event_start: '2023-01-26'
+    event_end: '2023-01-28'
+    city: Atlanta, GA, USA
+    host: Kern Entrepreneurial Engineering Network (KEEN)
+    organizers:
+      - KEEN national conference planning committee (Aaron Jablonski, Bucknell University, spoke for it)
+      - Joe Tranquillo (host, opening session)
+    rit_fs: entered 2026-12-15 (editors Aaron Jablonski, et al.)
+    sources:
+      - https://na.eventscloud.com/website/45812/
+    notes: Organizers from Dave (2026-12-15). The session's own day isn't listed.
 - type: peer_reviewed_abstract_or_talk
   number: 11
   year: '2022'
@@ -784,6 +1457,23 @@
   title: 'Capstone Design: The Role Playing Adventure Game'
   authors: DeBartolo, E. A.; Schwartz, D. I.
   venue: Capstone Design Conference 2022
+  details:
+    event: 2022 Capstone Design Conference
+    event_start: '2022-06-06'
+    event_end: '2022-06-08'
+    session_date: '2022-06-06'
+    session: Workshop 1C, 5:45-7:15 pm, ECSS 2.415
+    place: University of Texas at Dallas
+    city: Richardson, TX, USA
+    organizers:
+      - Shraddha Sangelkar (co-chair)
+      - Keith Stanfill (co-chair)
+    editors:
+      - Shraddha Sangelkar
+      - Keith Stanfill
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://capstonedesigncommunity.org/sites/default/files/documents/Conference2022/Conference22%20Workshop%20Summary.pdf
 - type: peer_reviewed_abstract_or_talk
   number: 10
   year: '2022'
@@ -792,6 +1482,14 @@
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
   venue: Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee (online)
+  details:
+    event: Symposium On Innovation, Research & Experiences in Education (SOIREE), first edition
+    session_date: '2022-05-13'
+    place: online
+    host: ACM SIGGRAPH Education Committee
+    event_link: https://education.siggraph.org/newcontent/first-soiree-may-13
+    rit_fs: not found among the items entered so far; the 2022 ATLAS entry there was entered as software, not as this talk
+    notes: Dave, 2026-12-15, this 2022 talk about ATLAS is separate from the ATLAS project itself (game_or_simulation 3, 2015).
 - type: peer_reviewed_abstract_or_talk
   number: 9
   year: '2021'
@@ -801,6 +1499,20 @@
   grant: '1659735'
   authors: Schwartz, D. I.; Tomaszewski, B.
   venue: Middle Atlantic ASEE Conference 2021
+  details:
+    event: Middle Atlantic ASEE Section Spring 2021 Conference
+    event_start: '2021-04-09'
+    event_end: '2021-04-10'
+    city: online (host Villanova University, Villanova, PA, USA)
+    organizers:
+      - Pali Singh (chair)
+      - Jacky Huang (chair)
+    editors:
+      - Pali Singh
+      - Jacky Huang
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://peer.asee.org/collections/middle-atlantic-asee-section-spring-2021-conference
 - type: peer_reviewed_abstract_or_talk
   number: 8
   year: '2016'
@@ -817,6 +1529,20 @@
   grant: 'DUE-1400567'
   authors: Pan, Y.; Mishra, S.; Schwartz, D. I.; McNett, A.; McCarthy, P.
   venue: 24th Annual Conference on Instruction & Technology (CIT 2015)
+  details:
+    event: 2015 SUNY Conference on Instruction & Technology (CIT 2015), "Rising to Meet Our Challenges"
+    event_start: '2015-05-26'
+    event_end: '2015-05-29'
+    session_date: '2015-05-28'
+    session: 4:00-4:30 pm, Session 6, Newton 209
+    place: SUNY Geneseo
+    city: Geneseo, NY, USA
+    editors:
+      - Nancy Motondo
+    rit_fs: entered 2026-12-14 (site id 271983)
+    sources:
+      - https://cit.suny.edu/wp-content/uploads/2021/03/Cit15ALLc.pdf
+    notes: The program book names only McNett as presenter; editor credit is Nancy Motondo, SUNY Center for Professional Development.
 - type: peer_reviewed_abstract_or_talk
   number: 6
   year: '2014'
@@ -824,6 +1550,23 @@
   title: Serious Games for Disaster Risk Reduction Spatial Thinking
   authors: Tomaszewski, B.; Szarzynski, J.; Schwartz, D. I.
   venue: GIScience 2014
+  details:
+    event: 'GIScience 2014: Eighth International Conference on Geographic Information Science'
+    event_start: '2014-09-24'
+    event_end: '2014-09-26'
+    city: Vienna, Austria
+    editors:
+      - Kathleen Stewart
+      - Edzer Pebesma
+      - Gerhard Navratil
+      - Paolo Fogliaroni
+      - Matt Duckham
+    publisher: TU Wien, Department for Geodesy and Geoinformation
+    isbn: 978-3-901716-42-3
+    rit_fs: entered 2026-12-14
+    sources:
+      - https://repositum.tuwien.at/cris/events/events22832
+    notes: Editors of the extended abstract proceedings come from BibBase, not an official page.
 - type: peer_reviewed_abstract_or_talk
   number: 5
   year: '2007'
@@ -866,6 +1609,19 @@
   title: IPAR
   authors: Schwartz, D. I.; Pan, Y.
   venue: NSF ATE Conference 2016
+  details:
+    event: 23rd National ATE Principal Investigators Conference (2016)
+    event_start: '2016-10-26'
+    event_end: '2016-10-28'
+    place: Omni Shoreham Hotel
+    city: Washington, DC, USA
+    host: American Association of Community Colleges (AACC), with NSF support
+    organizers:
+      - National Science Foundation
+    rit_fs: entered 2026-12-15 (editor NSF; publisher AACC)
+    sources:
+      - https://atecentral.net/events/31812/ate-principal-investigators-conference
+    notes: Organizer NSF from Dave (2026-12-15). Two ATE pages give October 26-28; one ATE news summary gives October 23-26.
 - type: invited_talk
   number: 8
   year: '2012'

@@ -96,6 +96,45 @@ def authors(s):
     names = [a.strip() for a in str(s).split(";") if a.strip()]
     return " and ".join(esc(n) for n in names)
 
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+
+def detail_fields(p, btype):
+    """Extra BibTeX fields from an entry's `details` block (see _tools/cv-details.md).
+
+    The CV page never prints `details`; the export uses what BibTeX has a field for.
+    A month is written as a bare BibTeX macro (jun), so its value starts with "@month:".
+    """
+    d = p.get("details")
+    if not isinstance(d, dict):
+        return []
+    out = []
+    eds = [str(e).strip() for e in (d.get("editors") or []) if str(e).strip() and str(e).strip() != "et al."]
+    if eds and btype in ("incollection", "inproceedings", "book"):
+        out.append(("editor", " and ".join(esc(e) for e in eds)))
+    for src, dst in (("volume", "volume"), ("issue", "number"), ("series", "series")):
+        if d.get(src) and btype in ("article", "inproceedings", "incollection", "book"):
+            out.append((dst, esc(d[src])))
+    if d.get("pages"):
+        out.append(("pages", esc(str(d["pages"]).replace("–", "-").replace("-", "--"))))
+    if d.get("publisher") and btype != "book":
+        out.append(("publisher", esc(d["publisher"])))
+    place = d.get("publisher_city") if btype in ("article", "incollection", "inproceedings", "book") else None
+    place = place or d.get("city")
+    if place:
+        out.append(("address", esc(place)))
+    when = str(d.get("session_date") or d.get("event_start") or d.get("published") or "")
+    m = re.match(r"^(\d{4})-(\d{2})", when)
+    if m and m.group(1) == str(p.get("year"))[:4]:
+        out.append(("month", "@month:" + MONTHS[int(m.group(2)) - 1]))
+    if d.get("isbn"):
+        out.append(("isbn", esc(d["isbn"])))
+    return out
+
+def fmt(k, v):
+    if v.startswith("@month:"):
+        return f"  {k} = {v[7:]},"
+    return f"  {k} = {{{v}}},"
+
 def entry(p, types):
     otype = p.get("orcid_type") or types.get(p.get("type"), "")
     btype, vfield = BIBTYPE.get(otype, DEFAULT)
@@ -112,6 +151,7 @@ def entry(p, types):
         fields.append((vfield, esc(p["venue"])))
     if p.get("year"):
         fields.append(("year", esc(p["year"])))
+    fields += detail_fields(p, btype)
     doi = str(p.get("doi") or "").strip()
     if doi:
         fields.append(("doi", doi.replace("{", "").replace("}", "")))
@@ -121,7 +161,7 @@ def entry(p, types):
     lines = [f"@{btype}{{{key_for(p)},"]
     if note:
         lines.insert(0, f"% {note}")
-    lines += [f"  {k} = {{{v}}}," for k, v in fields]
+    lines += [fmt(k, v) for k, v in fields]
     lines[-1] = lines[-1].rstrip(",")
     lines.append("}")
     return "\n".join(lines)
