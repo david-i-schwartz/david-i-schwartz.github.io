@@ -37,6 +37,7 @@ grants:
     role: PI
     amount_k: "0"
     notes: "Total since tenure ($K): 3625"
+    link: https://cyber.army.mil/Research/Jack-Voltaic/
   - period: RIT post-tenure
     years: "2025"
     title: >-
@@ -82,6 +83,7 @@ grants:
     start: 2023-03
     end: 2028-02
     amount: '599685'
+    link: https://www.rit.edu/news/hanif-rahbari-earns-nsf-career-award-enhance-connected-vehicle-security
   - period: RIT post-tenure
     years: "2023"
     title: A game to introduce cybersecurity careers to low-income community members
@@ -98,6 +100,7 @@ grants:
     role: Co-PI
     amount_k: "30"
     notes: "Total since tenure ($K): 1804"
+    link: https://www.rit.edu/imagine/exhibits/integration-gamification-and-ideis-enable-crew-health-and-performance-mars
   - period: RIT post-tenure
     years: "2023"
     title: RIT Innovation Fellows
@@ -112,6 +115,7 @@ grants:
     role: PI
     amount_k: "30"
     notes: "Total since tenure ($K): 1724"
+    link: https://cyber.army.mil/Research/Jack-Voltaic/
   - period: RIT post-tenure
     years: "2022"
     title: Resilience Game Design Research
@@ -121,6 +125,7 @@ grants:
     notes: >-
       Total since tenure ($K): 1694; Year cell is blank in the source table;
       2022 inferred from table position and running total.
+    link: https://cyber.army.mil/Research/Jack-Voltaic/
   - period: RIT post-tenure
     years: "2022"
     title: Blockchain and Decentraland
@@ -139,6 +144,7 @@ grants:
     role: Co-PI
     amount_k: "50"
     notes: "Total since tenure ($K): 878"
+    link: https://www.rit.edu/diversity/news/rit-wins-award-develop-game-design-training-platform-part-nasas-moon-mars-mission
   - period: RIT post-tenure
     years: "2020"
     title: Flow Blockchain
@@ -165,6 +171,7 @@ grants:
     products:
     - 'REU game manuals and demos: https://www.rit.edu/gccis/geoinfosciencecenter/nsf-reu-outreach'
     - 'Project LilyPad 2.0 code: https://github.com/alexamling/NavigateDisasters/releases'
+    link: https://www.rit.edu/geoinfosciencetech/nsf-reu
   - period: RIT post-tenure
     years: "2015"
     title: ATLAS open-source development for game physics and graphics
@@ -172,6 +179,7 @@ grants:
     role: PI
     amount_k: ~135
     notes: "Total since tenure ($K): 582"
+    link: https://bit.ly/programgames
   - period: RIT post-tenure
     years: "2015"
     title: "SIMAD (Simulated Anaerobic Digester): An Educational STEM Game"
@@ -179,6 +187,7 @@ grants:
     role: KP
     amount_k: "12"
     notes: "Total since tenure ($K): 447"
+    link: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1346376
   - period: RIT post-tenure
     years: "2014"
     title: "SIMAD (Simulated Anaerobic Digester): An Educational STEM Game"
@@ -186,6 +195,7 @@ grants:
     role: KP
     amount_k: "94"
     notes: "Total since tenure ($K): 435"
+    link: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1346376
   - period: RIT post-tenure
     years: "2014"
     title: “Gamified” Digital Forensics Course Modules for Undergraduates
@@ -199,6 +209,7 @@ grants:
     amount: '240875'
     intellectual_merit: The multi-partner project enhanced digital forensics curricula, starting at entry level, for both 2-year and 4-year colleges by introducing digital forensics content through game-based learning. It developed a modular approach, introducing forensics concepts and technologies through games and visualizations, so the content could be covered at both basic and advanced levels.
     broader_impacts: The project supported multiple community college faculty partners and was used in courses at Onondaga Community College and RIT. It led to nearly $2M in further funding and multiple publications, including the RIT Jack Voltaic project sponsored by the Army Cyber Institute.
+    link: https://www.nsf.gov/awardsearch/showAward?AWD_ID=1400567
   - period: RIT post-tenure
     years: 2011–2012
     title: >-
@@ -209,6 +220,7 @@ grants:
     role: PI
     amount_k: ~100
     notes: "Total since tenure ($K): 100"
+    link: https://www.rit.edu/news/storeworld
   - period: RIT pre-tenure
     years: 2011–2012
     title: >-
@@ -219,6 +231,7 @@ grants:
     role: PI
     amount_k: ~100
     notes: "Running pre-tenure total ($K): 178"
+    link: https://www.rit.edu/news/storeworld
   - period: RIT pre-tenure
     years: "2010"
     title: >-
@@ -237,6 +250,7 @@ grants:
     role: PI
     amount_k: "17"
     notes: "Running pre-tenure total ($K): 59"
+    link: https://igm.rit.edu/~argolf/about.html
   - period: RIT pre-tenure
     years: "2009"
     title: Sustainability project (Thomas Seager, Evan Sellinger)
@@ -283,9 +297,11 @@ grants:
     notes: >-
       Multiple donations and sources for GDIAC: The Game Design Initiative at
       Cornell
+    link: https://www.cs.cornell.edu/dis/
   - period: Cornell
     years: 2001–2007
     sponsor: Donation to Cornell Libraries ($200K) and Faculty Innovation Grant ($20K)
     role: PI
     amount_k: "220"
     notes: "CL3: Cornell Library Collaborative Learning Computer Laboratory"
+    link: https://www.cs.cornell.edu/dis/

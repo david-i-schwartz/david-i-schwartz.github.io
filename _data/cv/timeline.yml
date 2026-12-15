@@ -1,0 +1,22 @@
+# Post-Tenure Timeline Overview (CV section 5, before 5.1).
+# Each area lists the years it was active (published research, development,
+# funding, student supervision, or scholarship). Edit in Pages CMS: CV · Research timeline.
+intro:
+  - The following chart summarizes the approximate dates of published research, development (networking and unpublished work), funding (proposed and awarded), student supervision, and scholarship.
+  - Most projects (shown alphabetically) span multiple focus areas (e.g., pedagogy and simulation), creating natural overlaps within gamification as a unifying thread.
+  - As game and game-adjacent fields have emerged and evolved, many areas and subareas have overlapped. For example, digital engineering now includes physical AI, digital twins, and aspects of simulation and game physics.
+first_year: 2012
+last_year: 2026
+areas:
+  - area: Geogames
+    years: [2014, 2015, 2016, 2017, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  - area: Cyber Security
+    years: [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  - area: Chaplaincy Games
+    years: [2024, 2025, 2026]
+  - area: Disaster Gaming
+    years: [2014, 2015, 2016, 2017, 2026]
+  - area: Digital Engineering
+    years: [2012, 2014, 2015, 2016, 2017, 2018, 2021, 2022, 2023, 2024, 2025, 2026]
+  - area: Amusement Industry
+    years: [2025, 2026]

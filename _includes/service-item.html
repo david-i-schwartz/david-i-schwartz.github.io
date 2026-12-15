@@ -9,4 +9,4 @@
 {%- assign rl = r.role | append: "" | strip | size -%}
 {%- assign ol = r.organization | append: "" | strip | size -%}
 {%- assign nl = r.notes | append: "" | strip | size -%}
-<li><span class="list__year">{{ r.years | escape | replace: "; ", "<br>" }} </span><span class="list__text">{% if rl > 0 %}{{ r.role | strip | escape }}{% if ol > 0 %}, {% endif %}{% endif %}{% if ol > 0 %}{{ r.organization | strip | escape }}{% endif %}{% if nl > 0 %} <span class="soft">· {{ r.notes | strip | escape }}</span>{% endif %}</span></li>
+<li><span class="list__year">{{ r.years | escape | replace: "; ", "<br>" }} </span><span class="list__text">{% if rl > 0 %}{{ r.role | strip | escape }}{% if ol > 0 %}, {% endif %}{% endif %}{% if ol > 0 %}{% include safe-url.html url=r.link %}{% if safe_url != "" %}<a href="{{ safe_url | escape }}">{{ r.organization | strip | escape }}</a>{% else %}{{ r.organization | strip | escape }}{% endif %}{% endif %}{% if nl > 0 %} <span class="soft">· {{ r.notes | strip | escape }}</span>{% endif %}</span></li>

@@ -113,6 +113,9 @@
   title: 'Pokémon GO as an Advertising Platform: The Case for Locative Advertising in Location-based Games'
   authors: Dunham, J.; Xu, J.; Papangelis, K.; Lalone, N.; Saker, M.; Schwartz, D.
   venue: 'Games: Research and Practice'
+  more_links:
+    - label: Volume 2
+      url: https://dl.acm.org/toc/games/2024/2/1
 - type: journal
   number: 7
   year: '2023'
@@ -185,6 +188,9 @@
   title: Access Denied
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
+  more_links:
+    - label: Army Cyber Institute
+      url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
 - type: game_or_simulation
   number: 7
   year: '2025'
@@ -193,6 +199,9 @@
   title: Sector Down
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
+  more_links:
+    - label: Army Cyber Institute
+      url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
 - type: game_or_simulation
   number: 6
   year: '2025'
@@ -201,6 +210,9 @@
   title: Jack Voltaic 4.0
   authors: Schwartz, D. I.; Abitbol, A. D.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: RIT ESL Global Cybersecurity Institute and the Army Cyber Institute
+  more_links:
+    - label: Army Cyber Institute
+      url: https://cyber.army.mil/Our-Work/Jack-Voltaic/
 - type: game_or_simulation
   number: 5
   year: '2025'
@@ -293,6 +305,9 @@
   title: Integrating Independent Contributions in a Game Programming Assignment
   authors: Peng, C.; Cao, L.; Schwartz, D.; Zhang, H.
   venue: Special Interest Group on Computer Graphics and Interactive Techniques Conference Educator's Forum
+  more_links:
+    - label: Proceedings
+      url: https://dl.acm.org/doi/proceedings/10.1145/3641235
 - type: conference_paper
   number: 29
   year: '2024'
@@ -332,6 +347,9 @@
   title: 'Metaverse: The Vision for the Future'
   authors: Xu, J.; Papangelis, K.; Dunham, J.; Goncalves, J.; LaLone, N. J.; Chamberlain, A.; Lykourentzou, I.; Vinella, F. L.; Schwartz, D. I.
   venue: CHI Conference on Human Factors in Computing Systems Extended Abstracts
+  more_links:
+    - label: CHI EA ’22 proceedings
+      url: https://dl.acm.org/doi/proceedings/10.1145/3491101
 - type: conference_paper
   number: 25
   year: '2022'
@@ -342,6 +360,9 @@
   title: 'Advertising in Location-Based Games: An Exploration in Pokémon GO'
   authors: Dunham, J.; Xu, J.; Papangelis, K.; Schwartz, D. I.
   venue: CHI Conference on Human Factors in Computing Systems Extended Abstracts
+  more_links:
+    - label: CHI EA ’22 proceedings
+      url: https://dl.acm.org/doi/proceedings/10.1145/3491101
 - type: conference_paper
   number: 24
   year: '2021'
@@ -591,6 +612,9 @@
   title: Proposal for a Critical Infrastructure Resilience Game Engine
   authors: Schwartz, D. I.
   venue: 'Global Critical Infrastructure Workshop: Building Resilience in the Age of AI (MORS)'
+  more_links:
+    - label: Workshop page
+      url: https://www.mors.org/Events/Workshops/Global-Critical-Infrastructure-Workshop
 - type: peer_reviewed_abstract_or_talk
   number: 30
   year: '2026'
@@ -623,6 +647,9 @@
   title: Chaplain Game Jam
   authors: Katz, S.; Schwartz, D. I.
   venue: Association of Professional Chaplains (APC) 2026 Conference
+  more_links:
+    - label: APC 2026 session
+      url: https://web.cvent.com/event/f7798de6-2a36-452a-97ce-6c1b73ea759c/websitePage:521a2e3c-3826-4c6b-88b4-2dfe5ca8fe87?session=edc02c7b-0b52-457b-bda4-49a11b0faffe
 - type: peer_reviewed_abstract_or_talk
   number: 26
   year: '2026'
@@ -631,6 +658,9 @@
   title: 'Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design'
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J.
   venue: 94th MORS Symposium
+  more_links:
+    - label: 94th MORS Symposium
+      url: https://www.mors.org/events/symposia/94th-symposium
 - type: peer_reviewed_abstract_or_talk
   number: 25
   year: '2025'

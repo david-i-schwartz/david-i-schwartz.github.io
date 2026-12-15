@@ -7,6 +7,27 @@
   - 'Advancing all of RIT with new, multidisciplinary research areas: Growing the geogames efforts in IGM led to www.rit.edu/digitaltwins. I believe this area will further help connect engineering, science, business, art, and design, all infused with data science and AI.'
   - Helped to found RIT esports, which is one of the leading collegiate esports programs.
   - 'Created and enhanced an administrative “backend”: chair/director guides, timelines, and “faculty-student-load” spreadsheets for load and enrollment projections for my college and RIT. RIT’s new chairs and directors use my guides, which means I’m helping all of RIT. Now that I have ingested my 55+ page document into NotebookLM and trained it, I have videos, slide decks, and an “RIT Employee Help Prompt,” which RIT and I are growing into a continuously updated help system.'
+  links:
+    - label: US News 2026 ranking
+      url: https://www.rit.edu/news/us-news-world-report-rankings-2026
+    - label: Princeton Review undergraduate
+      url: https://www.princetonreview.com/college-rankings?rankings=top-50-game-design-ugrad
+    - label: Princeton Review graduate
+      url: https://www.princetonreview.com/college-rankings/game-design/top-25-game-design-grad
+    - label: Animation Career Review 2025
+      url: https://www.animationcareerreview.com/articles/2025-game-design-school-rankings
+    - label: RIT Games
+      url: https://www.rit.edu/study/game-design-development-and-arts
+    - label: Game Arts option
+      url: https://www.rit.edu/study/3d-digital-design-bfa-game-arts-option
+    - label: IGM research
+      url: https://www.rit.edu/computing/school-interactive-games-and-media/research
+    - label: MAGIC
+      url: https://www.rit.edu/magic/
+    - label: RIT Digital Twins
+      url: https://www.rit.edu/digitaltwins/
+    - label: RIT esports
+      url: https://www.ritesports.org/
 - role: As Undergraduate Coordinator of IGM
   years: '2013–2016'
   highlights:
@@ -19,3 +40,10 @@
   - 'Founded GDIAC: starting with an email to my department chair as a lecturer, I worked with staff, students, and faculty. The concept blossomed into the Ivy League’s first formal academic program in game design (gdiac.cs.cornell.edu/gdiac).'
   - Developed and ran Cornell’s Minor in Game Design (www.cs.cornell.edu/undergrad/minors/game-design-minor).
   - Researched, designed, and implemented Cornell’s first game development laboratory (www.cs.cornell.edu/dis/CL3).
+  links:
+    - label: GDIAC
+      url: https://gdiac.cs.cornell.edu/gdiac/
+    - label: Minor in Game Design
+      url: http://www.cs.cornell.edu/undergrad/minors/game-design-minor
+    - label: CL3 lab
+      url: http://www.cs.cornell.edu/dis/CL3

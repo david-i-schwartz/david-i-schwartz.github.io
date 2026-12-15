@@ -43,7 +43,7 @@ Tips:
 |---|---|
 | Blog posts | `_posts/YYYY-MM-DD-title.md`; RSS at `/feed.xml` (jekyll-feed) |
 | Projects, courses, roles, hobbies | `_projects/*.md`. `area` picks the page (research → Projects, teaching → Teaching, leadership → Service, interests → Making & Interests); `status` is current or archived. |
-| CV data | `_data/cv/*.yml` — positions, education, administration, funding, publications, press, teaching, theses, service, awards. The CV page, Publications, Teaching, and Service pages all read from here. |
+| CV data | `_data/cv/*.yml` — positions, education, administration, funding, publications, press, teaching, theses, service, awards, and the research timeline chart (`timeline.yml`). The CV page, Publications, Teaching, and Service pages all read from here. Optional link fields: `unit_link`/`org_link` (positions), `thesis_link` (education), `links` (administration), `link` (grants, service, awards), and `more_links` (extra links after a publication or press item). |
 | New CV items (the **Add ·** forms) | `_data/cv_new/*.yml` — publications, press, service, grants, theses. Short lists of what was added since the last fold-in. `_includes/cv-new.html` merges them with the lists above, and `_tools/make_bib.py` and `_tools/doi_metadata.py` read them too. |
 | How-to videos | `_data/howtos.yml` |
 | Name, photo, links, CV PDF | `_data/settings.yml` |

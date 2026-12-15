@@ -28,24 +28,28 @@
   unit: Department of Computer Science
   organization: Cornell University
   location: Ithaca, New York
+  org_link: https://www.cornell.edu/
 - group: Faculty
   years: '1997–1998'
   title: Instructor
   unit: School of Engineering and Applied Science
   organization: University at Buffalo
   location: Amherst, New York
+  org_link: https://www.buffalo.edu/
 - group: Administration
   years: 2025–present
   title: Co-Director
   unit: Collaboratory for Resiliency and Recovery
   organization: Rochester Institute of Technology
   location: ''
+  unit_link: https://www.rit.edu/resiliencyandrecovery/
 - group: Administration
   years: 2025–present
   title: Coordinator
   unit: RIT Digital Twins
   organization: Rochester Institute of Technology
   location: ''
+  unit_link: https://www.rit.edu/digitaltwins/
 - group: Administration
   years: '2015–2026'
   title: Director
@@ -64,6 +68,7 @@
   unit: Game Design Initiative at Cornell University
   organization: Cornell University
   location: Ithaca, New York
+  unit_link: https://gdiac.cs.cornell.edu/gdiac/
 - group: Government
   years: 06–09, 2008; 05–08, 2007; 06–12, 2006
   title: Visiting Research Professor
@@ -76,15 +81,18 @@
   unit: ''
   organization: Arc Angel Initiative Corporation
   location: Rochester, New York
+  org_link: https://arcangelinitiative.org/
 - group: Industry
   years: 2025–present
   title: Advisory Board
   unit: ''
   organization: AI for Teens
   location: Chicago, Illinois
+  org_link: https://tensorworks.com/aiforteens/
 - group: Industry
   years: '2022–2025'
   title: Advisory Board
   unit: ''
   organization: IntrepidVX
   location: Rochester, New York
+  org_link: https://intrepidvx.com/

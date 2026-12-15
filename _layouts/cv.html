@@ -17,7 +17,27 @@ layout: default
     <img class="cv__qr" src="{{ oqr | relative_url | escape }}" alt="QR code for https://orcid.org/{{ oid | escape }}" width="96" height="96">
     {%- endif %}
     <h1>Curriculum Vitae</h1>
-    <p class="lede">{{ s.name | escape }} · {{ s.title_line | escape }}</p>
+    {%- comment -%} Names in the title line that match an affiliation with a web address become links. {%- endcomment -%}
+    {%- assign tline = s.title_line | escape -%}
+    {%- for af in s.affiliations -%}
+      {%- include safe-url.html url=af.url -%}
+      {%- assign afn = af.name | append: "" | strip | escape -%}
+      {%- if safe_url != "" and afn != "" and tline contains afn -%}
+        {%- capture afa %}<a href="{{ safe_url | escape }}">{{ afn }}</a>{% endcapture -%}
+        {%- assign tline = tline | replace_first: afn, afa -%}
+      {%- endif -%}
+    {%- endfor %}
+    <p class="lede">{{ s.name | escape }} · {{ tline }}</p>
+    <p class="cv__contact">
+      {%- assign cparts = 0 -%}
+      {%- assign em = s.email | append: "" | strip -%}
+      {%- if em != "" %}<a href="mailto:{{ em | escape }}">{{ em | escape }}</a>{% assign cparts = 1 %}{% endif -%}
+      {%- assign of = s.office | append: "" | strip -%}
+      {%- if of != "" %}{% if cparts > 0 %} · {% endif %}{{ of | escape }}{% assign cparts = 1 %}{% endif -%}
+      {%- assign ph = s.phone | append: "" | strip -%}
+      {%- if ph != "" %}{% if cparts > 0 %} · {% endif %}{{ ph | escape }}{% assign cparts = 1 %}{% endif -%}
+      {%- for l in s.links %}{% include safe-url.html url=l.url %}{% if safe_url != "" %}{% assign l_dup = false %}{% for af in s.affiliations %}{% assign afu = af.url | append: "" | strip %}{% if afu != "" and afu == safe_url %}{% assign l_dup = true %}{% endif %}{% endfor %}{% unless safe_url contains "orcid.org" or l_dup %}{% if cparts > 0 %} · {% endif %}<a href="{{ safe_url | escape }}">{{ l.label | escape }}</a>{% assign cparts = 1 %}{% endunless %}{% endif %}{% endfor -%}
+    </p>
     {%- if oid != "" %}
     <p class="cv__orcid">{% include orcid-id.html id=oid %}</p>
     {%- endif %}
@@ -41,7 +61,7 @@ layout: default
     <thead><tr><th scope="col">Years</th><th scope="col">Position</th><th scope="col">Organization</th></tr></thead>
     <tbody>
       {%- for r in rows %}
-      <tr><td class="nowrap">{{ r.years | escape }}</td><td><strong>{{ r.title | escape }}</strong>{% assign ul = r.unit | append: "" | size %}{% if ul > 0 %}, {{ r.unit | escape }}{% endif %}</td><td>{{ r.organization | escape }}{% assign ll = r.location | append: "" | size %}{% if ll > 0 %}<br><span class="soft">{{ r.location | escape }}</span>{% endif %}</td></tr>
+      <tr><td class="nowrap">{{ r.years | escape }}</td><td><strong>{{ r.title | escape }}</strong>{% assign ul = r.unit | append: "" | size %}{% if ul > 0 %}, {% include safe-url.html url=r.unit_link %}{% if safe_url != "" %}<a href="{{ safe_url | escape }}">{{ r.unit | escape }}</a>{% else %}{{ r.unit | escape }}{% endif %}{% endif %}</td><td>{% include safe-url.html url=r.org_link %}{% if safe_url != "" %}<a href="{{ safe_url | escape }}">{{ r.organization | escape }}</a>{% else %}{{ r.organization | escape }}{% endif %}{% assign ll = r.location | append: "" | size %}{% if ll > 0 %}<br><span class="soft">{{ r.location | escape }}</span>{% endif %}</td></tr>
       {%- endfor %}
     </tbody>
   </table>
@@ -53,7 +73,7 @@ layout: default
     <thead><tr><th scope="col">Year</th><th scope="col">Degree</th><th scope="col">Institution</th></tr></thead>
     <tbody>
       {%- for e in cv.education %}
-      <tr><td class="nowrap">{{ e.year | escape }}</td><td><strong>{{ e.degree | escape }}</strong>, {{ e.field | escape }}{% assign fl = e.focus | append: "" | size %}{% if fl > 0 %} <span class="soft">({{ e.focus | escape }})</span>{% endif %}{% assign tl = e.thesis | append: "" | size %}{% if tl > 0 %}<br><em>{{ e.thesis | escape }}</em>{% endif %}</td><td>{{ e.institution | escape }}<br><span class="soft">{{ e.location | escape }}</span></td></tr>
+      <tr><td class="nowrap">{{ e.year | escape }}</td><td><strong>{{ e.degree | escape }}</strong>, {{ e.field | escape }}{% assign fl = e.focus | append: "" | size %}{% if fl > 0 %} <span class="soft">({{ e.focus | escape }})</span>{% endif %}{% assign tl = e.thesis | append: "" | size %}{% if tl > 0 %}<br>{% include safe-url.html url=e.thesis_link %}{% if safe_url != "" %}<a href="{{ safe_url | escape }}"><em>{{ e.thesis | escape }}</em></a>{% else %}<em>{{ e.thesis | escape }}</em>{% endif %}{% endif %}</td><td>{{ e.institution | escape }}<br><span class="soft">{{ e.location | escape }}</span></td></tr>
       {%- endfor %}
     </tbody>
   </table>
@@ -62,6 +82,9 @@ layout: default
   {%- for a in cv.administration %}
   <h3>{{ a.role | escape }} <span class="soft">({{ a.years | escape }})</span></h3>
   <ul class="bullets">{% for h in a.highlights %}<li>{{ h | escape }}</li>{% endfor %}</ul>
+  {%- if a.links.size > 0 %}
+  <p class="cv__links"><span class="soft">Links:</span> {% assign lp = 0 %}{% for l in a.links %}{% include safe-url.html url=l.url %}{% if safe_url != "" %}{% if lp > 0 %} · {% endif %}<a href="{{ safe_url | escape }}">{{ l.label | escape }}</a>{% assign lp = 1 %}{% endif %}{% endfor %}</p>
+  {%- endif %}
   {%- endfor %}
 
   <h2 id="funding">4. Funding</h2>
@@ -78,7 +101,7 @@ layout: default
     <thead><tr><th scope="col">Years</th><th scope="col">Project</th><th scope="col">Sponsor</th><th scope="col">Role</th><th scope="col">$K</th></tr></thead>
     <tbody data-preview="5">
       {%- for g in rows %}
-      <tr><td class="nowrap">{{ g.years | escape }}</td><td>{{ g.title | default: g.notes | escape }}</td><td>{{ g.sponsor | escape }}</td><td>{{ g.role | escape }}</td><td class="nowrap">{{ g.amount_k | escape }}</td></tr>
+      <tr><td class="nowrap">{{ g.years | escape }}</td><td>{% include safe-url.html url=g.link %}{% if safe_url != "" %}<a href="{{ safe_url | escape }}">{{ g.title | default: g.notes | escape }}</a>{% else %}{{ g.title | default: g.notes | escape }}{% endif %}</td><td>{{ g.sponsor | escape }}</td><td>{{ g.role | escape }}</td><td class="nowrap">{{ g.amount_k | escape }}</td></tr>
       {%- endfor %}
     </tbody>
   </table>
@@ -87,6 +110,27 @@ layout: default
 
   <h2 id="scholarship">5. Published scholarship and dissemination</h2>
   <p>Full lists with anchors are on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.</p>
+  {%- assign tl = cv.timeline -%}
+  {%- if tl.areas.size > 0 %}
+  <h3 id="cv-timeline">Post-tenure timeline overview</h3>
+  {%- if tl.intro.size > 0 %}
+  <ul class="bullets">{% for i in tl.intro %}<li>{{ i | escape }}</li>{% endfor %}</ul>
+  {%- endif %}
+  {%- assign y0 = tl.first_year | plus: 0 -%}
+  {%- assign y1 = tl.last_year | plus: 0 -%}
+  <div class="tbl-scroll">
+  <table class="tbl tbl--cv tbl--timeline">
+    <caption class="soft">Years active by area, {{ y0 }}–{{ y1 }}</caption>
+    <thead><tr><th scope="col">Area</th>{% for y in (y0..y1) %}<th scope="col" class="tl__y">{{ y | modulo: 100 | prepend: "0" | slice: -2, 2 }}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {%- for a in tl.areas %}
+      {%- assign ays = a.years | join: "," | split: "," -%}
+      <tr><th scope="row">{{ a.area | escape }}</th>{% for y in (y0..y1) %}{% assign ys = y | append: "" %}<td class="tl__c">{% if ays contains ys %}<span aria-label="{{ a.area | escape }} active in {{ y }}" role="img">●</span>{% endif %}</td>{% endfor %}</tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  </div>
+  {%- endif %}
   {% include pub-list.html type="book_or_chapter" label="5.1 Peer-reviewed books and chapters" id="cv-books" %}
   {% include pub-list.html type="journal" label="5.2 Peer-reviewed journal papers" id="cv-journals" %}
   {% include pub-list.html type="game_or_simulation" label="5.3 Shipped and published games and simulations" id="cv-games" %}
