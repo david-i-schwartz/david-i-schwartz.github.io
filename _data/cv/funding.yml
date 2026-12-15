@@ -65,8 +65,11 @@ grants:
     amount_k: "1125"
     notes: "Total since tenure ($K): 3589"
     award_number: '2429835'
+    nsf_title: >-
+      Collaborative Research: ReDDDoT Phase 2: A User-Centered Platform for
+      Digital Content Integrity
     start: 2024-10
-    end: 2027-10
+    end: 2027-09
     amount: '1125000'
   - period: RIT post-tenure
     years: "2023"
