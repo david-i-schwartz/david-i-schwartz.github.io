@@ -300,6 +300,8 @@ content:
       - { name: citation, label: Full citation, type: text, required: true }
       - { name: link, label: "Link (https://…, optional)", type: string }
       - { name: doi, label: "DOI (optional, like 10.1145/3544548.3580939; makes the Link if Link is blank)", type: string }
+      - { name: slides, label: "Slides (optional link to the deck, e.g. Google Slides set to 'Anyone with the link'; shows on the website, not in the CV PDF)", type: string }
+      - { name: video, label: "Video (optional link to a recording; shows on the website, not in the CV PDF)", type: string }
       - name: more_links
         label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
         type: object
@@ -561,6 +563,8 @@ content:
       - { name: citation, label: Full citation, type: text, required: true }
       - { name: link, label: "Link (https://…, optional)", type: string }
       - { name: doi, label: "DOI (optional, like 10.1145/3544548.3580939; makes the Link if Link is blank)", type: string }
+      - { name: slides, label: "Slides (optional link to the deck, e.g. Google Slides set to 'Anyone with the link'; shows on the website, not in the CV PDF)", type: string }
+      - { name: video, label: "Video (optional link to a recording; shows on the website, not in the CV PDF)", type: string }
       - name: more_links
         label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
         type: object
