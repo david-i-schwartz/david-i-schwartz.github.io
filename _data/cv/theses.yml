@@ -97,7 +97,7 @@
   role: committee member
   institution: RIT
   notes: graduation, 2024
-- years: 2025–present
+- years: present
   year: ''
   student: Yuxuan Xia
   title: topic TBA
@@ -105,7 +105,16 @@
   unit: ''
   role: committee member
   institution: RIT
-  notes: not yet graduated (checked Dec 2026)
+  notes: start year not on file; not yet graduated (checked Dec 2026)
+- years: 2025–present
+  year: ''
+  student: Yuxuan Xia
+  title: Analyzing Continuous Collision Detection in Unreal Engine 5
+  type: MS Thesis and Capstone Project
+  unit: ''
+  role: research advisor
+  institution: RIT
+  notes: capstone approval signed 2025-09-19 (Sten McKinzie lead capstone advisor); not yet graduated (checked Dec 2026)
 - years: '2021–2022'
   year: '2022'
   student: Fares Dawal
