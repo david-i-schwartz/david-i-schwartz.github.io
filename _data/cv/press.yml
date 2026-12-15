@@ -9,6 +9,9 @@
   title_or_citation: Schwartz, D. I. (2019). Beyond ‘Bandersnatch,’ the future of interactive TV is bright, The Conversation. See also www.fastcompany.com/90326433/what-history-teaches-us-about-the-future-of-interactive-tv.
   outlet: The Conversation
   url: https://theconversation.com/beyond-bandersnatch-the-future-of-interactive-tv-is-bright-111037
+  more_links:
+    - label: Fast Company
+      url: https://www.fastcompany.com/90326433/what-history-teaches-us-about-the-future-of-interactive-tv
 - kind: popular_press
   number: 1
   year: '2005'
@@ -358,6 +361,9 @@
   outlet: Gamesauce
   url: http://www.gamesauce.biz/2011/02/02/gamesauce-challenge-announces-global-game-jam-winners
   notes: (see archive.globalgamejam.org/2011/ultimate-celebration)
+  more_links:
+    - label: Global Game Jam archive
+      url: http://archive.globalgamejam.org/2011/ultimate-celebration
 - kind: news
   number: 19
   year: '2011'

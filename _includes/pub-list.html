@@ -20,7 +20,7 @@
   {%- assign pub_doi = p.doi | append: "" | strip | remove_first: "https://doi.org/" | remove_first: "http://doi.org/" | remove_first: "https://dx.doi.org/" %}
   {%- if pub_url == "" and pub_doi != "" %}{% assign pub_url = "https://doi.org/" | append: pub_doi %}{% endif %}
   {%- include safe-url.html url=pub_url %}
-  <li{% if num_len > 0 %} value="{{ p.number | append: "" | escape }}"{% endif %}><span class="pubs__num">{% if num_len > 0 %}{{ p.number | append: "" | escape }}.{% endif %} </span><span class="pubs__year">{{ p.year | escape }} </span><span class="pubs__link">{% if safe_url != "" %}<a href="{{ safe_url | escape }}">Link</a> {% endif %}</span><span class="pubs__cite">{{ p.citation | escape }}</span></li>
+  <li{% if num_len > 0 %} value="{{ p.number | append: "" | escape }}"{% endif %}><span class="pubs__num">{% if num_len > 0 %}{{ p.number | append: "" | escape }}.{% endif %} </span><span class="pubs__year">{{ p.year | escape }} </span><span class="pubs__link">{% if safe_url != "" %}<a href="{{ safe_url | escape }}">Link</a> {% endif %}</span><span class="pubs__cite">{{ p.citation | escape }}{% for ml in p.more_links %}{% include safe-url.html url=ml.url %}{% if safe_url != "" %} <span class="soft">· <a href="{{ safe_url | escape }}">{{ ml.label | default: "Link" | escape }}</a></span>{% endif %}{% endfor %}</span></li>
   {%- endfor %}
 </ol>
 {%- endif %}

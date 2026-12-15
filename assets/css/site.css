@@ -287,3 +287,16 @@ p { margin: 0 0 1em; }
   /* keep single rows whole, but let long tables continue onto the next page (headers repeat) */
   .tbl tr, .pubs li, .list li { break-inside: avoid; page-break-inside: avoid; }
 }
+
+/* ---------- CV: contact line, link rows, research timeline ---------- */
+.cv__contact { margin: -0.4rem 0 0.8rem; font-size: 0.95rem; color: var(--ink-soft); }
+.cv__links { margin: -0.4rem 0 1.2rem; font-size: 0.92rem; }
+.tbl-scroll { overflow-x: auto; margin-bottom: 1.4rem; }
+.tbl--timeline { width: auto; }
+.tbl--timeline caption { caption-side: bottom; text-align: left; font-size: 0.85rem; padding-top: 0.3rem; }
+.tbl--timeline th[scope="row"] { text-align: left; font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 0.95rem; color: inherit; white-space: nowrap; padding-right: 0.8rem; }
+.tbl--timeline .tl__y, .tbl--timeline .tl__c { text-align: center; min-width: 1.6em; padding-left: 0.2em; padding-right: 0.2em; }
+.tbl--timeline .tl__c span { color: var(--accent); }
+@media print { .tbl-scroll { overflow: visible; } .tbl--timeline .tl__c span { color: #000; } }
+/* Links in the printed CV/PDF get a thin underline so readers can see what's clickable */
+@media print { .cv a { text-decoration: underline; text-decoration-thickness: 0.5pt; text-underline-offset: 1.5pt; } .cv .orcid-id, .cv h2 a, .cv h3 a { text-decoration: none; } }

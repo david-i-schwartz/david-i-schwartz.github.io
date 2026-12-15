@@ -300,6 +300,13 @@ content:
       - { name: citation, label: Full citation, type: text, required: true }
       - { name: link, label: "Link (https://…, optional)", type: string }
       - { name: doi, label: "DOI (optional, like 10.1145/3544548.3580939; makes the Link if Link is blank)", type: string }
+      - name: more_links
+        label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Link text", type: string }
+          - { name: url, label: "Web address (https://…)", type: string }
       - { name: grant, label: "Grant this came from (optional; the NSF award number, like 1659735)", type: string }
 
   - name: add_press
@@ -323,6 +330,13 @@ content:
       - { name: outlet, label: Outlet, type: string }
       - { name: author, label: Author (for news written about you), type: string }
       - { name: url, label: "Link (https://…)", type: string }
+      - name: more_links
+        label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Link text", type: string }
+          - { name: url, label: "Web address (https://…)", type: string }
 
   - name: add_service
     label: "Add · Service role"
@@ -355,6 +369,7 @@ content:
       - { name: years, label: "Years (for example 2026–present)", type: string }
       - { name: role, label: Role, type: string }
       - { name: organization, label: Committee / organization, type: string }
+      - { name: link, label: "Link (https://…, optional; links the committee or organization)", type: string }
       - { name: notes, label: Notes, type: string }
 
   - name: add_grant
@@ -374,6 +389,7 @@ content:
           values: ["RIT post-tenure", "RIT pre-tenure", "Cornell"]
       - { name: years, label: "Years (for example 2026 or 2026–2028)", type: string }
       - { name: title, label: Project, type: string, required: true }
+      - { name: link, label: "Project link (https://…, optional; links the project name)", type: string }
       - { name: sponsor, label: Sponsor, type: string }
       - { name: role, label: Role (PI, Co-PI, KP), type: string }
       - { name: amount_k, label: "Amount ($K)", type: string }
@@ -422,6 +438,8 @@ content:
       - { name: unit, label: Unit / department, type: string }
       - { name: organization, label: Organization, type: string }
       - { name: location, label: Location, type: string }
+      - { name: unit_link, label: "Unit web address (https://…, optional; links the unit)", type: string }
+      - { name: org_link, label: "Organization web address (https://…, optional; links the organization)", type: string }
 
   - name: cv_education
     label: "CV · 2. Education"
@@ -435,6 +453,7 @@ content:
       - { name: field, label: Field, type: string }
       - { name: focus, label: Focus / thesis type, type: string }
       - { name: thesis, label: Thesis or dissertation title (also goes in publications.bib), type: string }
+      - { name: thesis_link, label: "Thesis or dissertation link (https://…, optional)", type: string }
       - { name: institution, label: Institution, type: string }
       - { name: location, label: Location, type: string }
 
@@ -448,6 +467,13 @@ content:
       - { name: role, label: Role, type: string }
       - { name: years, label: Years, type: string }
       - { name: highlights, label: Highlights (one per box), type: text, list: true }
+      - name: links
+        label: "Links shown under the highlights (optional)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Link text", type: string }
+          - { name: url, label: "Web address (https://…)", type: string }
 
   - name: cv_funding
     label: "CV · 4. Funding"
@@ -476,6 +502,7 @@ content:
               values: ["RIT post-tenure", "RIT pre-tenure", "Cornell"]
           - { name: years, label: Years, type: string }
           - { name: title, label: Project, type: string }
+          - { name: link, label: "Project link (https://…, optional; links the project name)", type: string }
           - { name: sponsor, label: Sponsor, type: string }
           - { name: role, label: Role (PI, Co-PI, KP), type: string }
           - { name: amount_k, label: "Amount ($K)", type: string }
@@ -488,6 +515,24 @@ content:
           - { name: intellectual_merit, label: "Results: Intellectual Merit (optional; for Results from Prior NSF Support)", type: text }
           - { name: broader_impacts, label: "Results: Broader Impacts (optional)", type: text }
           - { name: products, label: "Research products and where to get them (one per box, optional)", type: string, list: true }
+
+  - name: cv_timeline
+    label: "CV · 5. Research timeline"
+    description: The years-by-area chart at the top of CV section 5.
+    type: file
+    path: _data/cv/timeline.yml
+    format: yaml
+    fields:
+      - { name: intro, label: Notes above the chart (one per box), type: text, list: true }
+      - { name: first_year, label: First year shown, type: number }
+      - { name: last_year, label: Last year shown, type: number }
+      - name: areas
+        label: Areas
+        type: object
+        list: true
+        fields:
+          - { name: area, label: Area, type: string }
+          - { name: years, label: "Years active (one per box, like 2025)", type: number, list: true }
 
   - name: cv_publications
     label: "CV · 5. Publications"
@@ -516,6 +561,13 @@ content:
       - { name: citation, label: Full citation, type: text, required: true }
       - { name: link, label: "Link (https://…, optional)", type: string }
       - { name: doi, label: "DOI (optional, like 10.1145/3544548.3580939; makes the Link if Link is blank)", type: string }
+      - name: more_links
+        label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Link text", type: string }
+          - { name: url, label: "Web address (https://…)", type: string }
       - { name: title, label: "Title (for the BibTeX/ORCID export; the site shows the citation above)", type: string }
       - { name: authors, label: "Authors (for the export, like Schwartz, D. I.; Bayliss, J. D.)", type: string }
       - { name: venue, label: "Venue: journal, conference or publisher (for the export)", type: string }
@@ -576,6 +628,13 @@ content:
       - { name: outlet, label: Outlet, type: string }
       - { name: author, label: Author (for news written about you), type: string }
       - { name: url, label: "Link (https://…)", type: string }
+      - name: more_links
+        label: "Extra links (optional, e.g. the proceedings, event or sponsor page)"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Link text", type: string }
+          - { name: url, label: "Web address (https://…)", type: string }
       - { name: notes, label: Notes, type: string }
 
   - name: cv_teaching
@@ -679,6 +738,7 @@ content:
       - { name: years, label: Years, type: string }
       - { name: role, label: Role, type: string }
       - { name: organization, label: Committee / organization, type: string }
+      - { name: link, label: "Link (https://…, optional; links the committee or organization)", type: string }
       - { name: notes, label: Notes, type: string }
 
   - name: cv_awards
