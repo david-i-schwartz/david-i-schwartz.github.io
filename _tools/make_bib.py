@@ -16,6 +16,11 @@ have no number yet, so their BibTeX key is schwartz-<type>-new-<year>-<hash of
 the citation>; the key changes to the usual numbered one when Claude folds the
 item into publications.yml.
 
+Theses come from _data/cv/education.yml (next to publications.yml): every
+degree with a thesis title becomes a @phdthesis (PhD) or @mastersthesis entry,
+written last, so the file matches ORCID, which lists both theses. They are
+left out of the --only form unless their keys (schwartz-thesis-<year>) are listed.
+
 Each entry's BibTeX type follows its ORCID work type (orcid_type, or the
 default for its section in orcid_types.yml), because ORCID's BibTeX import
 picks the work type from the entry type: article -> journal article,
@@ -54,6 +59,30 @@ def load_new(master_path):
         return []
     items = yaml.safe_load(open(path, encoding="utf-8")) or []
     return [p for p in items if isinstance(p, dict)]
+
+def load_theses(master_path):
+    """Degrees with a thesis title in <data dir>/cv/education.yml, as BibTeX entries."""
+    path = Path(master_path).resolve().parent / "education.yml"
+    if not path.exists():
+        return []
+    out = []
+    for ed in yaml.safe_load(open(path, encoding="utf-8")) or []:
+        if not isinstance(ed, dict) or not str(ed.get("thesis") or "").strip():
+            continue
+        phd = str(ed.get("degree", "")).lower().replace(".", "") in ("phd", "doctorate")
+        fields = [("title", esc(ed["thesis"])), ("author", "Schwartz, David Ira")]
+        if ed.get("institution"):
+            fields.append(("school", esc(ed["institution"])))
+        if ed.get("year"):
+            fields.append(("year", esc(ed["year"])))
+        out.append((f"schwartz-thesis-{ed.get('year') or 'undated'}",
+                    "phdthesis" if phd else "mastersthesis", fields))
+    return out
+
+def thesis_entry(key, btype, fields):
+    lines = [f"@{btype}{{{key},"] + [f"  {k} = {{{v}}}," for k, v in fields]
+    lines[-1] = lines[-1].rstrip(",")
+    return "\n".join(lines + ["}"])
 
 def esc(s):
     """Make free text safe inside a braced BibTeX field."""
@@ -101,22 +130,26 @@ def main(argv):
     if len(argv) not in (4, 6) or (len(argv) == 6 and argv[4] != "--only"):
         sys.exit(__doc__)
     pubs = load_new(argv[1]) + (yaml.safe_load(open(argv[1], encoding="utf-8")) or [])
+    theses = load_theses(argv[1])
     types = yaml.safe_load(open(argv[2], encoding="utf-8")) or {}
     only = None
     if len(argv) == 6:
         only = [l.strip() for l in open(argv[5], encoding="utf-8") if l.strip() and not l.startswith("#")]
-        known = {key_for(p) for p in pubs}
+        known = {key_for(p) for p in pubs} | {t[0] for t in theses}
         missing = [k for k in only if k not in known]
         if missing:
             sys.exit(f"unknown keys: {missing}")
     chosen = [p for p in pubs if only is None or key_for(p) in only]
     if only is not None:  # keep the order of the keys file
         chosen.sort(key=lambda p: only.index(key_for(p)))
+    theses = [t for t in theses if only is None or t[0] in only]
     head = ("% Publications of David I. Schwartz (ORCID 0000-0002-1675-9535)\n"
-            "% Generated from _data/cv/publications.yml and _data/cv_new/publications.yml; edit those, not this file.\n\n")
+            "% Generated from _data/cv/publications.yml, _data/cv_new/publications.yml, and the thesis titles in\n"
+            "% _data/cv/education.yml; edit those, not this file.\n\n")
     with open(argv[3], "w", encoding="utf-8") as f:
-        f.write(head + "\n\n".join(entry(p, types) for p in chosen) + "\n")
-    print(f"{len(chosen)} entries -> {argv[3]}")
+        parts = [entry(p, types) for p in chosen] + [thesis_entry(*t) for t in theses]
+        f.write(head + "\n\n".join(parts) + "\n")
+    print(f"{len(parts)} entries ({len(theses)} theses) -> {argv[3]}")
 
 if __name__ == "__main__":
     main(sys.argv)

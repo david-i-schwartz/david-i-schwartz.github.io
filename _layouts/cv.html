@@ -53,7 +53,7 @@ layout: default
     <thead><tr><th scope="col">Year</th><th scope="col">Degree</th><th scope="col">Institution</th></tr></thead>
     <tbody>
       {%- for e in cv.education %}
-      <tr><td class="nowrap">{{ e.year | escape }}</td><td><strong>{{ e.degree | escape }}</strong>, {{ e.field | escape }}{% assign fl = e.focus | append: "" | size %}{% if fl > 0 %} <span class="soft">({{ e.focus | escape }})</span>{% endif %}</td><td>{{ e.institution | escape }}<br><span class="soft">{{ e.location | escape }}</span></td></tr>
+      <tr><td class="nowrap">{{ e.year | escape }}</td><td><strong>{{ e.degree | escape }}</strong>, {{ e.field | escape }}{% assign fl = e.focus | append: "" | size %}{% if fl > 0 %} <span class="soft">({{ e.focus | escape }})</span>{% endif %}{% assign tl = e.thesis | append: "" | size %}{% if tl > 0 %}<br><em>{{ e.thesis | escape }}</em>{% endif %}</td><td>{{ e.institution | escape }}<br><span class="soft">{{ e.location | escape }}</span></td></tr>
       {%- endfor %}
     </tbody>
   </table>
