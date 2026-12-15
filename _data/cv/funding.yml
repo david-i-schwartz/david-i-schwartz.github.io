@@ -3,14 +3,14 @@ legend: >-
   Personnel
 summary:
   - location: RIT Post-Tenure
-    funding_k: 3940
-    career_total_k: 4693
+    funding_k: 3941.5
+    career_total_k: 4694.5
   - location: RIT Pre-Tenure
     funding_k: 178
-    career_total_k: 4693
+    career_total_k: 4694.5
   - location: Cornell University
     funding_k: 575
-    career_total_k: 4693
+    career_total_k: 4694.5
 grants:
   - period: RIT post-tenure
     years: "2026"
@@ -21,6 +21,15 @@ grants:
     role: PI
     amount_k: "300"
     notes: "Total since tenure ($K): TBD"
+  - period: RIT post-tenure
+    years: "2026"
+    title: >-
+      Travel funding for gamescom 2026 (Germany), to connect the US and German
+      entertainment industries
+    sponsor: German American Chamber of Commerce, Inc., New York (GACCNY)
+    role: PI
+    amount_k: "1.5"
+    notes: "Total since tenure ($K): 3641.5"
   - period: RIT post-tenure
     years: "2026"
     title: >-

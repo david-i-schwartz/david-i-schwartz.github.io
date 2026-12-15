@@ -888,6 +888,22 @@
   authors: Dagher, H. J.; Caccese, V.; Herbert, R.; Schwartz, D. I.
   venue: Proceedings of the Second NSF Workshop on Bridge Engineering Research in Progress
 - type: peer_reviewed_abstract_or_talk
+  number: 34
+  year: '2026'
+  citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Abitbol, A. D.; Tomaszewski, B.; Crocker, J. Jack Voltaic 4.0: The Games. Space Force Academic Engagement Enterprise Spring 2026 Symposium.'
+  link: https://docs.google.com/presentation/d/12S6fFVK-hVPFD9C9LQrn-SdZSPuki5sA/edit
+  title: 'Jack Voltaic 4.0: The Games'
+  authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Abitbol, A. D.; Tomaszewski, B.; Crocker, J.
+  venue: Space Force Academic Engagement Enterprise Spring 2026 Symposium
+  more_links:
+    - label: RIT News
+      url: https://www.rit.edu/news/schwartz-presents-space-command-academic-engagement-enterprise-symposium
+  details:
+    event: Space Force Academic Engagement Enterprise Spring 2026 Symposium
+    sources:
+      - https://www.rit.edu/news/schwartz-presents-space-command-academic-engagement-enterprise-symposium
+    notes: Title and authors from the slides (space-command-AEE-2026.pptx). The talk's date isn't recorded yet.
+- type: peer_reviewed_abstract_or_talk
   number: 33
   year: '2026'
   citation: 'Katz, S.; Schwartz, D. I. Gamifying Disaster Chaplaincy: an interactive introduction; An Interactive Workshop on Designing Crisis Spiritual Care Mechanics, In Simental, A. (ed.), Disaster Gaming Conference 2026, Colorado Springs, CO (October 8).'
