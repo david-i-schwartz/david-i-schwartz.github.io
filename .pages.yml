@@ -591,6 +591,37 @@ content:
             - { value: artistic-performance, label: "Artistic performance" }
             - { value: other, label: "Other" }
       - { name: openalex_id, label: "OpenAlex ID (optional; filled in automatically)", type: string }
+      - name: details
+        label: "Details for records and exports (optional; never shown on the CV page or PDF)"
+        type: object
+        fields:
+          - { name: event, label: "Event or conference name", type: string }
+          - { name: event_start, label: "Event start (YYYY-MM-DD)", type: string }
+          - { name: event_end, label: "Event end (YYYY-MM-DD)", type: string }
+          - { name: session_date, label: "Day of your session (YYYY-MM-DD)", type: string }
+          - { name: session, label: "Session, track or board", type: string }
+          - { name: place, label: "Venue or building", type: string }
+          - { name: city, label: "City, state or country", type: string }
+          - { name: host, label: "Host or sponsor", type: string }
+          - { name: organizers, label: "Organizers or chairs (one per box)", type: string, list: true }
+          - { name: editors, label: "Editors (one per box)", type: string, list: true }
+          - { name: listed_title, label: "Title as the event or publisher listed it, if different", type: string }
+          - { name: publisher, label: Publisher, type: string }
+          - { name: publisher_city, label: "Publisher's city", type: string }
+          - { name: series, label: "Series", type: string }
+          - { name: volume, label: Volume, type: string }
+          - { name: issue, label: "Issue or number", type: string }
+          - { name: chapter, label: Chapter, type: string }
+          - { name: article_number, label: "Article number", type: string }
+          - { name: pages, label: "Pages (like 153-194)", type: string }
+          - { name: isbn, label: ISBN, type: string }
+          - { name: book_doi, label: "DOI of the whole book or proceedings", type: string }
+          - { name: published, label: "Date published (YYYY-MM-DD or YYYY-MM)", type: string }
+          - { name: status, label: "Status (like Online first, In press)", type: string }
+          - { name: event_link, label: "Event web page (https://…)", type: string }
+          - { name: rit_fs, label: "RIT Faculty Scholarship note (entered, date, differences)", type: string }
+          - { name: sources, label: "Where these details came from (web addresses, one per box)", type: string, list: true }
+          - { name: notes, label: "Other notes", type: text }
 
   - name: cv_people
     label: "CV · People (for NSF collaborators list)"
