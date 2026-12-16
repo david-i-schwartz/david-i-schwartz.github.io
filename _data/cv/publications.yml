@@ -652,6 +652,7 @@
   link: https://ieeexplore.ieee.org/document/9347417/
   doi: 10.1109/vizsec51108.2020.00009
   openalex_id: W3128225583
+  slides: https://drive.google.com/file/d/1iu-s1kzx3-HNz4Pj-A8dU5olyxcDh3cG/view
   title: Visualization for Spectators in Cybersecurity Competitions
   authors: Peng, C.; Schwartz, D.; Johnson, D.; Stackpole, B.; Weeden, C.; Marcovecchio, J.; Richards, D.; Fogle, C.; Brown, C.; Walrond, V.
   venue: 2020 IEEE Symposium on Visualization for Cyber Security (VizSec)
@@ -780,6 +781,7 @@
   link: https://dl.acm.org/doi/10.1145/1536513.1536526
   doi: 10.1145/1536513.1536526
   openalex_id: W2100940236
+  slides: https://drive.google.com/file/d/1HJcW2H-FanINkbRnbuo6hnfj7iFJ5JBP/view
   title: Instructional design as game design
   authors: Bayliss, J. D.; Schwartz, D. I.
   venue: Proceedings of the 4th International Conference on Foundations of Digital Games
@@ -790,6 +792,7 @@
   link: https://peer.asee.org/50369
   doi: 10.18260/1-2-1153-50369
   openalex_id: W4406726653, W4409065241, W4409109349
+  slides: https://drive.google.com/file/d/138Mp2PA9m7EagAHl2rBsB0ubK-4ckBQL/view
   title: Motivating Engineering Mathematics Education with Game Analysis Metrics
   authors: Schwartz, D. I.
   venue: 2008 Spring ASEE Middle Atlantic Section Conference Proceedings
@@ -817,6 +820,7 @@
   citation: Schwartz, D. I.; Cosgrave, T.; Weidner, S. Designing Shape-shifting Collaborative Laboratory Spaces to Facilitate Game-Design Education. Proceedings of the 2nd Annual Microsoft Academic Days on Game Development in Computer Science Education, 95-99, Microsoft.
   link: https://stewart.sdsu.edu/3dgame-prog/MADGD-CSE-C/madgdcse2007.pdf
   openalex_id: W776664537
+  slides: https://drive.google.com/file/d/1hPTHTA_9relCGkwFy8DMmSGk2s-FUp7G/view
   title: Designing Shape-shifting Collaborative Laboratory Spaces to Facilitate Game-Design Education
   authors: Schwartz, D. I.; Cosgrave, T.; Weidner, S.
   venue: Proceedings of the 2nd Annual Microsoft Academic Days on Game Development in Computer Science Education
@@ -835,6 +839,7 @@
   year: '2005'
   citation: Schwartz, D. I.; Rajagopalan, R.; Hoetzlein, R.; Ross, D. O. Developing a Virtual Engineering Curriculum Via Video Game Design. Proceedings of The Spring 2005 American Society for Engineering Education St. Lawrence Section Conference, Binghamton University.
   link: https://david-i-schwartz.github.io/files/papers/schwartz-2005-virtual-engineering-curriculum.pdf
+  slides: https://drive.google.com/file/d/1FG5bp5uH82EhXja6w_xgkPo-v1BzNurw/view
   title: Developing a Virtual Engineering Curriculum Via Video Game Design
   authors: Schwartz, D. I.; Rajagopalan, R.; Hoetzlein, R.; Ross, D. O.
   venue: Proceedings of the Spring 2005 American Society for Engineering Education St. Lawrence Section Conference
@@ -1279,6 +1284,7 @@
   year: '2025'
   citation: 'Schwartz, D. I.; Katz, S. Chaplaincy Game Jam, NAJC Conference 2025, Skokie, IL (May 12).'
   link: https://najc.member365.com/cmfiles/c43811a675b0f0c8/fileManager/public/files/NAJC_2025_Conference_Schedule_2025_05_08.pdf
+  slides: https://drive.google.com/file/d/1M_tBYZUBjqc7WExaEPyHIW4lPTXNAcUF/view
   title: Chaplaincy Game Jam
   authors: Schwartz, D. I.; Katz, S.
   venue: NAJC Conference 2025
@@ -1307,6 +1313,7 @@
   year: '2024'
   citation: 'Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B. Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games. In Desai, J. (ed.), Global Critical Infrastructure Workshop, 2024 Global Critical Infrastructure Workshop Tracks: Resilience MORS, Garmisch, Germany, October 22-24.'
   link: https://info.mors.org/Events/Workshops/Past-Workshops/Global-Critical-Infrastructure-Workshop
+  slides: https://drive.google.com/file/d/1sl56dPO6YL8cis7tXDjTQE6Y3ruOJcX3/view
   title: Getting Critical Infrastructure Stakeholders to the Table Through Resilience Games
   authors: Schwartz, D. I.; Bayliss, J. D.; Guttieri, K.; Abitbol, A. D.; Peng, C.; Schwartz, C.; Tomaszewski, B.
   venue: 2024 Global Critical Infrastructure Workshop (MORS)
@@ -1402,6 +1409,7 @@
   year: '2023'
   citation: 'Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D. Gaming that Saves Lives: Toward Resilience Games, poster, Great Lakes Security Day, RIT, Rochester, NY (April 21).'
   orcid_type: conference-poster
+  slides: https://drive.google.com/file/d/1WxdnrHO3NJL83r1G7h_8e-vzXsV0KwI2/view
   title: 'Gaming that Saves Lives: Toward Resilience Games'
   authors: Schwartz, D. I.; Tomaszewski, B.; Bayliss, J. D.
   venue: Great Lakes Security Day, RIT
@@ -1424,6 +1432,7 @@
   number: 13
   year: '2023'
   citation: 'Schwartz, D. I. (Beyond) Serious Games, an introduction to ACM Games: Research and Practice, Higher Education Video Game Alliance (HEVGA) event at the Game Developers Conference (GDC) 2023, San Francisco, CA (March).'
+  slides: https://drive.google.com/file/d/1hewtFeJdkVSCE-PwvqZ0SVeA4ZmjKtE9/view
   title: (Beyond) Serious Games
   authors: Schwartz, D. I.
   venue: Game Developers Conference (GDC) 2023
@@ -1490,6 +1499,7 @@
   year: '2022'
   citation: 'Schwartz, D. I. (2022). ATLAS: a new open-source collection of game development examples with fully commented code. Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee, online (May 13).'
   link: https://education.siggraph.org/newcontent/first-soiree-may-13
+  slides: https://drive.google.com/file/d/1ilbefpq-wxrG5PbGKu0BkOYqWNLUzjvS/view
   title: 'ATLAS: A New Open-Source Collection of Game Development Examples with Fully Commented Code'
   authors: Schwartz, D. I.
   venue: Symposium On Innovation, Research & Experiences in Education (SOIREE), ACM SIGGRAPH Education Committee (online)
@@ -1506,6 +1516,7 @@
   year: '2021'
   citation: 'Schwartz, D. I.; Tomaszewski, B. (2021). When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games. In Singh, P.; Huang, J. (eds.), Middle Atlantic American Society for Engineering Education (ASEE) Spring 2021 Conference, hosted by Villanova University, Villanova, PA, held online (April 9-10).'
   link: https://peer.asee.org/collections/middle-atlantic-asee-section-spring-2021-conference
+  slides: https://drive.google.com/file/d/1aOyyjWt3wODkK_doHekBUvGF3Oz6SonH/view
   title: 'When Virtual and Real Worlds Collide: Civil Engineering and Location-based Games'
   grant: '1659735'
   authors: Schwartz, D. I.; Tomaszewski, B.
@@ -1582,6 +1593,7 @@
   number: 5
   year: '2007'
   citation: Schwartz, D. I.; Weidner, S.; Cosgrave, A. (2007). Fostering and Measuring Collaborative Computing and Learning in the Cornell Library Collaborative Learning Computer Laboratory, ACRL (Association of College & Research Libraries) 13th National Conference.
+  slides: https://drive.google.com/file/d/1dXYJY_xrvtg6EsUxFX3-2mUUWPW1XyD1/view
   title: Fostering and Measuring Collaborative Computing and Learning in the Cornell Library Collaborative Learning Computer Laboratory
   authors: Schwartz, D. I.; Weidner, S.; Cosgrave, A.
   venue: ACRL 13th National Conference
@@ -1596,6 +1608,7 @@
   number: 3
   year: '2005'
   citation: Schwartz, D. I. (2005). Building Game Development Labs and Facilities in Academic Settings (moderator), FuturePlay Conference.
+  slides: https://drive.google.com/file/d/1XA1XGwEVRuA3IIMcJlBzxZso2SVbmZhI/view
   title: Building Game Development Labs and Facilities in Academic Settings (moderator)
   authors: Schwartz, D. I.
   venue: FuturePlay Conference
@@ -1603,6 +1616,7 @@
   number: 2
   year: '2005'
   citation: 'Schwartz, D. I.; Cosgrave, A.; Bronson, G. (2005). Collaborative learning, multimedia development, flexibility: Developing and implementing the Cornell Library Collaborative Learning Computer Laboratory, LabMan 2005, the 6th Annual Lab Management Conference, Cornell University.'
+  slides: https://drive.google.com/file/d/1PZidUusb3rwSGdSrOMhBpoJQFQ2BSb7U/view
   title: 'Collaborative Learning, Multimedia Development, Flexibility: Developing and Implementing the Cornell Library Collaborative Learning Computer Laboratory'
   authors: Schwartz, D. I.; Cosgrave, A.; Bronson, G.
   venue: LabMan 2005, 6th Annual Lab Management Conference
@@ -1637,6 +1651,7 @@
   number: 8
   year: '2012'
   citation: Schwartz, D. I. (2012). Marketing Your Games, Rochester Sci-Fi Convention.
+  slides: https://drive.google.com/file/d/18AADooZNZUd_XJ2884VFvNd_W1mgtYtD/view
   title: Marketing Your Games
   authors: Schwartz, D. I.
   venue: Rochester Sci-Fi Convention
@@ -1658,6 +1673,7 @@
   number: 5
   year: '2009'
   citation: 'Schwartz, D. I. (2009). Beyond Motion Sensing: Alternative Game Interfaces, Dakota State University Symposium on Computer Game Design & Game Jam 2009.'
+  slides: https://drive.google.com/file/d/1f367NMAONidKqBcGZConEelJl6W2ERf3/view
   title: 'Beyond Motion Sensing: Alternative Game Interfaces'
   authors: Schwartz, D. I.
   venue: Dakota State University Symposium on Computer Game Design & Game Jam 2009
