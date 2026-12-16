@@ -891,13 +891,11 @@
   number: 34
   year: '2026'
   citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Abitbol, A. D.; Tomaszewski, B.; Crocker, J. Jack Voltaic 4.0: The Games. Space Force Academic Engagement Enterprise Spring 2026 Symposium.'
-  link: https://docs.google.com/presentation/d/12S6fFVK-hVPFD9C9LQrn-SdZSPuki5sA/edit
+  link: https://www.rit.edu/news/schwartz-presents-space-command-academic-engagement-enterprise-symposium
+  slides: https://docs.google.com/presentation/d/12S6fFVK-hVPFD9C9LQrn-SdZSPuki5sA/edit
   title: 'Jack Voltaic 4.0: The Games'
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Abitbol, A. D.; Tomaszewski, B.; Crocker, J.
   venue: Space Force Academic Engagement Enterprise Spring 2026 Symposium
-  more_links:
-    - label: RIT News
-      url: https://www.rit.edu/news/schwartz-presents-space-command-academic-engagement-enterprise-symposium
   details:
     event: Space Force Academic Engagement Enterprise Spring 2026 Symposium
     sources:
@@ -1017,10 +1015,8 @@
   number: 29
   year: '2026'
   citation: 'Schwartz, D. I.; Katz, S. Where Chaplaincy Meets Wargaming, Connections USA 2026, Naval Postgraduate School, Monterey, CA.'
-  link: https://docs.google.com/presentation/d/1D2dMI2nf2SobSMZcYlaN0Njr5X7spZld/edit
-  more_links:
-    - label: Connections US proceedings
-      url: https://sites.google.com/view/connections-usa-proceedings
+  link: https://sites.google.com/view/connections-usa-proceedings
+  slides: https://docs.google.com/presentation/d/1D2dMI2nf2SobSMZcYlaN0Njr5X7spZld/edit
   title: Where Chaplaincy Meets Wargaming
   authors: Schwartz, D. I.; Katz, S.
   venue: Connections USA 2026, Naval Postgraduate School
@@ -1071,13 +1067,11 @@
   number: 27
   year: '2026'
   citation: 'Katz, S.; Schwartz, D. I. Chaplain Game Jam, F3-02, APC Association of Professional Chaplains 2026 Conference, New Orleans, LA.'
-  link: https://docs.google.com/presentation/d/1gKuYNzf8wrsoXxEMVUtaMlIz8TpuWF2q/edit?rtpof=true
+  link: https://web.cvent.com/event/f7798de6-2a36-452a-97ce-6c1b73ea759c/websitePage:521a2e3c-3826-4c6b-88b4-2dfe5ca8fe87?session=edc02c7b-0b52-457b-bda4-49a11b0faffe
+  slides: https://docs.google.com/presentation/d/1gKuYNzf8wrsoXxEMVUtaMlIz8TpuWF2q/edit
   title: Chaplain Game Jam
   authors: Katz, S.; Schwartz, D. I.
   venue: Association of Professional Chaplains (APC) 2026 Conference
-  more_links:
-    - label: APC 2026 session
-      url: https://web.cvent.com/event/f7798de6-2a36-452a-97ce-6c1b73ea759c/websitePage:521a2e3c-3826-4c6b-88b4-2dfe5ca8fe87?session=edc02c7b-0b52-457b-bda4-49a11b0faffe
   details:
     event: 2026 APC Annual Conference (Association of Professional Chaplains)
     event_start: '2026-06-11'
@@ -1103,13 +1097,11 @@
   number: 26
   year: '2026'
   citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J. Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design. In Bane, K. (ed.), The 94th MORS Symposium, U.S. Air Force Academy, CO.'
-  link: https://docs.google.com/presentation/d/1tmnkvJFW6MzfnJ4egbGMfX08OxUPvqkW/edit?usp=drive_link&ouid=106659693919235830847&rtpof=true&sd=true
+  link: https://www.mors.org/events/symposia/94th-symposium
+  slides: https://docs.google.com/presentation/d/1tmnkvJFW6MzfnJ4egbGMfX08OxUPvqkW/edit
   title: 'Beyond the Tabletop: The Jack Voltaic 4.0: Technical Framework for Rapid Resilience Game Design'
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.; Crocker, J.
   venue: 94th MORS Symposium
-  more_links:
-    - label: 94th MORS Symposium
-      url: https://www.mors.org/events/symposia/94th-symposium
   details:
     event: 94th MORS Symposium, "Sharpening Our Analytical Edge"
     event_start: '2026-06-08'
@@ -1154,7 +1146,8 @@
   number: 24
   year: '2025'
   citation: 'Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B. Critical Infrastructure in Your Home Town, Rochester Security Summit 2025, Rochester, NY (October 8).'
-  link: https://docs.google.com/presentation/d/1HnMJKU9sQvvwjc4lgctcaoA54zgzlqPL/edit?slide=id.p1
+  link: https://www.rochestersecurity.org/2025/schedule
+  slides: https://docs.google.com/presentation/d/1HnMJKU9sQvvwjc4lgctcaoA54zgzlqPL/edit
   title: Critical Infrastructure in Your Home Town
   authors: Schwartz, D. I.; Bayliss, J. D.; Schwartz, C.; Tomaszewski, B.
   venue: Rochester Security Summit 2025
@@ -1212,7 +1205,8 @@
   number: 22
   year: '2025'
   citation: 'Schwartz, D. I. Leveraging Game Technology for Engineering Design. In Darvasi, P. (ed.), Serious Play 2025, St. John Fisher University, Rochester, NY.'
-  link: https://docs.google.com/presentation/d/1czQj8lWbKGcwx9BTaBfsClIjlUE68bPJ/edit?slide=id.p1
+  link: https://www.sjf.edu/news-and-events/news-archive/summer-2025/-fisher-to-host-serious-play-conference
+  slides: https://docs.google.com/presentation/d/1czQj8lWbKGcwx9BTaBfsClIjlUE68bPJ/edit
   title: Leveraging Game Technology for Engineering Design
   authors: Schwartz, D. I.
   venue: Serious Play 2025

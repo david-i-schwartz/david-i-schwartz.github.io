@@ -278,6 +278,7 @@ p { margin: 0 0 1em; }
 /* ---------- Print (CV page) ---------- */
 @media print {
   .more-btn, .js-expand-all { display: none !important; }
+  .pubs__web { display: none !important; } /* Slides/Video links: website only, not in the CV PDF */
   .top, .foot, .jump, .cv__actions, .skip, .crumb { display: none !important; }
   body { background: #fff; color: #000; font-size: 10.5pt; display: block; min-height: 0; }
   .page { padding: 0; }
