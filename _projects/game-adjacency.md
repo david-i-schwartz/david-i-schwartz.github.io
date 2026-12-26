@@ -22,7 +22,7 @@ links:
 
 Every educator in games has given The Speech: a game degree opens *so* many doors. This is my attempt to name the doors. **Game adjacency** means nontypical careers that apply game design and development skills outside entertainment and serious games. It's a companion to my GDC 2027 rant, "So What ARE Those Other Things?"
 
-This page holds the full content of the slide deck. Every number links to its source. Data were checked Nov. 10, 2026; job postings expire, so treat them as vocabulary lessons, not openings.
+This page holds the full content of the slide deck. Every number links to its source. Data were checked Nov. 10, 2026, and the Bureau of Labor Statistics figures were updated Dec. 26, 2026; job postings expire, so treat them as vocabulary lessons, not openings.
 
 **How to use it.** *Students:* start with the [job-search toolkit](#d-job-search-toolkit), then pick one field from [Section C](#c-where-the-adjacent-jobs-are) and one event from [the calendar](#the-other-gdcs-a-calendar-for-202627). *Faculty and advisors:* use [Section A](#a-the-state-of-the-game-industry) in advising conversations; each field lists titles, searches, and venues you can hand to a student. *Short on time?* Read only the headings. Each one is the takeaway.
 
@@ -193,7 +193,7 @@ Sources: [CMS EP rule update (2019)](https://www.cms.gov/medicare/provider-enrol
 - **Job titles:** cyber exercise designer · cyber range developer · cyber wargaming analyst · security awareness game designer
 - **Search:** `("cyber range" OR "cyber exercise") AND (designer OR developer)`
 - **Where to go:** [DEF CON (CTFs are only part of it)](https://defcon.org/) · [Jack Voltaic (Army Cyber Institute)](https://cyber.army.mil/Capabilities/Jack-Voltaic/) · [MORS Global Critical Infrastructure workshop](https://www.mors.org/events/workshops/gci-2026) · [Polycrisis](https://polycrisis.org/)
-- **Reality check:** information security analysts are projected to grow 29% (2024–34), median pay $124,910. Federal cuts push more of this work to utilities, states, and contractors.
+- **Reality check:** information security analysts are projected to grow 21% (2025–35), median pay $129,180. Federal cuts push more of this work to utilities, states, and contractors.
 
 Sources: [BLS](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm); [Nextgov (CISA, Aug. 2026)](https://nextgov.com/people/2026/08/house-democrats-ask-gao-review-cisa-workforce-cuts/415552)
 
@@ -280,7 +280,7 @@ Postings seen March to August 2026 via PAXsims and job boards; most have closed.
 
 ### Plan to build the job, not just find it
 
-- **62%** of special effects artists and animators are self-employed ([BLS](https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm)).
+- **63%** of special effects artists and animators are self-employed ([BLS](https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm)).
 - **Government R&D money.** SBIR/STTR runs about $6B a year across 11 agencies. It lapsed for 195 days, is back through 2031, and adds per-company proposal caps in FY2027 ([OpenGrants](https://opengrants.io/sbir-grants-2026-what-changed-whats-next/); [Granted](https://grantedai.com/blog/sbir-sttr-reauthorization-s-3971-april-2026-strategic-breakthrough-30-million-foreign-affiliation-proposal-caps-strategy)).
 - **Sell to businesses.** Custom games for trade shows, training, and brands are B2B sales: find the buyer, the budget, and the deadline.
 - **License and partner.** Pair with a manufacturer or brand that already has distribution.
