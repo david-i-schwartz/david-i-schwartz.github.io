@@ -151,10 +151,6 @@ courses_taught:
   title: Data Structures & Algs for Games and Sim. II
   terms: F13, F18, F24
 - institution: Rochester Institute of Technology
-  course: IGME 695
-  title: Colloquium in Game Design and Development
-  terms: F25
-- institution: Rochester Institute of Technology
   course: IGME 750
   title: Game Engine Design and Development
   terms: S23
